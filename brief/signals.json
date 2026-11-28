@@ -1,6 +1,82 @@
 {
  "records": [
   {
+   "id": "SUIUSDT|15m|short@1795900530",
+   "ref": "MO-261129-0045-SUI-15m-S",
+   "key": "SUIUSDT|15m|short",
+   "symbol": "SUIUSDT",
+   "tf": "15m",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "15m",
+   "confidence": 67.5,
+   "entry": 0.65240602,
+   "entry_zone": [
+    0.65214681,
+    0.65266522
+   ],
+   "stop": 0.65564609,
+   "targets": [
+    0.64430583,
+    0.64106575
+   ],
+   "rr": 2.5,
+   "atr": 0.00216005,
+   "risk_per_unit": 0.0032400699999999283,
+   "published_ts": 1795900530.157483,
+   "published_time_tehran": "2026-11-29 00:45 Tehran",
+   "last_seen_ts": 1795900530.157483,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 35 aligned",
+    "tape -19%",
+    "top traders 2.73 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 0.116,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 12.0,
+    "other_side_score": -10.0,
+    "funding": 0.01,
+    "ls_top": 2.73,
+    "oi_1h": -0.304,
+    "perp_spot_ratio": 5.924,
+    "fng": null,
+    "adx": 35.17271027894684,
+    "rsi14": 31.90562408288355
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 3086.34827168,
+    "notional": 2013.55,
+    "leverage": 2.01,
+    "liquidation": 0.97315149,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "ETHUSDT|15m|short@1795817815",
    "ref": "MO-261128-0146-ETH-15m-S",
    "key": "ETHUSDT|15m|short",
@@ -9050,7 +9126,7 @@
   "losses": 69,
   "win_rate": 33.00970873786408,
   "expectancy_r": 0.11283981103833063,
-  "open": 1,
+  "open": 2,
   "expired": 9,
   "invalidated": 2
  },
@@ -9083,7 +9159,7 @@
    "losses": 11,
    "win_rate": 26.666666666666668,
    "expectancy_r": -0.13398346824548524,
-   "open": 0,
+   "open": 1,
    "expired": 0,
    "invalidated": 0,
    "name": "SUIUSDT"
@@ -9140,7 +9216,7 @@
    "losses": 20,
    "win_rate": 25.925925925925924,
    "expectancy_r": -0.11127720321830788,
-   "open": 0,
+   "open": 1,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -9197,7 +9273,7 @@
    "losses": 38,
    "win_rate": 25.49019607843137,
    "expectancy_r": -0.12460857801155932,
-   "open": 0,
+   "open": 1,
    "expired": 7,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -9225,6 +9301,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-11-28 21:39 Tehran",
- "updated_ts": 1795889396.8409667
+ "updated_tehran": "2026-11-29 00:45 Tehran",
+ "updated_ts": 1795900530.1620967
 }
