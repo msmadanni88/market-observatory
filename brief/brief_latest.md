@@ -1,60 +1,59 @@
-MARKET BRIEF  2026-11-29 00:45 Tehran
-scanned 25 perps
+MARKET BRIEF  2026-11-29 17:14 Tehran
+scanned 36 perps
 
 SETUPS
- SHORT SUIUSDT 15m   confidence 67.5
-   entry 0.652406  stop 0.655646  tp1 0.644306
-   R:R 1:2.5  leverage 2.01x  risk $10.0
-   entry sits 0.12% (0.35 ATR) from market
-   + structure bearish
-   + below cloud
-   + future cloud red
+ nothing cleared the gates. 35 combinations were checked.
+   9x  price inside the cloud
+   8x  support under 0.6 ATR away
+   5x  resistance under 0.6 ATR away
 
 POSITIONS
  XMRUSDT long @ 508
-   now 418.96  pnl -17.53%  status STOP HIT
-   R:R from here 1:3.65
+   now 425.95  pnl -16.15%  status STOP HIT
+   R:R from here 1:4.09
 
 SECTOR ROTATION  7d median
- meme          +2.1%  lead DOGE RSI 33.7  laggard PEPE RSI 32.4
- perp_dex      +2.0%  lead HYPE RSI 37.5  laggard HYPE RSI 37.5
- payments      +0.5%  lead XRP RSI 33.5  laggard XRP RSI 33.5
- l1_major      +0.1%  lead NEAR RSI 37.1  laggard BTC RSI 25.6
- defi          -1.8%  lead UNI RSI 35.2  laggard UNI RSI 35.2
+ oracle_rwa    +5.1%  lead LINK RSI 43.7  laggard ONDO RSI 31.4
+ payments      +4.0%  lead BCH RSI 39.4  laggard XRP RSI 34.1
+ meme          +3.7%  lead DOGE RSI 36.3  laggard DOGE RSI 36.3
+ ai            +2.1%  lead WLD RSI 32.4  laggard WLD RSI 32.4
+ perp_dex      +0.7%  lead HYPE RSI 39.7  laggard HYPE RSI 39.7
 
 MOST EXTENDED
- O       RSI 88.1  EMA20  +47.8%  7d  +43.9%
-   RSI 88 extreme, 48% above EMA20
- PIEVERSE RSI 72.3  EMA20  +35.1%  7d  +15.4%
-   RSI 72 overbought, 35% above EMA20
- BTC     RSI 25.6  EMA20   -7.9%  7d   -1.5%
- ETH     RSI 27.0  EMA20   -9.3%  7d   -2.3%
- ZEC     RSI 33.8  EMA20  -17.1%  7d   -7.9%
-   1d gap -8.5% down
+ PIEVERSE RSI 72.1  EMA20  +30.7%  7d   +6.2%
+   RSI 72 overbought, 31% above EMA20
+ O       RSI 70.9  EMA20  +24.9%  7d  +24.3%
+   25% above EMA20, +24% in 7d
+ NIGHT   RSI 66.7  EMA20  +13.1%  7d   +9.0%
+   above rising 200, volume 2.0x
+ SOXL    RSI 39.8  EMA20  -15.2%  7d   +9.3%
+   funding crowded long
+ SNDK    RSI 16.7  EMA20  -77.5%  7d   +5.5%
+   funding crowded long
 
 MOST COMPRESSED
- LAB     RSI 50.1  EMA20   +5.1%  7d   +9.2%
-   RSI 50 neutral, volatility 12th pctile
- XAU     RSI 40.2  EMA20   -1.9%  7d   +2.7%
-   RSI 40 neutral, hugging EMA20, 1d gap +4.6% up
- SKHY    RSI 44.9  EMA20   -3.0%  7d   +9.7%
-   RSI 45 neutral, hugging EMA20
- WLFI    RSI 10.4  EMA20  -59.4%  7d  -61.6%
-   volume 106.1x
- TRUMP   RSI 23.8  EMA20  -22.9%  7d  -14.7%
-   volume 3.7x
+ LAB     RSI 46.9  EMA20   +1.2%  7d   +6.7%
+   RSI 47 neutral, volatility 22th pctile
+ SPCX    RSI 47.0  EMA20   -0.8%  7d   +1.4%
+   RSI 47 neutral, hugging EMA20, 4h gap +1.7% up
+ PARTI   RSI 57.5  EMA20  +10.0%  7d   +9.0%
+   RSI 58 neutral, mid-range
+ NVDA    RSI 42.6  EMA20   -3.7%  7d  +11.8%
+   funding crowded long
+ XAU     RSI 40.7  EMA20   -1.6%  7d   +2.1%
+   RSI 41 neutral, hugging EMA20, 1d gap +4.4% up
 
 TRENDING WITH ROOM
- O       RSI 88.1  EMA20  +47.8%  7d  +43.9%
-   RSI 88 extreme, 48% above EMA20
- PIEVERSE RSI 72.3  EMA20  +35.1%  7d  +15.4%
-   RSI 72 overbought, 35% above EMA20
- MMT     RSI 43.4  EMA20  -31.8%  7d  -40.8%
-   RSI 43 neutral
- NEAR    RSI 37.1  EMA20   -8.9%  7d   +1.8%
-   above rising 200
- WLFI    RSI 10.4  EMA20  -59.4%  7d  -61.6%
-   volume 106.1x
+ O       RSI 70.9  EMA20  +24.9%  7d  +24.3%
+   25% above EMA20, +24% in 7d
+ NIGHT   RSI 66.7  EMA20  +13.1%  7d   +9.0%
+   above rising 200, volume 2.0x
+ PARTI   RSI 57.5  EMA20  +10.0%  7d   +9.0%
+   RSI 58 neutral, mid-range
+ MMT     RSI 44.6  EMA20  -25.1%  7d  -38.8%
+   RSI 45 neutral
+ PIEVERSE RSI 72.1  EMA20  +30.7%  7d   +6.2%
+   RSI 72 overbought, 31% above EMA20
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
