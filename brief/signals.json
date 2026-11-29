@@ -29,15 +29,15 @@
    "republished": 1,
    "activated_ts": 1795902300,
    "activated_time_tehran": "2026-11-29 01:15 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
+   "resolved_ts": 1795917600,
+   "status": "loss",
+   "result": "stop",
+   "result_r": -1.0,
+   "resolve_note": "stop touched first",
    "mfe_r": 0.712,
-   "mae_r": 0.924,
+   "mae_r": 1.017,
    "bars_to_activate": 2,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 18,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -9121,12 +9121,12 @@
  ],
  "tracking_since": "2026-09-13 19:37 Tehran",
  "overall": {
-  "trades": 103,
+  "trades": 104,
   "wins": 34,
-  "losses": 69,
-  "win_rate": 33.00970873786408,
-  "expectancy_r": 0.11283981103833063,
-  "open": 2,
+  "losses": 70,
+  "win_rate": 32.69230769230769,
+  "expectancy_r": 0.10213942823988514,
+  "open": 1,
   "expired": 9,
   "invalidated": 2
  },
@@ -9143,6 +9143,17 @@
    "name": "ETHUSDT"
   },
   {
+   "trades": 16,
+   "wins": 4,
+   "losses": 12,
+   "win_rate": 25.0,
+   "expectancy_r": -0.1881095014801424,
+   "open": 0,
+   "expired": 0,
+   "invalidated": 0,
+   "name": "SUIUSDT"
+  },
+  {
    "trades": 15,
    "wins": 2,
    "losses": 13,
@@ -9152,17 +9163,6 @@
    "expired": 3,
    "invalidated": 0,
    "name": "SOLUSDT"
-  },
-  {
-   "trades": 15,
-   "wins": 4,
-   "losses": 11,
-   "win_rate": 26.666666666666668,
-   "expectancy_r": -0.13398346824548524,
-   "open": 1,
-   "expired": 0,
-   "invalidated": 0,
-   "name": "SUIUSDT"
   },
   {
    "trades": 14,
@@ -9211,12 +9211,12 @@
  ],
  "by_style": [
   {
-   "trades": 27,
+   "trades": 28,
    "wins": 7,
-   "losses": 20,
-   "win_rate": 25.925925925925924,
-   "expectancy_r": -0.11127720321830788,
-   "open": 1,
+   "losses": 21,
+   "win_rate": 25.0,
+   "expectancy_r": -0.14301730310336833,
+   "open": 0,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -9268,12 +9268,12 @@
  ],
  "by_strategy": [
   {
-   "trades": 51,
+   "trades": 52,
    "wins": 13,
-   "losses": 38,
-   "win_rate": 25.49019607843137,
-   "expectancy_r": -0.12460857801155932,
-   "open": 1,
+   "losses": 39,
+   "win_rate": 25.0,
+   "expectancy_r": -0.14144302843441395,
+   "open": 0,
    "expired": 7,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -9301,6 +9301,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-11-29 03:53 Tehran",
- "updated_ts": 1795911780.675736
+ "updated_tehran": "2026-11-29 12:02 Tehran",
+ "updated_ts": 1795941163.9515817
 }
