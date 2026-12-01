@@ -1,59 +1,62 @@
-MARKET BRIEF  2026-11-30 19:34 Tehran
-scanned 46 perps
+MARKET BRIEF  2026-12-01 07:37 Tehran
+scanned 50 perps
 
 SETUPS
- nothing cleared the gates. 35 combinations were checked.
-   18x  no trend
-   9x  support under 0.6 ATR away
-   6x  price inside the cloud
+ LONG LINKUSDT 15m   confidence 62.4
+   entry 9.38225  stop 9.29974  tp1 9.58852
+   R:R 1:2.5  leverage 1.14x  risk $10.0
+   entry sits 0.20% (0.35 ATR) from market
+   + structure bullish
+   + above cloud
+   + future cloud green
 
 POSITIONS
  XMRUSDT long @ 508
-   now 385.92  pnl -24.03%  status STOP HIT
-   R:R from here 1:2.58
+   now 390.62  pnl -23.11%  status STOP HIT
+   R:R from here 1:2.68
 
 SECTOR ROTATION  7d median
- payments      +4.2%  lead BCH RSI 40.1  laggard XRP RSI 32.2
- meme          +2.0%  lead DOGE RSI 36.7  laggard PEPE RSI 36.1
- perp_dex      +1.5%  lead HYPE RSI 42.8  laggard HYPE RSI 42.8
- ai            +0.2%  lead WLD RSI 31.6  laggard WLD RSI 31.6
- oracle_rwa    -0.2%  lead LINK RSI 39.8  laggard LINK RSI 39.8
+ perp_dex     +15.8%  lead HYPE RSI 51.6  laggard HYPE RSI 51.6
+ privacy      +14.9%  lead ZEC RSI 46.0  laggard ZEC RSI 46.0
+ meme         +11.2%  lead PEPE RSI 49.4  laggard DOGE RSI 46.0
+ defi         +11.1%  lead ENA RSI 39.6  laggard ENA RSI 39.6
+ payments      +8.2%  lead BCH RSI 44.8  laggard XRP RSI 38.2
 
 MOST EXTENDED
- PIEVERSE RSI 71.0  EMA20  +25.1%  7d   +7.4%
-   25% above EMA20, 69% above EMA50
- CASHCAT RSI 49.4  EMA20   +9.4%  7d  +38.2%
-   +38% in 7d
- PONS    RSI 41.5  EMA20   -2.6%  7d  +27.2%
-   +27% in 7d
- LIT     RSI 49.9  EMA20   +2.5%  7d  +15.2%
-   volume fading into highs, 4h gap -9.5% down
- TSLA    RSI 61.2  EMA20   +5.3%  7d   +5.5%
-   above rising 200, 1d gap -7.2% down
+ RIVER   RSI 75.0  EMA20  +64.9%  7d  +98.8%
+   RSI 75 overbought, 65% above EMA20
+ KORU    RSI 52.7  EMA20  +13.7%  7d  +41.2%
+   +41% in 7d, volume fading into highs
+ CASHCAT RSI 51.1  EMA20  +12.9%  7d  +56.3%
+   +56% in 7d, volume fading into highs
+ PONS    RSI 42.3  EMA20   -0.2%  7d  +43.0%
+   +43% in 7d, volume fading into highs
+ SOXL    RSI 43.2  EMA20   -5.8%  7d  +28.4%
+   +28% in 7d, volume fading into highs
 
 MOST COMPRESSED
- ZHONGJI RSI 51.4  EMA20   +5.0%  7d   +7.8%
-   RSI 51 neutral, hugging EMA20
- LIT     RSI 49.9  EMA20   +2.5%  7d  +15.2%
-   volume fading into highs, 4h gap -9.5% down
- CASHCAT RSI 49.4  EMA20   +9.4%  7d  +38.2%
-   +38% in 7d
- CL      RSI 43.2  EMA20   -1.1%  7d   +4.5%
-   RSI 43 neutral, volatility 15th pctile, 4h gap -1.9% down
- PONS    RSI 41.5  EMA20   -2.6%  7d  +27.2%
-   +27% in 7d
+ PUMP    RSI 49.3  EMA20   +4.6%  7d  +23.1%
+   +23% in 7d, volume fading into highs, 4h gap -11.8% down
+ LIT     RSI 52.9  EMA20   +5.5%  7d  +21.7%
+   volume fading into highs, 4h gap +6.7% up
+ NEAR    RSI 50.5  EMA20   +4.0%  7d  +15.8%
+   volume fading into highs, 4h gap +4.8% up
+ CL      RSI 43.4  EMA20   -1.1%  7d   +2.7%
+   RSI 43 neutral, volatility 13th pctile, 1d gap +9.8% up
+ PONS    RSI 42.3  EMA20   -0.2%  7d  +43.0%
+   +43% in 7d, volume fading into highs
 
 TRENDING WITH ROOM
- TSLA    RSI 61.2  EMA20   +5.3%  7d   +5.5%
-   above rising 200, 1d gap -7.2% down
- UNITREE RSI 63.1  EMA20  +10.9%  7d   +5.6%
-   volume 2.6x, 4h gap -11.6% down
- O       RSI 48.6  EMA20   -6.7%  7d   -5.5%
-   RSI 49 neutral, mid-range, 4h gap -11.7% down
- PIEVERSE RSI 71.0  EMA20  +25.1%  7d   +7.4%
-   25% above EMA20, 69% above EMA50
- SOXS    RSI 44.5  EMA20  -14.0%  7d   -1.2%
-   RSI 44 neutral, mid-range
+ TSLA    RSI 63.5  EMA20   +6.3%  7d   +7.5%
+   above rising 200, 1d gap -8.7% down
+ PIEVERSE RSI 57.7  EMA20   +5.3%  7d   +4.6%
+   RSI 58 neutral, above rising 200
+ UNITREE RSI 59.1  EMA20   +6.7%  7d   +7.9%
+   RSI 59 neutral, 4h gap -8.7% down
+ O       RSI 49.5  EMA20   -4.5%  7d   -6.3%
+   RSI 49 neutral, hugging EMA20
+ SPCX    RSI 52.9  EMA20   +2.5%  7d   +9.4%
+   RSI 53 neutral, hugging EMA20
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
