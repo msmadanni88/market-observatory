@@ -27,16 +27,16 @@
    "published_time_tehran": "2026-12-01 07:37 Tehran",
    "last_seen_ts": 1796098064.1653507,
    "republished": 1,
-   "activated_ts": null,
-   "activated_time_tehran": null,
+   "activated_ts": 1796098500,
+   "activated_time_tehran": "2026-12-01 07:45 Tehran",
    "resolved_ts": null,
-   "status": "pending",
+   "status": "active",
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": null,
-   "mae_r": null,
-   "bars_to_activate": null,
+   "mfe_r": 0.361,
+   "mae_r": 0.973,
+   "bars_to_activate": 1,
    "bars_to_resolve": null,
    "supports": [
     "structure bullish",
@@ -9379,6 +9379,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-01 07:37 Tehran",
- "updated_ts": 1796098064.1693702
+ "updated_tehran": "2026-12-01 14:05 Tehran",
+ "updated_ts": 1796121358.3445444
 }
