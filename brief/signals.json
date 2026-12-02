@@ -28,17 +28,17 @@
    "published_time_tehran": "2026-12-02 02:34 Tehran",
    "last_seen_ts": 1796166243.3367848,
    "republished": 1,
-   "activated_ts": null,
-   "activated_time_tehran": null,
-   "resolved_ts": null,
-   "status": "pending",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
-   "mfe_r": null,
-   "mae_r": null,
-   "bars_to_activate": null,
-   "bars_to_resolve": null,
+   "activated_ts": 1796178600,
+   "activated_time_tehran": "2026-12-02 06:00 Tehran",
+   "resolved_ts": 1796198400,
+   "status": "loss",
+   "result": "stop",
+   "result_r": -1.0,
+   "resolve_note": "stop touched first",
+   "mfe_r": 1.414,
+   "mae_r": 2.272,
+   "bars_to_activate": 14,
+   "bars_to_resolve": 23,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -9280,12 +9280,12 @@
  ],
  "tracking_since": "2026-09-13 19:37 Tehran",
  "overall": {
-  "trades": 105,
+  "trades": 106,
   "wins": 34,
-  "losses": 71,
-  "win_rate": 32.38095238095238,
-  "expectancy_r": 0.09164286225664814,
-  "open": 2,
+  "losses": 72,
+  "win_rate": 32.075471698113205,
+  "expectancy_r": 0.0813443446881892,
+  "open": 1,
   "expired": 9,
   "invalidated": 2
  },
@@ -9336,6 +9336,17 @@
   },
   {
    "trades": 13,
+   "wins": 4,
+   "losses": 9,
+   "win_rate": 30.76923076923077,
+   "expectancy_r": 0.07692307692238148,
+   "open": 1,
+   "expired": 2,
+   "invalidated": 1,
+   "name": "BTCUSDT"
+  },
+  {
+   "trades": 13,
    "wins": 3,
    "losses": 10,
    "win_rate": 23.076923076923077,
@@ -9344,17 +9355,6 @@
    "expired": 0,
    "invalidated": 0,
    "name": "LINKUSDT"
-  },
-  {
-   "trades": 12,
-   "wins": 4,
-   "losses": 8,
-   "win_rate": 33.33333333333333,
-   "expectancy_r": 0.16666666666591326,
-   "open": 2,
-   "expired": 2,
-   "invalidated": 1,
-   "name": "BTCUSDT"
   },
   {
    "trades": 10,
@@ -9370,12 +9370,12 @@
  ],
  "by_style": [
   {
-   "trades": 29,
+   "trades": 30,
    "wins": 7,
-   "losses": 22,
-   "win_rate": 24.137931034482758,
-   "expectancy_r": -0.17256843058256252,
-   "open": 1,
+   "losses": 23,
+   "win_rate": 23.333333333333332,
+   "expectancy_r": -0.2001494828964771,
+   "open": 0,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -9438,12 +9438,12 @@
    "name": "Trend Continuation"
   },
   {
-   "trades": 43,
+   "trades": 44,
    "wins": 19,
-   "losses": 24,
-   "win_rate": 44.18604651162791,
-   "expectancy_r": 0.46459389416714564,
-   "open": 2,
+   "losses": 25,
+   "win_rate": 43.18181818181818,
+   "expectancy_r": 0.43130766929971054,
+   "open": 1,
    "expired": 2,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -9460,6 +9460,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-02 02:34 Tehran",
- "updated_ts": 1796166243.3411279
+ "updated_tehran": "2026-12-02 12:11 Tehran",
+ "updated_ts": 1796200877.440057
 }
