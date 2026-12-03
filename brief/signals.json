@@ -28,17 +28,17 @@
    "published_time_tehran": "2026-12-03 07:45 Tehran",
    "last_seen_ts": 1796271310.6000893,
    "republished": 1,
-   "activated_ts": null,
-   "activated_time_tehran": null,
-   "resolved_ts": null,
-   "status": "pending",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
-   "mfe_r": null,
-   "mae_r": null,
-   "bars_to_activate": null,
-   "bars_to_resolve": null,
+   "activated_ts": 1796272200,
+   "activated_time_tehran": "2026-12-03 08:00 Tehran",
+   "resolved_ts": 1796274000,
+   "status": "win",
+   "result": "tp1",
+   "result_r": 2.333327233351004,
+   "resolve_note": "first target touched",
+   "mfe_r": 2.733,
+   "mae_r": -0.058,
+   "bars_to_activate": 1,
+   "bars_to_resolve": 3,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -657,15 +657,15 @@
    "republished": 1,
    "activated_ts": 1795622400,
    "activated_time_tehran": "2026-11-25 19:30 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
-   "mfe_r": 1.277,
+   "resolved_ts": 1796284800,
+   "status": "win",
+   "result": "tp1",
+   "result_r": 2.5000000000023905,
+   "resolve_note": "first target touched",
+   "mfe_r": 4.056,
    "mae_r": 0.818,
    "bars_to_activate": 7,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 47,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -9360,12 +9360,12 @@
  ],
  "tracking_since": "2026-09-13 19:37 Tehran",
  "overall": {
-  "trades": 106,
-  "wins": 34,
+  "trades": 108,
+  "wins": 36,
   "losses": 72,
-  "win_rate": 32.075471698113205,
-  "expectancy_r": 0.0813443446881892,
-  "open": 2,
+  "win_rate": 33.33333333333333,
+  "expectancy_r": 0.12459099787316158,
+  "open": 0,
   "expired": 9,
   "invalidated": 2
  },
@@ -9383,6 +9383,17 @@
   },
   {
    "trades": 16,
+   "wins": 3,
+   "losses": 13,
+   "win_rate": 18.75,
+   "expectancy_r": -0.35462367089011027,
+   "open": 0,
+   "expired": 3,
+   "invalidated": 0,
+   "name": "SOLUSDT"
+  },
+  {
+   "trades": 16,
    "wins": 4,
    "losses": 12,
    "win_rate": 25.0,
@@ -9393,15 +9404,15 @@
    "name": "SUIUSDT"
   },
   {
-   "trades": 15,
-   "wins": 2,
-   "losses": 13,
-   "win_rate": 13.333333333333334,
-   "expectancy_r": -0.5338203978395178,
-   "open": 1,
-   "expired": 3,
-   "invalidated": 0,
-   "name": "SOLUSDT"
+   "trades": 14,
+   "wins": 5,
+   "losses": 9,
+   "win_rate": 35.714285714285715,
+   "expectancy_r": 0.249999999999525,
+   "open": 0,
+   "expired": 2,
+   "invalidated": 1,
+   "name": "BTCUSDT"
   },
   {
    "trades": 14,
@@ -9413,17 +9424,6 @@
    "expired": 2,
    "invalidated": 0,
    "name": "XRPUSDT"
-  },
-  {
-   "trades": 13,
-   "wins": 4,
-   "losses": 9,
-   "win_rate": 30.76923076923077,
-   "expectancy_r": 0.07692307692238148,
-   "open": 1,
-   "expired": 2,
-   "invalidated": 1,
-   "name": "BTCUSDT"
   },
   {
    "trades": 13,
@@ -9450,12 +9450,12 @@
  ],
  "by_style": [
   {
-   "trades": 30,
-   "wins": 7,
+   "trades": 31,
+   "wins": 8,
    "losses": 23,
-   "win_rate": 23.333333333333332,
-   "expectancy_r": -0.2001494828964771,
-   "open": 1,
+   "win_rate": 25.806451612903224,
+   "expectancy_r": -0.11842442753365512,
+   "open": 0,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -9494,12 +9494,12 @@
    "name": "30m"
   },
   {
-   "trades": 14,
-   "wins": 6,
+   "trades": 15,
+   "wins": 7,
    "losses": 8,
-   "win_rate": 42.857142857142854,
-   "expectancy_r": 0.4690579427239146,
-   "open": 1,
+   "win_rate": 46.666666666666664,
+   "expectancy_r": 0.604454079875813,
+   "open": 0,
    "expired": 2,
    "invalidated": 0,
    "name": "4h"
@@ -9518,12 +9518,12 @@
    "name": "Trend Continuation"
   },
   {
-   "trades": 44,
-   "wins": 19,
+   "trades": 46,
+   "wins": 21,
    "losses": 25,
-   "win_rate": 43.18181818181818,
-   "expectancy_r": 0.43130766929971054,
-   "open": 2,
+   "win_rate": 45.65217391304348,
+   "expectancy_r": 0.5176274930987099,
+   "open": 0,
    "expired": 2,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -9540,6 +9540,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-03 07:45 Tehran",
- "updated_ts": 1796271310.6044078
+ "updated_tehran": "2026-12-03 14:42 Tehran",
+ "updated_ts": 1796296375.5534108
 }
