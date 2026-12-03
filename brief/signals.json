@@ -1,6 +1,86 @@
 {
  "records": [
   {
+   "id": "SOLUSDT|15m|short@1796271310",
+   "ref": "MO-261203-0745-SOL-15m-S",
+   "key": "SOLUSDT|15m|short",
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "15m",
+   "confidence": 70.5,
+   "entry": 71.2633336,
+   "entry_zone": [
+    71.23133351,
+    71.2953337
+   ],
+   "stop": 71.66333476,
+   "targets": [
+    70.33,
+    70.26333071,
+    69.86332955
+   ],
+   "rr": 2.33,
+   "atr": 0.26666744,
+   "risk_per_unit": 0.4000011600000022,
+   "published_ts": 1796271310.6000893,
+   "published_time_tehran": "2026-12-03 07:45 Tehran",
+   "last_seen_ts": 1796271310.6000893,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 24 aligned",
+    "room ratio 2.63",
+    "tape -23%",
+    "top traders 2.94 long - fuel below",
+    "perp/spot 11.1x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 0.131,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 13.0,
+    "other_side_score": -11.0,
+    "funding": -0.003709,
+    "ls_top": 2.94,
+    "oi_1h": -0.112,
+    "perp_spot_ratio": 11.115,
+    "fng": null,
+    "adx": 24.160720443168458,
+    "rsi14": 47.0742594382826
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 24.99992769,
+    "notional": 1781.58,
+    "leverage": 1.78,
+    "liquidation": 110.90713264,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "BTCUSDT|15m|short@1796166243",
    "ref": "MO-261202-0234-BTC-15m-S",
    "key": "BTCUSDT|15m|short",
@@ -9285,7 +9365,7 @@
   "losses": 72,
   "win_rate": 32.075471698113205,
   "expectancy_r": 0.0813443446881892,
-  "open": 1,
+  "open": 2,
   "expired": 9,
   "invalidated": 2
  },
@@ -9318,7 +9398,7 @@
    "losses": 13,
    "win_rate": 13.333333333333334,
    "expectancy_r": -0.5338203978395178,
-   "open": 0,
+   "open": 1,
    "expired": 3,
    "invalidated": 0,
    "name": "SOLUSDT"
@@ -9375,7 +9455,7 @@
    "losses": 23,
    "win_rate": 23.333333333333332,
    "expectancy_r": -0.2001494828964771,
-   "open": 0,
+   "open": 1,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -9443,7 +9523,7 @@
    "losses": 25,
    "win_rate": 43.18181818181818,
    "expectancy_r": 0.43130766929971054,
-   "open": 1,
+   "open": 2,
    "expired": 2,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -9460,6 +9540,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-02 15:30 Tehran",
- "updated_ts": 1796212803.2052639
+ "updated_tehran": "2026-12-03 07:45 Tehran",
+ "updated_ts": 1796271310.6044078
 }
