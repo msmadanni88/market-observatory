@@ -107,15 +107,15 @@
    "republished": 1,
    "activated_ts": null,
    "activated_time_tehran": null,
-   "resolved_ts": null,
-   "status": "pending",
-   "result": "open",
+   "resolved_ts": 1796356800,
+   "status": "expired",
+   "result": "never activated",
    "result_r": null,
-   "resolve_note": "",
+   "resolve_note": "price never reached the entry zone in 24 bars",
    "mfe_r": null,
    "mae_r": null,
    "bars_to_activate": null,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 0,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -9601,8 +9601,8 @@
   "losses": 72,
   "win_rate": 33.33333333333333,
   "expectancy_r": 0.12459099787316158,
-  "open": 3,
-  "expired": 9,
+  "open": 2,
+  "expired": 10,
   "invalidated": 2
  },
  "by_symbol": [
@@ -9645,8 +9645,8 @@
    "losses": 9,
    "win_rate": 35.714285714285715,
    "expectancy_r": 0.249999999999525,
-   "open": 2,
-   "expired": 2,
+   "open": 1,
+   "expired": 3,
    "invalidated": 1,
    "name": "BTCUSDT"
   },
@@ -9724,8 +9724,8 @@
    "losses": 13,
    "win_rate": 23.52941176470588,
    "expectancy_r": -0.1907584310018946,
-   "open": 1,
-   "expired": 1,
+   "open": 0,
+   "expired": 2,
    "invalidated": 0,
    "name": "30m"
   },
@@ -9748,8 +9748,8 @@
    "losses": 40,
    "win_rate": 24.528301886792452,
    "expectancy_r": -0.15764221657716088,
-   "open": 2,
-   "expired": 7,
+   "open": 1,
+   "expired": 8,
    "invalidated": 1,
    "name": "Trend Continuation"
   },
@@ -9776,6 +9776,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-03 19:32 Tehran",
- "updated_ts": 1796313774.778222
+ "updated_tehran": "2026-12-04 09:03 Tehran",
+ "updated_ts": 1796362425.4886189
 }
