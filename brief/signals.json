@@ -187,15 +187,15 @@
    "republished": 1,
    "activated_ts": null,
    "activated_time_tehran": null,
-   "resolved_ts": null,
-   "status": "pending",
-   "result": "open",
+   "resolved_ts": 1796400000,
+   "status": "expired",
+   "result": "never activated",
    "result_r": null,
-   "resolve_note": "",
+   "resolve_note": "price never reached the entry zone in 24 bars",
    "mfe_r": null,
    "mae_r": null,
    "bars_to_activate": null,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 0,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -9601,8 +9601,8 @@
   "losses": 72,
   "win_rate": 33.33333333333333,
   "expectancy_r": 0.12459099787316158,
-  "open": 2,
-  "expired": 10,
+  "open": 1,
+  "expired": 11,
   "invalidated": 2
  },
  "by_symbol": [
@@ -9656,8 +9656,8 @@
    "losses": 8,
    "win_rate": 42.857142857142854,
    "expectancy_r": 0.4430476213797369,
-   "open": 1,
-   "expired": 2,
+   "open": 0,
+   "expired": 3,
    "invalidated": 0,
    "name": "XRPUSDT"
   },
@@ -9713,8 +9713,8 @@
    "losses": 10,
    "win_rate": 47.368421052631575,
    "expectancy_r": 0.5706193018911019,
-   "open": 1,
-   "expired": 3,
+   "open": 0,
+   "expired": 4,
    "invalidated": 0,
    "name": "1h"
   },
@@ -9748,8 +9748,8 @@
    "losses": 40,
    "win_rate": 24.528301886792452,
    "expectancy_r": -0.15764221657716088,
-   "open": 1,
-   "expired": 8,
+   "open": 0,
+   "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
   },
@@ -9776,6 +9776,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-04 11:12 Tehran",
- "updated_ts": 1796370143.7909236
+ "updated_tehran": "2026-12-04 20:19 Tehran",
+ "updated_ts": 1796402967.6318254
 }
