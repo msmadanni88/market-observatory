@@ -1,6 +1,241 @@
 {
  "records": [
   {
+   "id": "HYPEUSDT|30m|short@1796478226",
+   "ref": "MO-261205-1713-HYPE-30m-S",
+   "key": "HYPEUSDT|30m|short",
+   "symbol": "HYPEUSDT",
+   "tf": "30m",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "30m",
+   "confidence": 67.5,
+   "entry": 57.15710464,
+   "entry_zone": [
+    56.9767259,
+    57.33748337
+   ],
+   "stop": 59.4118388,
+   "targets": [
+    51.52026924,
+    49.26553508
+   ],
+   "rr": 2.5,
+   "atr": 1.50315611,
+   "risk_per_unit": 2.254734159999998,
+   "published_ts": 1796478226.8132508,
+   "published_time_tehran": "2026-12-05 17:13 Tehran",
+   "last_seen_ts": 1796478226.8132508,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 42 aligned",
+    "tape -64%",
+    "top traders 2.66 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 0.929,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 12.0,
+    "other_side_score": -11.0,
+    "funding": 0.009872,
+    "ls_top": 2.66,
+    "oi_1h": -7.312,
+    "perp_spot_ratio": 5.914,
+    "fng": null,
+    "adx": 42.12315655024768,
+    "rsi14": 39.21021137543591
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 4.43511265,
+    "notional": 253.5,
+    "leverage": 0.25,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "ETHUSDT|15m|short@1796478226",
+   "ref": "MO-261205-1713-ETH-15m-S",
+   "key": "ETHUSDT|15m|short",
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "15m",
+   "confidence": 63.1,
+   "entry": 1292.4679026,
+   "entry_zone": [
+    1289.24919314,
+    1295.68661207
+   ],
+   "stop": 1332.70177091,
+   "targets": [
+    1191.88323184,
+    1151.64936353
+   ],
+   "rr": 2.5,
+   "atr": 26.82257887,
+   "risk_per_unit": 40.23386831000016,
+   "published_ts": 1796478226.8132508,
+   "published_time_tehran": "2026-12-05 17:13 Tehran",
+   "last_seen_ts": 1796478226.8132508,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 44 aligned",
+    "tape -88%",
+    "top traders 4.03 long - fuel below",
+    "perp/spot 12.8x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "stretched low, RSI 24 - late"
+   ],
+   "entry_distance_pct": 0.732,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -9.0,
+    "funding": 0.000249,
+    "ls_top": 4.03,
+    "oi_1h": -8.1,
+    "perp_spot_ratio": 12.772,
+    "fng": null,
+    "adx": 43.569686060143965,
+    "rsi14": 23.96504742833939
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 0.24854682,
+    "notional": 321.24,
+    "leverage": 0.32,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "SOLUSDT|15m|short@1796478226",
+   "ref": "MO-261205-1713-SOL-15m-S",
+   "key": "SOLUSDT|15m|short",
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "15m",
+   "confidence": 62.4,
+   "entry": 54.56019084,
+   "entry_zone": [
+    54.44526826,
+    54.67511341
+   ],
+   "stop": 55.99672299,
+   "targets": [
+    51.64,
+    50.96886045,
+    49.53232829
+   ],
+   "rr": 2.03,
+   "atr": 0.9576881,
+   "risk_per_unit": 1.436532150000005,
+   "published_ts": 1796478226.8132508,
+   "published_time_tehran": "2026-12-05 17:13 Tehran",
+   "last_seen_ts": 1796478226.8132508,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 40 aligned",
+    "tape -18%",
+    "top traders 3.44 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "room ratio 0.75 against this side"
+   ],
+   "entry_distance_pct": 0.618,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -10.0,
+    "funding": 0.004563,
+    "ls_top": 3.44,
+    "oi_1h": -1.741,
+    "perp_spot_ratio": 6.932,
+    "fng": null,
+    "adx": 40.329144216229075,
+    "rsi14": 31.564436949565405
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 6.96120861,
+    "notional": 379.8,
+    "leverage": 0.38,
+    "liquidation": null,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "BTCUSDT|15m|short@1796420234",
    "ref": "MO-261205-0107-BTC-15m-S",
    "key": "BTCUSDT|15m|short",
@@ -184,15 +419,15 @@
    "republished": 1,
    "activated_ts": null,
    "activated_time_tehran": null,
-   "resolved_ts": null,
-   "status": "pending",
-   "result": "open",
+   "resolved_ts": 1796463000,
+   "status": "expired",
+   "result": "never activated",
    "result_r": null,
-   "resolve_note": "",
+   "resolve_note": "price never reached the entry zone in 24 bars",
    "mfe_r": null,
    "mae_r": null,
    "bars_to_activate": null,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 0,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -9832,8 +10067,8 @@
   "losses": 72,
   "win_rate": 34.54545454545455,
   "expectancy_r": 0.1677802589907462,
-  "open": 2,
-  "expired": 11,
+  "open": 4,
+  "expired": 12,
   "invalidated": 2
  },
  "by_symbol": [
@@ -9843,7 +10078,7 @@
    "losses": 13,
    "win_rate": 48.0,
    "expectancy_r": 0.6083701166141277,
-   "open": 0,
+   "open": 1,
    "expired": 0,
    "invalidated": 1,
    "name": "ETHUSDT"
@@ -9855,7 +10090,7 @@
    "win_rate": 18.75,
    "expectancy_r": -0.35462367089011027,
    "open": 1,
-   "expired": 3,
+   "expired": 4,
    "invalidated": 0,
    "name": "SOLUSDT"
   },
@@ -9909,7 +10144,7 @@
    "losses": 7,
    "win_rate": 30.0,
    "expectancy_r": 0.04999999645521336,
-   "open": 0,
+   "open": 1,
    "expired": 2,
    "invalidated": 0,
    "name": "HYPEUSDT"
@@ -9922,7 +10157,7 @@
    "losses": 23,
    "win_rate": 30.303030303030305,
    "expectancy_r": 0.04026798379204009,
-   "open": 0,
+   "open": 2,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -9956,7 +10191,7 @@
    "win_rate": 23.52941176470588,
    "expectancy_r": -0.1907584310018946,
    "open": 1,
-   "expired": 2,
+   "expired": 3,
    "invalidated": 0,
    "name": "30m"
   },
@@ -9979,7 +10214,7 @@
    "losses": 40,
    "win_rate": 27.27272727272727,
    "expectancy_r": -0.06100066836197989,
-   "open": 0,
+   "open": 3,
    "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -9990,8 +10225,8 @@
    "losses": 25,
    "win_rate": 45.65217391304348,
    "expectancy_r": 0.5176274930987099,
-   "open": 2,
-   "expired": 2,
+   "open": 1,
+   "expired": 3,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
   },
@@ -10007,6 +10242,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-05 10:46 Tehran",
- "updated_ts": 1796454979.760089
+ "updated_tehran": "2026-12-05 17:13 Tehran",
+ "updated_ts": 1796478226.8176463
 }

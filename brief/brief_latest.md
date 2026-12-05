@@ -1,78 +1,78 @@
-MARKET BRIEF  2026-12-05 01:07 Tehran
-scanned 57 perps
+MARKET BRIEF  2026-12-05 17:13 Tehran
+scanned 62 perps
 
 SETUPS
- SHORT BTCUSDT 15m   confidence 75.0
-   entry 48633  stop 49670.2  tp1 46039.9
-   R:R 1:2.5  leverage 0.47x  risk $10.0
-   entry sits 0.50% (0.35 ATR) from market
+ SHORT HYPEUSDT 30m   confidence 67.5
+   entry 57.1571  stop 59.4118  tp1 51.5203
+   R:R 1:2.5  leverage 0.25x  risk $10.0
+   entry sits 0.93% (0.35 ATR) from market
    + structure bearish
    + below cloud
    + future cloud red
 
- SHORT XRPUSDT 15m   confidence 72.8
-   entry 0.777197  stop 0.791111  tp1 0.742411
-   R:R 1:2.5  leverage 0.56x  risk $10.0
-   entry sits 0.42% (0.35 ATR) from market
+ SHORT ETHUSDT 15m   confidence 63.1
+   entry 1292.47  stop 1332.7  tp1 1191.88
+   R:R 1:2.5  leverage 0.32x  risk $10.0
+   entry sits 0.73% (0.35 ATR) from market
    + structure bearish
    + below cloud
    + future cloud red
 
- SHORT SOLUSDT 30m   confidence 67.5
-   entry 61.9486  stop 63.5539  tp1 57.9352
-   R:R 1:2.5  leverage 0.39x  risk $10.0
-   entry sits 0.61% (0.35 ATR) from market
+ SHORT SOLUSDT 15m   confidence 62.4
+   entry 54.5602  stop 55.9967  tp1 51.64
+   R:R 1:2.03  leverage 0.38x  risk $10.0
+   entry sits 0.62% (0.35 ATR) from market
    + structure bearish
    + below cloud
    + future cloud red
 
 POSITIONS
  XMRUSDT long @ 508
-   now 312.73  pnl -38.44%  status STOP HIT
-   R:R from here 1:1.84
+   now 240.87  pnl -52.58%  status STOP HIT
+   R:R from here 1:1.57
 
 SECTOR ROTATION  7d median
- privacy      +31.3%  lead ZEC RSI 54.9  laggard ZEC RSI 54.9
- l2            +4.0%  lead ARB RSI 41.4  laggard ARB RSI 41.4
- perp_dex      -1.5%  lead HYPE RSI 40.3  laggard HYPE RSI 40.3
- payments      -7.0%  lead ALGO RSI 64.1  laggard XRP RSI 19.5
- meme          -8.0%  lead DOGE RSI 30.3  laggard DOGE RSI 30.3
+ l2           +36.7%  lead STRK RSI 60.7  laggard ARB RSI 26.4
+ privacy       +7.0%  lead ZEC RSI 42.8  laggard ZEC RSI 42.8
+ perp_dex      -9.2%  lead HYPE RSI 32.9  laggard HYPE RSI 32.9
+ exchange     -17.6%  lead OKB RSI 23.2  laggard BNB RSI 14.6
+ meme         -20.2%  lead PEPE RSI 25.3  laggard SHIB RSI 19.8
 
 MOST EXTENDED
- MINIMAX RSI 62.7  EMA20  +27.5%  7d  +42.7%
-   27% above EMA20, +43% in 7d
- ZEC     RSI 54.9  EMA20  +11.7%  7d  +31.3%
-   +31% in 7d, 1d gap +6.4% up
- ANTHROPIC RSI 60.1  EMA20  +16.1%  7d  +37.2%
-   +37% in 7d
- KORU    RSI 50.7  EMA20   +6.6%  7d  +26.6%
-   +27% in 7d
- SNXX    RSI 44.7  EMA20   +1.7%  7d  +39.7%
-   +40% in 7d
+ O       RSI 71.4  EMA20  +50.0%  7d  +10.8%
+   50% above EMA20, 68% above EMA50
+ ALGO    RSI 66.0  EMA20  +18.0%  7d  +31.1%
+   18% above EMA20, +31% in 7d
+ MEME    RSI 56.6  EMA20  +23.2%  7d  +56.0%
+   23% above EMA20, +56% in 7d
+ ANTHROPIC RSI 62.1  EMA20  +17.0%  7d  +39.7%
+   +40% in 7d, volume fading into highs
+ STRK    RSI 60.7  EMA20  +25.9%  7d  +36.7%
+   26% above EMA20, +37% in 7d
 
 MOST COMPRESSED
- PIEVERSE RSI 51.1  EMA20   -3.4%  7d  -26.1%
+ PIEVERSE RSI 50.9  EMA20   -3.4%  7d  -26.3%
    RSI 51 neutral, hugging EMA20
- NEAR    RSI 46.7  EMA20   -0.7%  7d   +5.7%
-   RSI 47 neutral, hugging EMA20
- STRK    RSI 47.6  EMA20   +1.1%  7d   +2.0%
-   RSI 48 neutral, hugging EMA20
- ZHIPU   RSI 47.1  EMA20   -1.0%  7d   +1.7%
-   RSI 47 neutral, hugging EMA20
- SAMSUNG RSI 50.8  EMA20   +1.9%  7d   +8.6%
-   RSI 51 neutral, hugging EMA20
+ SPCX    RSI 44.6  EMA20   -2.6%  7d   -1.0%
+   RSI 45 neutral, hugging EMA20
+ CL      RSI 42.3  EMA20   -2.2%  7d   -0.4%
+   RSI 42 neutral, hugging EMA20, 4h gap +2.5% up
+ XAU     RSI 53.2  EMA20   +1.9%  7d   +3.4%
+   RSI 53 neutral, hugging EMA20, 1d gap +1.0% up
+ SKHYNIX RSI 52.9  EMA20   +4.0%  7d  +12.7%
+   RSI 53 neutral, hugging EMA20, 4h gap -8.7% down
 
 TRENDING WITH ROOM
- PIEVERSE RSI 51.1  EMA20   -3.4%  7d  -26.1%
+ STRK    RSI 60.7  EMA20  +25.9%  7d  +36.7%
+   26% above EMA20, +37% in 7d
+ ALGO    RSI 66.0  EMA20  +18.0%  7d  +31.1%
+   18% above EMA20, +31% in 7d
+ O       RSI 71.4  EMA20  +50.0%  7d  +10.8%
+   50% above EMA20, 68% above EMA50
+ PIEVERSE RSI 50.9  EMA20   -3.4%  7d  -26.3%
    RSI 51 neutral, hugging EMA20
- ZEC     RSI 54.9  EMA20  +11.7%  7d  +31.3%
-   +31% in 7d, 1d gap +6.4% up
- SOXS    RSI 45.3  EMA20  -11.6%  7d  -14.1%
-   RSI 45 neutral, mid-range
- NEAR    RSI 46.7  EMA20   -0.7%  7d   +5.7%
-   RSI 47 neutral, hugging EMA20
- ALGO    RSI 64.1  EMA20  +14.2%  7d  +17.7%
-   mid-range, volume 6.4x
+ MEME    RSI 56.6  EMA20  +23.2%  7d  +56.0%
+   23% above EMA20, +56% in 7d
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
