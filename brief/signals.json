@@ -1,6 +1,163 @@
 {
  "records": [
   {
+   "id": "SOLUSDT|1h|short@1796506121",
+   "ref": "MO-261206-0058-SOL-1h-S",
+   "key": "SOLUSDT|1h|short",
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "1h",
+   "confidence": 69.8,
+   "entry": 57.55950636,
+   "entry_zone": [
+    57.36201846,
+    57.75699425
+   ],
+   "stop": 60.02810504,
+   "targets": [
+    52.97,
+    51.38800965,
+    48.91941097
+   ],
+   "rr": 1.86,
+   "atr": 1.64573246,
+   "risk_per_unit": 2.4685986799999995,
+   "published_ts": 1796506121.839428,
+   "published_time_tehran": "2026-12-06 00:58 Tehran",
+   "last_seen_ts": 1796506121.839428,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 51 aligned",
+    "RSI 46 overbought, selling strength",
+    "room ratio 3.63",
+    "top traders 3.42 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 1.011,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 13.0,
+    "other_side_score": -12.0,
+    "funding": -0.002666,
+    "ls_top": 3.42,
+    "oi_1h": 0.652,
+    "perp_spot_ratio": 7.798,
+    "fng": null,
+    "adx": 50.68442325610113,
+    "rsi14": 45.959150760128736
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 4.0508812,
+    "notional": 233.17,
+    "leverage": 0.23,
+    "liquidation": null,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "SUIUSDT|1h|short@1796506121",
+   "ref": "MO-261206-0058-SUI-1h-S",
+   "key": "SUIUSDT|1h|short",
+   "symbol": "SUIUSDT",
+   "tf": "1h",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "1h",
+   "confidence": 66.0,
+   "entry": 0.57115781,
+   "entry_zone": [
+    0.56892656,
+    0.57338906
+   ],
+   "stop": 0.59904843,
+   "targets": [
+    0.5132,
+    0.50143127,
+    0.47354065
+   ],
+   "rr": 2.08,
+   "atr": 0.01859374,
+   "risk_per_unit": 0.027890619999999977,
+   "published_ts": 1796506121.839428,
+   "published_time_tehran": "2026-12-06 00:58 Tehran",
+   "last_seen_ts": 1796506121.839428,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "below cloud",
+    "future cloud red",
+    "ADX 36 aligned",
+    "RSI 50 overbought, selling strength",
+    "room ratio 5.44",
+    "top traders 2.72 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 1.153,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -10.0,
+    "funding": -0.005862,
+    "ls_top": 2.72,
+    "oi_1h": 0.63,
+    "perp_spot_ratio": 6.396,
+    "fng": null,
+    "adx": 36.185737202558364,
+    "rsi14": 49.9822505534633
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 358.54353295,
+    "notional": 204.78,
+    "leverage": 0.2,
+    "liquidation": null,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "HYPEUSDT|30m|short@1796478226",
    "ref": "MO-261205-1713-HYPE-30m-S",
    "key": "HYPEUSDT|30m|short",
@@ -29,15 +186,15 @@
    "republished": 1,
    "activated_ts": 1796479200,
    "activated_time_tehran": "2026-12-05 17:30 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
+   "resolved_ts": 1796490000,
+   "status": "loss",
+   "result": "stop",
+   "result_r": -1.0,
+   "resolve_note": "stop touched first",
    "mfe_r": 0.399,
-   "mae_r": 0.64,
+   "mae_r": 1.067,
    "bars_to_activate": 1,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 7,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -10062,12 +10219,12 @@
  ],
  "tracking_since": "2026-09-13 19:37 Tehran",
  "overall": {
-  "trades": 112,
+  "trades": 113,
   "wins": 38,
-  "losses": 74,
-  "win_rate": 33.92857142857143,
-  "expectancy_r": 0.14692704008019716,
-  "open": 1,
+  "losses": 75,
+  "win_rate": 33.6283185840708,
+  "expectancy_r": 0.13677724326532817,
+  "open": 2,
   "expired": 13,
   "invalidated": 2
  },
@@ -10089,7 +10246,7 @@
    "losses": 14,
    "win_rate": 17.647058823529413,
    "expectancy_r": -0.3925869843671626,
-   "open": 0,
+   "open": 1,
    "expired": 4,
    "invalidated": 0,
    "name": "SOLUSDT"
@@ -10100,7 +10257,7 @@
    "losses": 12,
    "win_rate": 25.0,
    "expectancy_r": -0.1881095014801424,
-   "open": 0,
+   "open": 1,
    "expired": 0,
    "invalidated": 0,
    "name": "SUIUSDT"
@@ -10139,12 +10296,12 @@
    "name": "LINKUSDT"
   },
   {
-   "trades": 10,
+   "trades": 11,
    "wins": 3,
-   "losses": 7,
-   "win_rate": 30.0,
-   "expectancy_r": 0.04999999645521336,
-   "open": 1,
+   "losses": 8,
+   "win_rate": 27.27272727272727,
+   "expectancy_r": -0.045454548677078765,
+   "open": 0,
    "expired": 2,
    "invalidated": 0,
    "name": "HYPEUSDT"
@@ -10179,18 +10336,18 @@
    "losses": 10,
    "win_rate": 47.368421052631575,
    "expectancy_r": 0.5706193018911019,
-   "open": 0,
+   "open": 2,
    "expired": 4,
    "invalidated": 0,
    "name": "1h"
   },
   {
-   "trades": 17,
+   "trades": 18,
    "wins": 4,
-   "losses": 13,
-   "win_rate": 23.52941176470588,
-   "expectancy_r": -0.1907584310018946,
-   "open": 1,
+   "losses": 14,
+   "win_rate": 22.22222222222222,
+   "expectancy_r": -0.23571629594623378,
+   "open": 0,
    "expired": 3,
    "invalidated": 0,
    "name": "30m"
@@ -10209,12 +10366,12 @@
  ],
  "by_strategy": [
   {
-   "trades": 57,
+   "trades": 58,
    "wins": 15,
-   "losses": 42,
-   "win_rate": 26.31578947368421,
-   "expectancy_r": -0.09394801333173498,
-   "open": 1,
+   "losses": 43,
+   "win_rate": 25.862068965517242,
+   "expectancy_r": -0.10956959930877404,
+   "open": 2,
    "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -10242,6 +10399,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-05 20:28 Tehran",
- "updated_ts": 1796489937.0687456
+ "updated_tehran": "2026-12-06 00:58 Tehran",
+ "updated_ts": 1796506121.843855
 }
