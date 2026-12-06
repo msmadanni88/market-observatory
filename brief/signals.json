@@ -1,6 +1,86 @@
 {
  "records": [
   {
+   "id": "LINKUSDT|2h|short@1796592531",
+   "ref": "MO-261207-0058-LINK-2h-S",
+   "key": "LINKUSDT|2h|short",
+   "symbol": "LINKUSDT",
+   "tf": "2h",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "2h",
+   "confidence": 62.4,
+   "entry": 7.63753751,
+   "entry_zone": [
+    7.61335322,
+    7.66172179
+   ],
+   "stop": 7.9398411,
+   "targets": [
+    6.915,
+    6.88177852,
+    6.57947492
+   ],
+   "rr": 2.39,
+   "atr": 0.20153573,
+   "risk_per_unit": 0.3023035900000002,
+   "published_ts": 1796592531.3872647,
+   "published_time_tehran": "2026-12-07 00:58 Tehran",
+   "last_seen_ts": 1796592531.3872647,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 37 aligned",
+    "RSI 48 overbought, selling strength",
+    "top traders 2.27 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "room ratio 0.52 against this side"
+   ],
+   "entry_distance_pct": 0.932,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -11.0,
+    "funding": -0.003999,
+    "ls_top": 2.27,
+    "oi_1h": -0.103,
+    "perp_spot_ratio": 6.74,
+    "fng": null,
+    "adx": 36.77712109638951,
+    "rsi14": 47.982280458109436
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 33.07932869,
+    "notional": 252.64,
+    "leverage": 0.25,
+    "liquidation": null,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "XRPUSDT|2h|short@1796565318",
    "ref": "MO-261206-1725-XRP-2h-S",
    "key": "XRPUSDT|2h|short",
@@ -28,16 +108,16 @@
    "published_time_tehran": "2026-12-06 17:25 Tehran",
    "last_seen_ts": 1796565318.932058,
    "republished": 1,
-   "activated_ts": null,
-   "activated_time_tehran": null,
+   "activated_ts": 1796565600,
+   "activated_time_tehran": "2026-12-06 17:30 Tehran",
    "resolved_ts": null,
-   "status": "pending",
+   "status": "active",
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": null,
-   "mae_r": null,
-   "bars_to_activate": null,
+   "mfe_r": 0.364,
+   "mae_r": 0.203,
+   "bars_to_activate": 1,
    "bars_to_resolve": null,
    "supports": [
     "below cloud",
@@ -10305,7 +10385,7 @@
   "losses": 77,
   "win_rate": 33.04347826086956,
   "expectancy_r": 0.1170072042520181,
-  "open": 1,
+  "open": 2,
   "expired": 13,
   "invalidated": 2
  },
@@ -10371,7 +10451,7 @@
    "losses": 10,
    "win_rate": 23.076923076923077,
    "expectancy_r": -0.25172008084534614,
-   "open": 0,
+   "open": 1,
    "expired": 0,
    "invalidated": 0,
    "name": "LINKUSDT"
@@ -10406,7 +10486,7 @@
    "losses": 18,
    "win_rate": 30.76923076923077,
    "expectancy_r": 0.01774232372341677,
-   "open": 1,
+   "open": 2,
    "expired": 3,
    "invalidated": 0,
    "name": "2h"
@@ -10452,7 +10532,7 @@
    "losses": 45,
    "win_rate": 25.0,
    "expectancy_r": -0.13925061266514824,
-   "open": 1,
+   "open": 2,
    "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -10480,6 +10560,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-06 17:25 Tehran",
- "updated_ts": 1796565318.9354393
+ "updated_tehran": "2026-12-07 00:58 Tehran",
+ "updated_ts": 1796592531.392505
 }
