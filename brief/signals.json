@@ -1,6 +1,87 @@
 {
  "records": [
   {
+   "id": "XRPUSDT|2h|short@1796565318",
+   "ref": "MO-261206-1725-XRP-2h-S",
+   "key": "XRPUSDT|2h|short",
+   "symbol": "XRPUSDT",
+   "tf": "2h",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "2h",
+   "confidence": 63.1,
+   "entry": 0.77863995,
+   "entry_zone": [
+    0.77581482,
+    0.78146507
+   ],
+   "stop": 0.81395401,
+   "targets": [
+    0.6991,
+    0.69035479,
+    0.65504072
+   ],
+   "rr": 2.25,
+   "atr": 0.02354271,
+   "risk_per_unit": 0.035314060000000036,
+   "published_ts": 1796565318.932058,
+   "published_time_tehran": "2026-12-06 17:25 Tehran",
+   "last_seen_ts": 1796565318.932058,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "below cloud",
+    "future cloud red",
+    "ADX 49 aligned",
+    "RSI 51 overbought, selling strength",
+    "tape -63%",
+    "top traders 2.59 long - fuel below",
+    "OI +3.8% - fuel",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "room ratio 0.42 against this side"
+   ],
+   "entry_distance_pct": 1.07,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -8.0,
+    "funding": -0.00251,
+    "ls_top": 2.59,
+    "oi_1h": 3.751,
+    "perp_spot_ratio": 5.488,
+    "fng": null,
+    "adx": 49.233742200336614,
+    "rsi14": 51.475303775455
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 283.17329655,
+    "notional": 220.49,
+    "leverage": 0.22,
+    "liquidation": null,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "SOLUSDT|1h|short@1796506121",
    "ref": "MO-261206-0058-SOL-1h-S",
    "key": "SOLUSDT|1h|short",
@@ -10224,7 +10305,7 @@
   "losses": 77,
   "win_rate": 33.04347826086956,
   "expectancy_r": 0.1170072042520181,
-  "open": 0,
+  "open": 1,
   "expired": 13,
   "invalidated": 2
  },
@@ -10279,7 +10360,7 @@
    "losses": 8,
    "win_rate": 46.666666666666664,
    "expectancy_r": 0.5801778278671056,
-   "open": 0,
+   "open": 1,
    "expired": 3,
    "invalidated": 0,
    "name": "XRPUSDT"
@@ -10325,7 +10406,7 @@
    "losses": 18,
    "win_rate": 30.76923076923077,
    "expectancy_r": 0.01774232372341677,
-   "open": 0,
+   "open": 1,
    "expired": 3,
    "invalidated": 0,
    "name": "2h"
@@ -10371,7 +10452,7 @@
    "losses": 45,
    "win_rate": 25.0,
    "expectancy_r": -0.13925061266514824,
-   "open": 0,
+   "open": 1,
    "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -10399,6 +10480,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-06 16:39 Tehran",
- "updated_ts": 1796562552.315232
+ "updated_tehran": "2026-12-06 17:25 Tehran",
+ "updated_ts": 1796565318.9354393
 }
