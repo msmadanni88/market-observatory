@@ -1,6 +1,83 @@
 {
  "records": [
   {
+   "id": "XRPUSDT|4h|short@1796659525",
+   "ref": "MO-261207-1935-XRP-4h-S",
+   "key": "XRPUSDT|4h|short",
+   "symbol": "XRPUSDT",
+   "tf": "4h",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "4h",
+   "confidence": 66.7,
+   "entry": 0.80619013,
+   "entry_zone": [
+    0.80293637,
+    0.80944389
+   ],
+   "stop": 0.84686213,
+   "targets": [
+    0.70451014,
+    0.66383814,
+    0.6456
+   ],
+   "rr": 2.5,
+   "atr": 0.02711466,
+   "risk_per_unit": 0.04067200000000004,
+   "published_ts": 1796659525.7545033,
+   "published_time_tehran": "2026-12-07 19:35 Tehran",
+   "last_seen_ts": 1796659525.7545033,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "below cloud",
+    "future cloud red",
+    "ADX 45 aligned",
+    "RSI 49 overbought, selling strength",
+    "top traders 2.60 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 1.191,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 10.0,
+    "other_side_score": -10.0,
+    "funding": -0.005172,
+    "ls_top": 2.6,
+    "oi_1h": -0.772,
+    "perp_spot_ratio": 6.604,
+    "fng": null,
+    "adx": 44.54302176205697,
+    "rsi14": 49.4266076690316
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 245.86941235,
+    "notional": 198.22,
+    "leverage": 0.2,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R",
+     "observed structure"
+    ]
+   }
+  },
+  {
    "id": "LINKUSDT|2h|short@1796592531",
    "ref": "MO-261207-0058-LINK-2h-S",
    "key": "LINKUSDT|2h|short",
@@ -9,7 +86,7 @@
    "side": "short",
    "strategy": "Trend Continuation",
    "trade_style": "2h",
-   "confidence": 62.4,
+   "confidence": 69.0,
    "entry": 7.63753751,
    "entry_zone": [
     7.61335322,
@@ -26,8 +103,8 @@
    "risk_per_unit": 0.3023035900000002,
    "published_ts": 1796592531.3872647,
    "published_time_tehran": "2026-12-07 00:58 Tehran",
-   "last_seen_ts": 1796592531.3872647,
-   "republished": 1,
+   "last_seen_ts": 1796659525.7599416,
+   "republished": 2,
    "activated_ts": 1796608800,
    "activated_time_tehran": "2026-12-07 05:30 Tehran",
    "resolved_ts": null,
@@ -10385,7 +10462,7 @@
   "losses": 78,
   "win_rate": 32.758620689655174,
   "expectancy_r": 0.10737783180156966,
-  "open": 1,
+  "open": 2,
   "expired": 13,
   "invalidated": 2
  },
@@ -10429,7 +10506,7 @@
    "losses": 9,
    "win_rate": 43.75,
    "expectancy_r": 0.48141671362541144,
-   "open": 0,
+   "open": 1,
    "expired": 3,
    "invalidated": 0,
    "name": "XRPUSDT"
@@ -10519,7 +10596,7 @@
    "losses": 8,
    "win_rate": 46.666666666666664,
    "expectancy_r": 0.604454079875813,
-   "open": 0,
+   "open": 1,
    "expired": 2,
    "invalidated": 0,
    "name": "4h"
@@ -10532,7 +10609,7 @@
    "losses": 46,
    "win_rate": 24.59016393442623,
    "expectancy_r": -0.1533612583591622,
-   "open": 1,
+   "open": 2,
    "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -10560,6 +10637,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-07 18:28 Tehran",
- "updated_ts": 1796655493.9206522
+ "updated_tehran": "2026-12-07 19:35 Tehran",
+ "updated_ts": 1796659525.7599416
 }
