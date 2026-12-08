@@ -86,7 +86,7 @@
    "side": "short",
    "strategy": "Trend Continuation",
    "trade_style": "2h",
-   "confidence": 69.0,
+   "confidence": 66.0,
    "entry": 7.63753751,
    "entry_zone": [
     7.61335322,
@@ -103,8 +103,8 @@
    "risk_per_unit": 0.3023035900000002,
    "published_ts": 1796592531.3872647,
    "published_time_tehran": "2026-12-07 00:58 Tehran",
-   "last_seen_ts": 1796659525.7599416,
-   "republished": 2,
+   "last_seen_ts": 1796699395.448561,
+   "republished": 3,
    "activated_ts": 1796608800,
    "activated_time_tehran": "2026-12-07 05:30 Tehran",
    "resolved_ts": null,
@@ -112,7 +112,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 0.918,
+   "mfe_r": 1.007,
    "mae_r": 0.395,
    "bars_to_activate": 3,
    "bars_to_resolve": null,
@@ -10637,6 +10637,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-07 19:35 Tehran",
- "updated_ts": 1796659525.7599416
+ "updated_tehran": "2026-12-08 06:39 Tehran",
+ "updated_ts": 1796699395.448561
 }
