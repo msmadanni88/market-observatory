@@ -1,6 +1,164 @@
 {
  "records": [
   {
+   "id": "ETHUSDT|4h|short@1796745118",
+   "ref": "MO-261208-1921-ETH-4h-S",
+   "key": "ETHUSDT|4h|short",
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "4h",
+   "confidence": 69.8,
+   "entry": 1431.0250197,
+   "entry_zone": [
+    1425.25301295,
+    1436.79702646
+   ],
+   "stop": 1503.17510415,
+   "targets": [
+    1250.64980859,
+    1242.15,
+    1178.49972414
+   ],
+   "rr": 2.5,
+   "atr": 48.1000563,
+   "risk_per_unit": 72.1500844499999,
+   "published_ts": 1796745118.4897766,
+   "published_time_tehran": "2026-12-08 19:21 Tehran",
+   "last_seen_ts": 1796745118.4897766,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 30 aligned",
+    "tape -43%",
+    "top traders 2.99 long - fuel below",
+    "perp/spot 32.6x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 1.19,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 13.0,
+    "other_side_score": -11.0,
+    "funding": 0.005047,
+    "ls_top": 2.99,
+    "oi_1h": -2.589,
+    "perp_spot_ratio": 32.611,
+    "fng": null,
+    "adx": 30.27595383951665,
+    "rsi14": 41.70779384189791
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 0.13859998,
+    "notional": 198.34,
+    "leverage": 0.2,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "observed structure",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "LINKUSDT|15m|short@1796745118",
+   "ref": "MO-261208-1921-LINK-15m-S",
+   "key": "LINKUSDT|15m|short",
+   "symbol": "LINKUSDT",
+   "tf": "15m",
+   "side": "short",
+   "strategy": "Divergence Reversal",
+   "trade_style": "15m",
+   "confidence": 63.1,
+   "entry": 7.34650901,
+   "entry_zone": [
+    7.34119163,
+    7.35182638
+   ],
+   "stop": 7.41297619,
+   "targets": [
+    7.18034105,
+    7.11387386
+   ],
+   "rr": 2.5,
+   "atr": 0.04431146,
+   "risk_per_unit": 0.06646718000000007,
+   "published_ts": 1796745118.4897766,
+   "published_time_tehran": "2026-12-08 19:21 Tehran",
+   "last_seen_ts": 1796745118.4897766,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 26 aligned",
+    "bearish divergence",
+    "tape -33%",
+    "top traders 2.06 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "stretched low, RSI 30 - late"
+   ],
+   "entry_distance_pct": 0.212,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -11.0,
+    "funding": 0.004302,
+    "ls_top": 2.06,
+    "oi_1h": -1.887,
+    "perp_spot_ratio": 6.921,
+    "fng": null,
+    "adx": 26.18939063729837,
+    "rsi14": 29.68966831344919
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 150.45018178,
+    "notional": 1105.28,
+    "leverage": 1.11,
+    "liquidation": 13.95649492,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "XRPUSDT|4h|short@1796659525",
    "ref": "MO-261207-1935-XRP-4h-S",
    "key": "XRPUSDT|4h|short",
@@ -9,7 +167,7 @@
    "side": "short",
    "strategy": "Trend Continuation",
    "trade_style": "4h",
-   "confidence": 66.7,
+   "confidence": 70.5,
    "entry": 0.80619013,
    "entry_zone": [
     0.80293637,
@@ -26,18 +184,18 @@
    "risk_per_unit": 0.04067200000000004,
    "published_ts": 1796659525.7545033,
    "published_time_tehran": "2026-12-07 19:35 Tehran",
-   "last_seen_ts": 1796659525.7545033,
-   "republished": 1,
-   "activated_ts": null,
-   "activated_time_tehran": null,
+   "last_seen_ts": 1796745118.4928896,
+   "republished": 2,
+   "activated_ts": 1796731200,
+   "activated_time_tehran": "2026-12-08 15:30 Tehran",
    "resolved_ts": null,
-   "status": "pending",
+   "status": "active",
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": null,
-   "mae_r": null,
-   "bars_to_activate": null,
+   "mfe_r": 0.585,
+   "mae_r": -0.01,
+   "bars_to_activate": 5,
    "bars_to_resolve": null,
    "supports": [
     "below cloud",
@@ -112,7 +270,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 1.007,
+   "mfe_r": 1.166,
    "mae_r": 0.395,
    "bars_to_activate": 3,
    "bars_to_resolve": null,
@@ -10462,7 +10620,7 @@
   "losses": 78,
   "win_rate": 32.758620689655174,
   "expectancy_r": 0.10737783180156966,
-  "open": 2,
+  "open": 4,
   "expired": 13,
   "invalidated": 2
  },
@@ -10473,7 +10631,7 @@
    "losses": 14,
    "win_rate": 46.15384615384615,
    "expectancy_r": 0.5465097275135843,
-   "open": 0,
+   "open": 1,
    "expired": 0,
    "invalidated": 1,
    "name": "ETHUSDT"
@@ -10528,7 +10686,7 @@
    "losses": 10,
    "win_rate": 23.076923076923077,
    "expectancy_r": -0.25172008084534614,
-   "open": 1,
+   "open": 2,
    "expired": 0,
    "invalidated": 0,
    "name": "LINKUSDT"
@@ -10552,7 +10710,7 @@
    "losses": 25,
    "win_rate": 28.57142857142857,
    "expectancy_r": -0.019175900996076488,
-   "open": 0,
+   "open": 1,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -10596,7 +10754,7 @@
    "losses": 8,
    "win_rate": 46.666666666666664,
    "expectancy_r": 0.604454079875813,
-   "open": 1,
+   "open": 2,
    "expired": 2,
    "invalidated": 0,
    "name": "4h"
@@ -10620,7 +10778,7 @@
    "losses": 25,
    "win_rate": 45.65217391304348,
    "expectancy_r": 0.5176274930987099,
-   "open": 0,
+   "open": 1,
    "expired": 4,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -10631,12 +10789,12 @@
    "losses": 7,
    "win_rate": 22.22222222222222,
    "expectancy_r": -0.22222215929440928,
-   "open": 0,
+   "open": 1,
    "expired": 0,
    "invalidated": 1,
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-08 07:41 Tehran",
- "updated_ts": 1796703061.2410686
+ "updated_tehran": "2026-12-08 19:21 Tehran",
+ "updated_ts": 1796745118.4928896
 }
