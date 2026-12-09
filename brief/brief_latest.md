@@ -1,78 +1,78 @@
-MARKET BRIEF  2026-12-08 19:21 Tehran
-scanned 41 perps
+MARKET BRIEF  2026-12-09 03:48 Tehran
+scanned 42 perps
 
 SETUPS
- SHORT XRPUSDT 4h   confidence 70.5
-   entry 0.79422  stop 0.830521  tp1 0.703467
+ SHORT BTCUSDT 4h   confidence 77.2
+   entry 47943.9  stop 50202.6  tp1 42297.2
+   R:R 1:2.5  leverage 0.21x  risk $10.0
+   entry sits 1.11% (0.35 ATR) from market
+   + structure bearish
+   + below cloud
+   + future cloud red
+
+ SHORT SOLUSDT 4h   confidence 75.0
+   entry 60.525  stop 63.2893  tp1 53.6142
    R:R 1:2.5  leverage 0.22x  risk $10.0
    entry sits 1.08% (0.35 ATR) from market
    + structure bearish
    + below cloud
    + future cloud red
 
- SHORT ETHUSDT 4h   confidence 69.8
-   entry 1431.03  stop 1503.18  tp1 1250.65
-   R:R 1:2.5  leverage 0.2x  risk $10.0
-   entry sits 1.19% (0.35 ATR) from market
-   + structure bearish
-   + below cloud
-   + future cloud red
-
- SHORT LINKUSDT 15m   confidence 63.1
-   entry 7.34651  stop 7.41298  tp1 7.18034
-   R:R 1:2.5  leverage 1.11x  risk $10.0
-   entry sits 0.21% (0.35 ATR) from market
+ SHORT ETHUSDT 4h   confidence 73.5
+   entry 1447.17  stop 1511.11  tp1 1287.32
+   R:R 1:2.5  leverage 0.23x  risk $10.0
+   entry sits 1.04% (0.35 ATR) from market
    + structure bearish
    + below cloud
    + future cloud red
 
 POSITIONS
  XMRUSDT long @ 508
-   now 340.0  pnl -33.07%  status STOP HIT
-   R:R from here 1:2.02
+   now 347.77  pnl -31.54%  status STOP HIT
+   R:R from here 1:2.08
 
 SECTOR ROTATION  7d median
- l2           +92.6%  lead STRK RSI 62.2  laggard STRK RSI 62.2
- meme          +6.5%  lead PEPE RSI 51.1  laggard DOGE RSI 32.2
- privacy      -10.9%  lead ZEC RSI 40.6  laggard ZEC RSI 40.6
- payments     -13.1%  lead BCH RSI 38.9  laggard XRP RSI 28.6
- perp_dex     -13.9%  lead HYPE RSI 37.9  laggard HYPE RSI 37.9
+ l2           +96.7%  lead STRK RSI 58.6  laggard STRK RSI 58.6
+ meme         +10.9%  lead PEPE RSI 51.6  laggard DOGE RSI 32.8
+ privacy       +0.2%  lead ZEC RSI 43.3  laggard ZEC RSI 43.3
+ defi          -6.1%  lead ENA RSI 49.8  laggard UNI RSI 31.1
+ perp_dex      -7.3%  lead HYPE RSI 40.3  laggard HYPE RSI 40.3
 
 MOST EXTENDED
- SNXX    RSI 84.5  EMA20 +302.8%  7d +606.8%
-   RSI 85 extreme, 303% above EMA20
- ZETA    RSI 85.1  EMA20 +118.2%  7d +168.7%
-   RSI 85 extreme, 118% above EMA20
- EDEN    RSI 79.0  EMA20  +75.7%  7d  +84.6%
-   RSI 79 overbought, 76% above EMA20
- PIEVERSE RSI 66.7  EMA20  +30.2%  7d  +47.2%
-   30% above EMA20, 65% above EMA50
- STRK    RSI 62.2  EMA20  +30.8%  7d  +92.6%
-   31% above EMA20, +93% in 7d, 4h gap -7.5% down
+ EDEN    RSI 81.6  EMA20  +76.5%  7d +103.7%
+   RSI 82 extreme, 77% above EMA20
+ SNXX    RSI 84.9  EMA20 +218.1%  7d +689.3%
+   RSI 85 extreme, 218% above EMA20
+ ZETA    RSI 72.4  EMA20  +46.5%  7d  +85.8%
+   RSI 72 overbought, 46% above EMA20
+ PIEVERSE RSI 66.6  EMA20  +26.7%  7d  +43.6%
+   27% above EMA20, 61% above EMA50
+ STRK    RSI 58.6  EMA20  +20.6%  7d  +96.7%
+   21% above EMA20, +97% in 7d, 4h gap -3.0% down
 
 MOST COMPRESSED
- PEPE    RSI 51.1  EMA20   +4.0%  7d   +6.5%
-   RSI 51 neutral, hugging EMA20, 1d gap +11.4% up
- SPCX    RSI 46.4  EMA20   -1.5%  7d   -3.4%
-   RSI 46 neutral, hugging EMA20
- XAU     RSI 52.1  EMA20   +1.1%  7d   +5.0%
-   RSI 52 neutral, hugging EMA20, 1d gap +2.3% up
- SKHYNIX RSI 51.8  EMA20   +2.2%  7d   -4.3%
-   RSI 52 neutral, hugging EMA20, 4h gap -7.9% down
- SOXS    RSI 50.5  EMA20   +2.6%  7d  +23.6%
-   +24% in 7d
+ PEPE    RSI 51.6  EMA20   +4.3%  7d  +10.9%
+   RSI 52 neutral, hugging EMA20, 1d gap +10.4% up
+ SPCX    RSI 48.6  EMA20   -0.2%  7d   -3.3%
+   RSI 49 neutral, volatility 24th pctile
+ CL      RSI 40.8  EMA20   -2.4%  7d   -6.1%
+   RSI 41 neutral, volatility 3th pctile, 4h gap +3.8% up
+ NEAR    RSI 42.5  EMA20   -4.6%  7d   -6.5%
+   RSI 43 neutral, hugging EMA20, 4h gap +5.6% up
+ XAU     RSI 50.6  EMA20   +0.7%  7d   +3.2%
+   RSI 51 neutral, hugging EMA20, 1d gap +2.8% up
 
 TRENDING WITH ROOM
- STRK    RSI 62.2  EMA20  +30.8%  7d  +92.6%
-   31% above EMA20, +93% in 7d, 4h gap -7.5% down
- TSLA    RSI 37.5  EMA20   -8.6%  7d  -15.0%
-   +1% 30d, RSI still 38, 4h gap +9.3% up
- PIEVERSE RSI 66.7  EMA20  +30.2%  7d  +47.2%
-   30% above EMA20, 65% above EMA50
- UNITREE RSI 54.9  EMA20   +2.7%  7d   -0.6%
-   RSI 55 neutral, hugging EMA20, 4h gap -6.8% down
- ZETA    RSI 85.1  EMA20 +118.2%  7d +168.7%
-   RSI 85 extreme, 118% above EMA20
+ STRK    RSI 58.6  EMA20  +20.6%  7d  +96.7%
+   21% above EMA20, +97% in 7d, 4h gap -3.0% down
+ PIEVERSE RSI 66.6  EMA20  +26.7%  7d  +43.6%
+   27% above EMA20, 61% above EMA50
+ UNITREE RSI 55.1  EMA20   +2.7%  7d   -3.1%
+   RSI 55 neutral, hugging EMA20, 4h gap -7.0% down
+ SOXS    RSI 51.1  EMA20   +3.7%  7d  +16.4%
+   volume fading into highs
+ SKHYNIX RSI 52.4  EMA20   +2.8%  7d   -2.4%
+   RSI 52 neutral, hugging EMA20, 4h gap -8.8% down
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
