@@ -431,7 +431,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 1.269,
+   "mfe_r": 1.375,
    "mae_r": 0.395,
    "bars_to_activate": 3,
    "bars_to_resolve": null,
@@ -10956,6 +10956,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-09 03:48 Tehran",
- "updated_ts": 1796775484.546897
+ "updated_tehran": "2026-12-09 05:55 Tehran",
+ "updated_ts": 1796783130.563718
 }
