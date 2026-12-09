@@ -1,6 +1,84 @@
 {
  "records": [
   {
+   "id": "LINKUSDT|4h|short@1796840461",
+   "ref": "MO-261209-2151-LINK-4h-S",
+   "key": "LINKUSDT|4h|short",
+   "symbol": "LINKUSDT",
+   "tf": "4h",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "4h",
+   "confidence": 67.5,
+   "entry": 7.53654314,
+   "entry_zone": [
+    7.50892835,
+    7.56415793
+   ],
+   "stop": 7.88172802,
+   "targets": [
+    6.861,
+    6.67358094,
+    6.32839607
+   ],
+   "rr": 1.96,
+   "atr": 0.23012325,
+   "risk_per_unit": 0.3451848799999997,
+   "published_ts": 1796840461.7169847,
+   "published_time_tehran": "2026-12-09 21:51 Tehran",
+   "last_seen_ts": 1796840461.7169847,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 45 aligned",
+    "room ratio 4.61",
+    "top traders 2.16 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 1.08,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 12.0,
+    "other_side_score": -10.0,
+    "funding": -0.001786,
+    "ls_top": 2.16,
+    "oi_1h": -0.751,
+    "perp_spot_ratio": 8.584,
+    "fng": null,
+    "adx": 45.1893688166541,
+    "rsi14": 46.70179042436184
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 28.96998288,
+    "notional": 218.33,
+    "leverage": 0.22,
+    "liquidation": null,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "BTCUSDT|4h|short@1796775484",
    "ref": "MO-261209-0348-BTC-4h-S",
    "key": "BTCUSDT|4h|short",
@@ -10781,7 +10859,7 @@
   "losses": 81,
   "win_rate": 31.932773109243694,
   "expectancy_r": 0.07946074360489144,
-  "open": 3,
+  "open": 4,
   "expired": 13,
   "invalidated": 2
  },
@@ -10847,7 +10925,7 @@
    "losses": 11,
    "win_rate": 21.428571428571427,
    "expectancy_r": -0.30516864649924996,
-   "open": 1,
+   "open": 2,
    "expired": 0,
    "invalidated": 0,
    "name": "LINKUSDT"
@@ -10915,7 +10993,7 @@
    "losses": 10,
    "win_rate": 41.17647058823529,
    "expectancy_r": 0.41569477636101143,
-   "open": 2,
+   "open": 3,
    "expired": 2,
    "invalidated": 0,
    "name": "4h"
@@ -10928,7 +11006,7 @@
    "losses": 47,
    "win_rate": 24.193548387096776,
    "expectancy_r": -0.16701672193401443,
-   "open": 3,
+   "open": 4,
    "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -10956,6 +11034,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-09 19:48 Tehran",
- "updated_ts": 1796833094.1806703
+ "updated_tehran": "2026-12-09 21:51 Tehran",
+ "updated_ts": 1796840461.7213366
 }
