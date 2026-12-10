@@ -1,6 +1,87 @@
 {
  "records": [
   {
+   "id": "HYPEUSDT|15m|short@1796933127",
+   "ref": "MO-261210-2335-HYPE-15m-S",
+   "key": "HYPEUSDT|15m|short",
+   "symbol": "HYPEUSDT",
+   "tf": "15m",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "15m",
+   "confidence": 66.2,
+   "entry": 61.02146014,
+   "entry_zone": [
+    60.95975952,
+    61.08316076
+   ],
+   "stop": 61.79271789,
+   "targets": [
+    59.09331577,
+    58.948,
+    58.32205802
+   ],
+   "rr": 2.5,
+   "atr": 0.51417183,
+   "risk_per_unit": 0.7712577499999966,
+   "published_ts": 1796933127.3412447,
+   "published_time_tehran": "2026-12-10 23:35 Tehran",
+   "last_seen_ts": 1796933127.3412447,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 33 aligned",
+    "room ratio 6.04",
+    "tape -37%",
+    "top traders 2.42 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "stretched low, RSI 29 - late"
+   ],
+   "entry_distance_pct": 0.296,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -10.0,
+    "funding": 0.001513,
+    "ls_top": 2.42,
+    "oi_1h": -0.652,
+    "perp_spot_ratio": 5.545,
+    "fng": null,
+    "adx": 32.68774402646975,
+    "rsi14": 29.093050766107012
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 12.96583409,
+    "notional": 791.19,
+    "leverage": 0.79,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "observed structure",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "LINKUSDT|4h|short@1796840461",
    "ref": "MO-261209-2151-LINK-4h-S",
    "key": "LINKUSDT|4h|short",
@@ -35,7 +116,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 0.752,
+   "mfe_r": 0.882,
    "mae_r": 0.143,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -194,7 +275,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 0.443,
+   "mfe_r": 0.606,
    "mae_r": 0.975,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -10859,7 +10940,7 @@
   "losses": 81,
   "win_rate": 31.932773109243694,
   "expectancy_r": 0.07946074360489144,
-  "open": 4,
+  "open": 5,
   "expired": 13,
   "invalidated": 2
  },
@@ -10936,7 +11017,7 @@
    "losses": 8,
    "win_rate": 27.27272727272727,
    "expectancy_r": -0.045454548677078765,
-   "open": 0,
+   "open": 1,
    "expired": 2,
    "invalidated": 0,
    "name": "HYPEUSDT"
@@ -10949,7 +11030,7 @@
    "losses": 26,
    "win_rate": 27.77777777777778,
    "expectancy_r": -0.046421014857296584,
-   "open": 0,
+   "open": 1,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -11017,7 +11098,7 @@
    "losses": 26,
    "win_rate": 44.680851063829785,
    "expectancy_r": 0.48533754643703525,
-   "open": 0,
+   "open": 1,
    "expired": 4,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -11034,6 +11115,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-10 10:11 Tehran",
- "updated_ts": 1796884912.9414337
+ "updated_tehran": "2026-12-10 23:35 Tehran",
+ "updated_ts": 1796933127.3460293
 }
