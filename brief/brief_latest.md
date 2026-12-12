@@ -1,62 +1,62 @@
-MARKET BRIEF  2026-12-12 00:50 Tehran
-scanned 52 perps
+MARKET BRIEF  2026-12-12 10:14 Tehran
+scanned 47 perps
 
 SETUPS
- SHORT SOLUSDT 2h   confidence 67.7
-   entry 56.9112  stop 58.4165  tp1 53.1481
-   R:R 1:2.5  leverage 0.38x  risk $10.0
-   entry sits 0.62% (0.35 ATR) from market
+ SHORT SOLUSDT 4h   confidence 67.5
+   entry 58.3277  stop 60.5464  tp1 52.781
+   R:R 1:2.5  leverage 0.26x  risk $10.0
+   entry sits 0.90% (0.35 ATR) from market
    + structure bearish
    + below cloud
    + future cloud red
 
 POSITIONS
  XMRUSDT long @ 508
-   now 323.38  pnl -36.34%  status STOP HIT
-   R:R from here 1:1.9
+   now 334.34  pnl -34.19%  status STOP HIT
+   R:R from here 1:1.97
 
 SECTOR ROTATION  7d median
- meme         +29.1%  lead PEPE RSI 49.1  laggard DOGE RSI 32.2
- l2           +25.7%  lead STRK RSI 50.5  laggard STRK RSI 50.5
- defi         +13.1%  lead AAVE RSI 40.9  laggard UNI RSI 31.7
- payments      +9.9%  lead XLM RSI 46.2  laggard XRP RSI 30.4
- ai            +6.3%  lead WLD RSI 32.3  laggard WLD RSI 32.3
+ exchange     +26.9%  lead OKB RSI 54.2  laggard BNB RSI 30.4
+ meme         +21.7%  lead PEPE RSI 50.7  laggard DOGE RSI 34.2
+ payments     +18.3%  lead LTC RSI 42.9  laggard XRP RSI 31.5
+ defi         +14.0%  lead AAVE RSI 39.9  laggard AAVE RSI 39.9
+ l1_major      +4.4%  lead BTC RSI 31.9  laggard BTC RSI 31.9
 
 MOST EXTENDED
- AT      RSI 78.7  EMA20 +135.8%  7d +249.6%
-   RSI 79 overbought, 136% above EMA20
- MINIMAX RSI 79.6  EMA20  +56.4%  7d  +58.6%
-   RSI 80 overbought, 56% above EMA20, 4h gap +5.7% up
- PIEVERSE RSI 70.7  EMA20  +30.4%  7d  +66.6%
-   30% above EMA20, 67% above EMA50
- SNXX    RSI 71.4  EMA20 +113.6%  7d +490.8%
-   114% above EMA20, 130% above EMA50
- CAP     RSI 76.0  EMA20  +35.4%  7d  +48.0%
-   RSI 76 overbought, 35% above EMA20, 4h gap -11.6% down
+ PIEVERSE RSI 72.2  EMA20  +31.4%  7d  +58.0%
+   RSI 72 overbought, 31% above EMA20
+ MINIMAX RSI 79.5  EMA20  +49.5%  7d  +45.9%
+   RSI 79 overbought, 49% above EMA20, 4h gap +4.9% up
+ AT      RSI 78.9  EMA20 +109.7%  7d +277.4%
+   RSI 79 overbought, 110% above EMA20
+ CAP     RSI 74.9  EMA20  +30.3%  7d  +47.6%
+   RSI 75 overbought, 30% above EMA20, 4h gap -10.7% down
+ SNXX    RSI 71.7  EMA20  +94.9%  7d +437.9%
+   95% above EMA20, 121% above EMA50
 
 MOST COMPRESSED
- PEPE    RSI 49.1  EMA20   +1.1%  7d  +29.1%
-   +29% in 7d
- STRK    RSI 50.5  EMA20   +0.2%  7d  +25.7%
-   +26% in 7d, 4h gap -6.9% down
- LTC     RSI 44.1  EMA20   -1.5%  7d  +15.2%
-   RSI 44 neutral, hugging EMA20
- XLM     RSI 46.2  EMA20   -0.6%  7d  +19.3%
-   RSI 46 neutral, hugging EMA20
- EDEN    RSI 62.7  EMA20  +42.9%  7d +163.3%
-   43% above EMA20, 61% above EMA50
+ PEPE    RSI 50.7  EMA20   +2.5%  7d  +21.7%
+   volume fading into highs
+ STRK    RSI 50.0  EMA20   -1.0%  7d  -37.2%
+   RSI 50 neutral, hugging EMA20, 4h gap -5.9% down
+ SKHYNIX RSI 49.9  EMA20   -0.1%  7d   -3.6%
+   RSI 50 neutral, hugging EMA20, 4h gap -6.2% down
+ SKHY    RSI 50.8  EMA20   +1.3%  7d   -1.7%
+   RSI 51 neutral, hugging EMA20, 4h gap -7.8% down
+ SPCX    RSI 58.9  EMA20   +6.1%  7d   +9.3%
+   RSI 59 neutral, mid-range, 4h gap -6.0% down
 
 TRENDING WITH ROOM
- ALGO    RSI 54.6  EMA20   +6.1%  7d   -4.1%
-   RSI 55 neutral, mid-range
- EDEN    RSI 62.7  EMA20  +42.9%  7d +163.3%
-   43% above EMA20, 61% above EMA50
- WOO     RSI 68.4  EMA20  +32.6%  7d  +79.1%
-   33% above EMA20, +79% in 7d, 1d gap -11.2% down
- STRK    RSI 50.5  EMA20   +0.2%  7d  +25.7%
-   +26% in 7d, 4h gap -6.9% down
- PIEVERSE RSI 70.7  EMA20  +30.4%  7d  +66.6%
-   30% above EMA20, 67% above EMA50
+ PROS    RSI 60.0  EMA20  +13.6%  7d  +26.9%
+   +27% in 7d, volume fading into highs
+ EDEN    RSI 71.2  EMA20  +82.1%  7d +266.0%
+   82% above EMA20, 114% above EMA50
+ STRK    RSI 50.0  EMA20   -1.0%  7d  -37.2%
+   RSI 50 neutral, hugging EMA20, 4h gap -5.9% down
+ SNXX    RSI 71.7  EMA20  +94.9%  7d +437.9%
+   95% above EMA20, 121% above EMA50
+ AT      RSI 78.9  EMA20 +109.7%  7d +277.4%
+   RSI 79 overbought, 110% above EMA20
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
