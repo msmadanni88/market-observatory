@@ -1,59 +1,62 @@
-MARKET BRIEF  2026-12-14 08:04 Tehran
-scanned 36 perps
+MARKET BRIEF  2026-12-15 01:00 Tehran
+scanned 42 perps
 
 SETUPS
- nothing cleared the gates. 35 combinations were checked.
-   23x  no trend
-   9x  price inside the cloud
-   1x  first target R:R 1.26 below floor 1.8
+ SHORT SUIUSDT 2h   confidence 62.4
+   entry 0.562064  stop 0.573693  tp1 0.532989
+   R:R 1:2.5  leverage 0.48x  risk $10.0
+   entry sits 0.48% (0.35 ATR) from market
+   + structure bearish
+   + below cloud
+   + future cloud red
 
 POSITIONS
  XMRUSDT long @ 508
-   now 345.17  pnl -32.05%  status STOP HIT
-   R:R from here 1:2.06
+   now 354.04  pnl -30.31%  status STOP HIT
+   R:R from here 1:2.14
 
 SECTOR ROTATION  7d median
- payments     +14.8%  lead LTC RSI 48.1  laggard XRP RSI 32.9
- defi          +6.5%  lead ENA RSI 47.9  laggard UNI RSI 38.1
- perp_dex      +5.5%  lead HYPE RSI 44.9  laggard HYPE RSI 44.9
- ai            +2.9%  lead WLD RSI 36.2  laggard WLD RSI 36.2
- meme          +2.0%  lead PEPE RSI 50.9  laggard DOGE RSI 35.1
+ payments     +13.7%  lead LTC RSI 47.3  laggard XRP RSI 29.8
+ defi         +13.6%  lead ENA RSI 45.2  laggard UNI RSI 35.2
+ perp_dex      +6.8%  lead HYPE RSI 46.2  laggard HYPE RSI 46.2
+ ai            -0.7%  lead WLD RSI 33.7  laggard WLD RSI 33.7
+ meme          -1.0%  lead PEPE RSI 47.8  laggard DOGE RSI 32.0
 
 MOST EXTENDED
- EDEN    RSI 74.9  EMA20  +81.6%  7d +251.7%
-   RSI 75 overbought, 82% above EMA20
- PIEVERSE RSI 69.8  EMA20  +27.5%  7d  +20.5%
-   27% above EMA20, 64% above EMA50
- RIVER   RSI 61.6  EMA20  +28.5%  7d  +86.5%
-   29% above EMA20, +87% in 7d, 4h gap -11.8% down
- MINIMAX RSI 65.3  EMA20  +22.9%  7d  +28.3%
-   23% above EMA20, +28% in 7d
- AT      RSI 47.9  EMA20   -9.2%  7d  +45.5%
-   +45% in 7d, volume fading into highs
+ EDEN    RSI 79.1  EMA20 +112.8%  7d +327.3%
+   RSI 79 overbought, 113% above EMA20
+ SNXX    RSI 72.0  EMA20  +67.6%  7d +640.9%
+   68% above EMA20, 104% above EMA50
+ O       RSI 65.2  EMA20  +42.9%  7d  +17.5%
+   43% above EMA20, 63% above EMA50
+ PIEVERSE RSI 70.0  EMA20  +28.0%  7d  +21.1%
+   28% above EMA20, 65% above EMA50
+ INIT    RSI 65.0  EMA20  +27.3%  7d  +37.6%
+   27% above EMA20, +38% in 7d
 
 MOST COMPRESSED
- PEPE    RSI 50.9  EMA20   +2.4%  7d   +2.0%
-   RSI 51 neutral, hugging EMA20, 1d gap +11.9% up
- STRK    RSI 49.5  EMA20   -1.9%  7d  -26.9%
+ STRK    RSI 51.0  EMA20   +1.4%  7d  -24.1%
+   RSI 51 neutral, hugging EMA20
+ EWY     RSI 47.1  EMA20   -1.8%  7d   -2.3%
+   RSI 47 neutral, hugging EMA20, 4h gap -6.0% down
+ PEPE    RSI 47.8  EMA20   -0.3%  7d   -1.0%
+   RSI 48 neutral, hugging EMA20
+ MU      RSI 53.1  EMA20   +3.8%  7d  +12.2%
+   RSI 53 neutral, hugging EMA20
+ SOXS    RSI 50.4  EMA20   +2.2%  7d   -1.6%
    RSI 50 neutral, hugging EMA20
- INIT    RSI 49.6  EMA20   -3.1%  7d   +1.4%
-   RSI 50 neutral, hugging EMA20
- PUMP    RSI 43.7  EMA20   -2.2%  7d   +6.3%
-   RSI 44 neutral, hugging EMA20
- SKHYNIX RSI 49.5  EMA20   -0.5%  7d   +0.8%
-   RSI 50 neutral, hugging EMA20, 4h gap -5.5% down
 
 TRENDING WITH ROOM
- INIT    RSI 49.6  EMA20   -3.1%  7d   +1.4%
-   RSI 50 neutral, hugging EMA20
- STRK    RSI 49.5  EMA20   -1.9%  7d  -26.9%
-   RSI 50 neutral, hugging EMA20
- PIEVERSE RSI 69.8  EMA20  +27.5%  7d  +20.5%
-   27% above EMA20, 64% above EMA50
- MINIMAX RSI 65.3  EMA20  +22.9%  7d  +28.3%
-   23% above EMA20, +28% in 7d
- RIVER   RSI 61.6  EMA20  +28.5%  7d  +86.5%
-   29% above EMA20, +87% in 7d, 4h gap -11.8% down
+ INIT    RSI 65.0  EMA20  +27.3%  7d  +37.6%
+   27% above EMA20, +38% in 7d
+ O       RSI 65.2  EMA20  +42.9%  7d  +17.5%
+   43% above EMA20, 63% above EMA50
+ MINIMAX RSI 62.9  EMA20  +19.4%  7d  +24.1%
+   19% above EMA20, +24% in 7d
+ STRK    RSI 51.0  EMA20   +1.4%  7d  -24.1%
+   RSI 51 neutral, hugging EMA20
+ SNXX    RSI 72.0  EMA20  +67.6%  7d +640.9%
+   68% above EMA20, 104% above EMA50
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
