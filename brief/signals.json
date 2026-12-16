@@ -1,6 +1,242 @@
 {
  "records": [
   {
+   "id": "BTCUSDT|30m|short@1797435521",
+   "ref": "MO-261216-1908-BTC-30m-S",
+   "key": "BTCUSDT|30m|short",
+   "symbol": "BTCUSDT",
+   "tf": "30m",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "30m",
+   "confidence": 64.6,
+   "entry": 43030.7127026,
+   "entry_zone": [
+    42984.66263314,
+    43076.76277207
+   ],
+   "stop": 43606.3385709,
+   "targets": [
+    41591.64803185,
+    41016.02216356
+   ],
+   "rr": 2.5,
+   "atr": 383.75057887,
+   "risk_per_unit": 575.6258682999978,
+   "published_ts": 1797435521.9335363,
+   "published_time_tehran": "2026-12-16 19:08 Tehran",
+   "last_seen_ts": 1797435521.9335363,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 25 aligned",
+    "tape -51%",
+    "top traders 2.67 long - fuel below",
+    "perp/spot 13.7x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "stretched low, RSI 26 - late"
+   ],
+   "entry_distance_pct": 0.313,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 10.0,
+    "other_side_score": -9.0,
+    "funding": 0.00671,
+    "ls_top": 2.67,
+    "oi_1h": -0.054,
+    "perp_spot_ratio": 13.709,
+    "fng": null,
+    "adx": 24.89798643522567,
+    "rsi14": 25.991011847648508
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 0.0173724,
+    "notional": 747.55,
+    "leverage": 0.75,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "BTCUSDT|1h|short@1797435521",
+   "ref": "MO-261216-1908-BTC-1h-S",
+   "key": "BTCUSDT|1h|short",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "1h",
+   "confidence": 63.9,
+   "entry": 43066.19585562,
+   "entry_zone": [
+    43000.52299084,
+    43131.8687204
+   ],
+   "stop": 43887.10666542,
+   "targets": [
+    41013.91883111,
+    40193.00802131
+   ],
+   "rr": 2.5,
+   "atr": 547.2738732,
+   "risk_per_unit": 820.9108097999997,
+   "published_ts": 1797435521.9335363,
+   "published_time_tehran": "2026-12-16 19:08 Tehran",
+   "last_seen_ts": 1797435521.9335363,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 34 aligned",
+    "top traders 2.67 long - fuel below",
+    "perp/spot 13.7x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "stretched low, RSI 28 - late"
+   ],
+   "entry_distance_pct": 0.447,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 10.0,
+    "other_side_score": -8.0,
+    "funding": 0.00671,
+    "ls_top": 2.67,
+    "oi_1h": 0.117,
+    "perp_spot_ratio": 13.715,
+    "fng": null,
+    "adx": 33.93973515810266,
+    "rsi14": 27.868520508675616
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 0.01218159,
+    "notional": 524.61,
+    "leverage": 0.52,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "ETHUSDT|15m|short@1797435521",
+   "ref": "MO-261216-1908-ETH-15m-S",
+   "key": "ETHUSDT|15m|short",
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "15m",
+   "confidence": 63.1,
+   "entry": 1318.34155708,
+   "entry_zone": [
+    1317.10159465,
+    1319.58151951
+   ],
+   "stop": 1333.84108742,
+   "targets": [
+    1279.59273123,
+    1264.09320088
+   ],
+   "rr": 2.5,
+   "atr": 10.33302023,
+   "risk_per_unit": 15.499530339999865,
+   "published_ts": 1797435521.9335363,
+   "published_time_tehran": "2026-12-16 19:08 Tehran",
+   "last_seen_ts": 1797435521.9335363,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 45 aligned",
+    "tape -61%",
+    "top traders 3.69 long - fuel below",
+    "perp/spot 34.1x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "stretched low, RSI 17 - late"
+   ],
+   "entry_distance_pct": 0.275,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -9.0,
+    "funding": 0.004769,
+    "ls_top": 3.69,
+    "oi_1h": -0.277,
+    "perp_spot_ratio": 34.138,
+    "fng": null,
+    "adx": 44.69473887782349,
+    "rsi14": 16.76435182566854
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 0.64518084,
+    "notional": 850.57,
+    "leverage": 0.85,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "SUIUSDT|1h|short@1797381747",
    "ref": "MO-261216-0412-SUI-1h-S",
    "key": "SUIUSDT|1h|short",
@@ -34,7 +270,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 0.644,
+   "mfe_r": 1.803,
    "mae_r": 0.631,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -182,15 +418,15 @@
    "republished": 1,
    "activated_ts": 1797336000,
    "activated_time_tehran": "2026-12-15 15:30 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
-   "mfe_r": 1.635,
+   "resolved_ts": 1797429600,
+   "status": "win",
+   "result": "tp1",
+   "result_r": 2.5000000000050115,
+   "resolve_note": "first target touched",
+   "mfe_r": 2.771,
    "mae_r": 0.613,
    "bars_to_activate": 1,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 14,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -266,7 +502,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 0.533,
+   "mfe_r": 1.734,
    "mae_r": 0.554,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -345,7 +581,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 1.152,
+   "mfe_r": 1.901,
    "mae_r": 0.329,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -980,7 +1216,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 2.154,
+   "mfe_r": 2.386,
    "mae_r": 0.975,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -1218,7 +1454,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 1.839,
+   "mfe_r": 2.09,
    "mae_r": 0.686,
    "bars_to_activate": 5,
    "bars_to_resolve": null,
@@ -11640,12 +11876,12 @@
  ],
  "tracking_since": "2026-09-13 19:37 Tehran",
  "overall": {
-  "trades": 126,
-  "wins": 41,
+  "trades": 127,
+  "wins": 42,
   "losses": 85,
-  "win_rate": 32.53968253968254,
-  "expectancy_r": 0.09764270961892889,
-  "open": 7,
+  "win_rate": 33.07086614173229,
+  "expectancy_r": 0.11655890875582718,
+  "open": 9,
   "expired": 13,
   "invalidated": 2
  },
@@ -11656,7 +11892,7 @@
    "losses": 15,
    "win_rate": 44.44444444444444,
    "expectancy_r": 0.4892315894575256,
-   "open": 1,
+   "open": 2,
    "expired": 0,
    "invalidated": 1,
    "name": "ETHUSDT"
@@ -11695,12 +11931,12 @@
    "name": "SUIUSDT"
   },
   {
-   "trades": 16,
-   "wins": 6,
+   "trades": 17,
+   "wins": 7,
    "losses": 10,
-   "win_rate": 37.5,
-   "expectancy_r": 0.31249999999898215,
-   "open": 2,
+   "win_rate": 41.17647058823529,
+   "expectancy_r": 0.44117647058757214,
+   "open": 3,
    "expired": 4,
    "invalidated": 1,
    "name": "BTCUSDT"
@@ -11735,18 +11971,18 @@
    "losses": 28,
    "win_rate": 28.205128205128204,
    "expectancy_r": -0.030029654906296825,
-   "open": 0,
+   "open": 1,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
   },
   {
-   "trades": 29,
-   "wins": 9,
+   "trades": 30,
+   "wins": 10,
    "losses": 20,
-   "win_rate": 31.03448275862069,
-   "expectancy_r": 0.02935882892332661,
-   "open": 2,
+   "win_rate": 33.33333333333333,
+   "expectancy_r": 0.11171353462604944,
+   "open": 1,
    "expired": 3,
    "invalidated": 0,
    "name": "2h"
@@ -11757,7 +11993,7 @@
    "losses": 12,
    "win_rate": 42.857142857142854,
    "expectancy_r": 0.42103651123480645,
-   "open": 1,
+   "open": 2,
    "expired": 4,
    "invalidated": 0,
    "name": "1h"
@@ -11768,7 +12004,7 @@
    "losses": 15,
    "win_rate": 21.052631578947366,
    "expectancy_r": -0.27594175405432675,
-   "open": 0,
+   "open": 1,
    "expired": 3,
    "invalidated": 0,
    "name": "30m"
@@ -11787,11 +12023,11 @@
  ],
  "by_strategy": [
   {
-   "trades": 65,
-   "wins": 17,
+   "trades": 66,
+   "wins": 18,
    "losses": 48,
-   "win_rate": 26.153846153846157,
-   "expectancy_r": -0.10781359739112363,
+   "win_rate": 27.27272727272727,
+   "expectancy_r": -0.06830127015784884,
    "open": 3,
    "expired": 9,
    "invalidated": 1,
@@ -11803,7 +12039,7 @@
    "losses": 28,
    "win_rate": 44.0,
    "expectancy_r": 0.4662172935211552,
-   "open": 4,
+   "open": 6,
    "expired": 4,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -11820,6 +12056,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-16 11:26 Tehran",
- "updated_ts": 1797407782.504165
+ "updated_tehran": "2026-12-16 19:08 Tehran",
+ "updated_ts": 1797435521.9379656
 }
