@@ -34,7 +34,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 0.518,
+   "mfe_r": 0.644,
    "mae_r": 0.631,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -187,7 +187,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 1.438,
+   "mfe_r": 1.635,
    "mae_r": 0.613,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -345,7 +345,7 @@
    "result": "open",
    "result_r": null,
    "resolve_note": "",
-   "mfe_r": 1.023,
+   "mfe_r": 1.152,
    "mae_r": 0.329,
    "bars_to_activate": 1,
    "bars_to_resolve": null,
@@ -11820,6 +11820,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-16 10:16 Tehran",
- "updated_ts": 1797403617.6070812
+ "updated_tehran": "2026-12-16 11:26 Tehran",
+ "updated_ts": 1797407782.504165
 }
