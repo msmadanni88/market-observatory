@@ -652,15 +652,15 @@
    "republished": 2,
    "activated_ts": 1797336000,
    "activated_time_tehran": "2026-12-15 15:30 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
+   "resolved_ts": 1797508800,
+   "status": "loss",
+   "result": "stop",
+   "result_r": -1.0,
+   "resolve_note": "stop touched first",
    "mfe_r": 1.947,
-   "mae_r": 0.904,
+   "mae_r": 1.131,
    "bars_to_activate": 1,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 13,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -12031,23 +12031,23 @@
  ],
  "tracking_since": "2026-09-13 19:37 Tehran",
  "overall": {
-  "trades": 134,
+  "trades": 135,
   "wins": 43,
-  "losses": 91,
-  "win_rate": 32.08955223880597,
-  "expectancy_r": 0.08435060751167014,
-  "open": 3,
+  "losses": 92,
+  "win_rate": 31.851851851851855,
+  "expectancy_r": 0.07631838078936147,
+  "open": 2,
   "expired": 14,
   "invalidated": 2
  },
  "by_symbol": [
   {
-   "trades": 28,
+   "trades": 29,
    "wins": 12,
-   "losses": 16,
-   "win_rate": 42.857142857142854,
-   "expectancy_r": 0.4360447469768997,
-   "open": 1,
+   "losses": 17,
+   "win_rate": 41.37931034482759,
+   "expectancy_r": 0.3865259625983859,
+   "open": 0,
    "expired": 0,
    "invalidated": 1,
    "name": "ETHUSDT"
@@ -12165,12 +12165,12 @@
    "name": "30m"
   },
   {
-   "trades": 19,
+   "trades": 20,
    "wins": 9,
-   "losses": 10,
-   "win_rate": 47.368421052631575,
-   "expectancy_r": 0.6065188684331139,
-   "open": 3,
+   "losses": 11,
+   "win_rate": 45.0,
+   "expectancy_r": 0.5261929250114582,
+   "open": 2,
    "expired": 2,
    "invalidated": 0,
    "name": "4h"
@@ -12189,12 +12189,12 @@
    "name": "Trend Continuation"
   },
   {
-   "trades": 55,
+   "trades": 56,
    "wins": 22,
-   "losses": 33,
-   "win_rate": 40.0,
-   "expectancy_r": 0.3329248122919593,
-   "open": 2,
+   "losses": 34,
+   "win_rate": 39.285714285714285,
+   "expectancy_r": 0.30912258350103144,
+   "open": 1,
    "expired": 5,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -12211,6 +12211,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-17 14:46 Tehran",
- "updated_ts": 1797506164.0045874
+ "updated_tehran": "2026-12-17 17:36 Tehran",
+ "updated_ts": 1797516402.757185
 }
