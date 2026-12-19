@@ -731,15 +731,15 @@
    "republished": 1,
    "activated_ts": 1797336000,
    "activated_time_tehran": "2026-12-15 15:30 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
+   "resolved_ts": 1797638400,
+   "status": "loss",
+   "result": "stop",
+   "result_r": -1.0,
+   "resolve_note": "stop touched first",
    "mfe_r": 2.099,
-   "mae_r": 0.549,
+   "mae_r": 1.069,
    "bars_to_activate": 1,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 22,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -12031,12 +12031,12 @@
  ],
  "tracking_since": "2026-09-13 19:37 Tehran",
  "overall": {
-  "trades": 135,
+  "trades": 136,
   "wins": 43,
-  "losses": 92,
-  "win_rate": 31.851851851851855,
-  "expectancy_r": 0.07631838078936147,
-  "open": 2,
+  "losses": 93,
+  "win_rate": 31.61764705882353,
+  "expectancy_r": 0.06840427504826323,
+  "open": 1,
   "expired": 14,
   "invalidated": 2
  },
@@ -12064,12 +12064,12 @@
    "name": "SOLUSDT"
   },
   {
-   "trades": 19,
+   "trades": 20,
    "wins": 7,
-   "losses": 12,
-   "win_rate": 36.84210526315789,
-   "expectancy_r": 0.28947368420993297,
-   "open": 1,
+   "losses": 13,
+   "win_rate": 35.0,
+   "expectancy_r": 0.22499999999943632,
+   "open": 0,
    "expired": 4,
    "invalidated": 1,
    "name": "BTCUSDT"
@@ -12165,12 +12165,12 @@
    "name": "30m"
   },
   {
-   "trades": 20,
+   "trades": 21,
    "wins": 9,
-   "losses": 11,
-   "win_rate": 45.0,
-   "expectancy_r": 0.5261929250114582,
-   "open": 2,
+   "losses": 12,
+   "win_rate": 42.857142857142854,
+   "expectancy_r": 0.453517071439484,
+   "open": 1,
    "expired": 2,
    "invalidated": 0,
    "name": "4h"
@@ -12189,12 +12189,12 @@
    "name": "Trend Continuation"
   },
   {
-   "trades": 56,
+   "trades": 57,
    "wins": 22,
-   "losses": 34,
-   "win_rate": 39.285714285714285,
-   "expectancy_r": 0.30912258350103144,
-   "open": 1,
+   "losses": 35,
+   "win_rate": 38.59649122807017,
+   "expectancy_r": 0.2861555206325923,
+   "open": 0,
    "expired": 5,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -12211,6 +12211,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-19 02:59 Tehran",
- "updated_ts": 1797636576.6680553
+ "updated_tehran": "2026-12-19 08:19 Tehran",
+ "updated_ts": 1797655751.865758
 }
