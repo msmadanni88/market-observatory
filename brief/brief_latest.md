@@ -1,59 +1,70 @@
-MARKET BRIEF  2026-12-20 21:25 Tehran
-scanned 32 perps
+MARKET BRIEF  2026-12-21 15:47 Tehran
+scanned 44 perps
 
 SETUPS
- nothing cleared the gates. 35 combinations were checked.
-   14x  no trend
-   8x  resistance under 0.6 ATR away
-   5x  price inside the cloud
+ SHORT XRPUSDT 15m   confidence 65.4
+   entry 0.758311  stop 0.762001  tp1 0.749087
+   R:R 1:2.5  leverage 2.06x  risk $10.0
+   entry sits 0.11% (0.35 ATR) from market
+   + structure bearish
+   + below cloud
+   + future cloud red
+
+ SHORT SOLUSDT 15m   confidence 62.4
+   entry 57.8438  stop 58.2031  tp1 56.9456
+   R:R 1:2.5  leverage 1.61x  risk $10.0
+   entry sits 0.14% (0.35 ATR) from market
+   + structure bearish
+   + below cloud
+   + future cloud red
 
 POSITIONS
  XMRUSDT long @ 508
-   now 380.25  pnl -25.15%  status STOP HIT
-   R:R from here 1:2.48
+   now 365.42  pnl -28.07%  status STOP HIT
+   R:R from here 1:2.27
 
 SECTOR ROTATION  7d median
- l2           +37.5%  lead STRK RSI 62.0  laggard STRK RSI 62.0
- defi         +26.1%  lead ENA RSI 60.4  laggard UNI RSI 52.9
- ai           +20.2%  lead WLD RSI 55.5  laggard WLD RSI 55.5
- meme         +12.2%  lead PEPE RSI 60.5  laggard DOGE RSI 45.9
- payments     +10.8%  lead LTC RSI 60.7  laggard XRP RSI 40.7
+ defi         +23.1%  lead ENA RSI 56.8  laggard UNI RSI 50.4
+ l2           +20.7%  lead STRK RSI 59.2  laggard STRK RSI 59.2
+ ai           +19.8%  lead WLD RSI 51.4  laggard WLD RSI 51.4
+ meme         +11.6%  lead PEPE RSI 55.4  laggard DOGE RSI 42.2
+ perp_dex      +8.3%  lead HYPE RSI 53.3  laggard HYPE RSI 53.3
 
 MOST EXTENDED
- INIT    RSI 84.7  EMA20  +77.9%  7d +102.3%
-   RSI 85 extreme, 78% above EMA20
- RIVER   RSI 68.5  EMA20  +39.4%  7d  +24.3%
-   39% above EMA20, 46% above EMA50
- USELESS RSI 70.2  EMA20  +40.1%  7d  +62.2%
-   40% above EMA20, +62% in 7d
- VVV     RSI 67.0  EMA20  +21.0%  7d  +29.4%
-   21% above EMA20, +29% in 7d
- ANTHROPIC RSI 69.1  EMA20  +17.2%  7d  +25.4%
-   +25% in 7d, volume fading into highs, 4h gap -9.3% down
+ HOME    RSI 76.2  EMA20  +62.9%  7d  +88.6%
+   RSI 76 overbought, 63% above EMA20
+ USELESS RSI 65.5  EMA20  +29.7%  7d  +62.6%
+   30% above EMA20, +63% in 7d
+ INIT    RSI 61.6  EMA20  +25.7%  7d  +44.4%
+   26% above EMA20, 57% above EMA50
+ SOXL    RSI 53.6  EMA20  +11.3%  7d  +40.1%
+   +40% in 7d, volume fading into highs
+ MINIMAX RSI 70.3  EMA20  +25.1%  7d  +18.9%
+   25% above EMA20, 4h gap +3.2% up
 
 MOST COMPRESSED
- SUI     RSI 46.1  EMA20   +0.2%  7d   +3.6%
-   RSI 46 neutral, volatility 23th pctile, 4h gap -5.0% down
- PEPE    RSI 60.5  EMA20   +9.8%  7d  +12.2%
-   volatility 23th pctile, mid-range, 4h gap -5.7% down
- USELESS RSI 70.2  EMA20  +40.1%  7d  +62.2%
-   40% above EMA20, +62% in 7d
- MMT     RSI 51.2  EMA20   +4.8%  7d  +20.8%
-   RSI 51 neutral, hugging EMA20, 4h gap -7.3% down
- PIEVERSE RSI 51.9  EMA20   -0.6%  7d  -19.7%
-   RSI 52 neutral, hugging EMA20
+ PEPE    RSI 55.4  EMA20   +5.0%  7d  +11.6%
+   RSI 55 neutral, volatility 22th pctile, 4h gap -1.9% down
+ SKHYNIX RSI 51.8  EMA20   +1.6%  7d   +3.9%
+   RSI 52 neutral, volatility 24th pctile
+ WLD     RSI 51.4  EMA20   +4.9%  7d  +19.8%
+   volume fading into highs, 4h gap -3.5% down
+ UNI     RSI 50.4  EMA20   +3.5%  7d  +15.6%
+   volume fading into highs, 4h gap -5.5% down
+ SUI     RSI 41.2  EMA20   -4.0%  7d   +3.0%
+   RSI 41 neutral, volatility 24th pctile, 4h gap -0.8% down
 
 TRENDING WITH ROOM
- STRK    RSI 62.0  EMA20  +25.2%  7d  +37.5%
-   25% above EMA20, +37% in 7d
- BTW     RSI 42.0  EMA20  -34.9%  7d  -57.8%
-   RSI 42 neutral, mid-range
- USELESS RSI 70.2  EMA20  +40.1%  7d  +62.2%
-   40% above EMA20, +62% in 7d
- VVV     RSI 67.0  EMA20  +21.0%  7d  +29.4%
-   21% above EMA20, +29% in 7d
- RIVER   RSI 68.5  EMA20  +39.4%  7d  +24.3%
-   39% above EMA20, 46% above EMA50
+ STRK    RSI 59.2  EMA20  +18.2%  7d  +20.7%
+   18% above EMA20, volume fading into highs, 4h gap -10.7% down
+ EDEN    RSI 48.8  EMA20   -9.6%  7d  -59.2%
+   RSI 49 neutral, above rising 200
+ BTW     RSI 37.8  EMA20  -52.4%  7d  -68.2%
+   volume 2.3x
+ PEPE    RSI 55.4  EMA20   +5.0%  7d  +11.6%
+   RSI 55 neutral, volatility 22th pctile, 4h gap -1.9% down
+ INIT    RSI 61.6  EMA20  +25.7%  7d  +44.4%
+   26% above EMA20, 57% above EMA50
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
