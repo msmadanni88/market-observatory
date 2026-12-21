@@ -1,6 +1,169 @@
 {
  "records": [
   {
+   "id": "HYPEUSDT|15m|short@1797889796",
+   "ref": "MO-261222-0119-HYPE-15m-S",
+   "key": "HYPEUSDT|15m|short",
+   "symbol": "HYPEUSDT",
+   "tf": "15m",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "15m",
+   "confidence": 65.4,
+   "entry": 65.17645292,
+   "entry_zone": [
+    65.12915477,
+    65.22375106
+   ],
+   "stop": 65.7676797,
+   "targets": [
+    64.102,
+    63.69838596,
+    63.10715918
+   ],
+   "rr": 1.82,
+   "atr": 0.39415119,
+   "risk_per_unit": 0.5912267799999995,
+   "published_ts": 1797889796.4729338,
+   "published_time_tehran": "2026-12-22 01:19 Tehran",
+   "last_seen_ts": 1797889796.4729338,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 27 aligned",
+    "RSI 46 overbought, selling strength",
+    "room ratio 3.77",
+    "top traders 2.73 long - fuel below",
+    "perp/spot 10.2x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "tape +54% against"
+   ],
+   "entry_distance_pct": 0.212,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 12.0,
+    "other_side_score": -12.0,
+    "funding": 0.001834,
+    "ls_top": 2.73,
+    "oi_1h": 0.894,
+    "perp_spot_ratio": 10.231,
+    "fng": null,
+    "adx": 26.629163939510363,
+    "rsi14": 46.238992394785875
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 16.91398343,
+    "notional": 1102.39,
+    "leverage": 1.1,
+    "liquidation": 123.97324887,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "SOLUSDT|1h|short@1797889796",
+   "ref": "MO-261222-0119-SOL-1h-S",
+   "key": "SOLUSDT|1h|short",
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "1h",
+   "confidence": 64.7,
+   "entry": 57.6504272,
+   "entry_zone": [
+    57.58513787,
+    57.71571653
+   ],
+   "stop": 58.46654377,
+   "targets": [
+    55.61013577,
+    55.09,
+    54.7940192
+   ],
+   "rr": 2.5,
+   "atr": 0.54407772,
+   "risk_per_unit": 0.8161165699999984,
+   "published_ts": 1797889796.4729338,
+   "published_time_tehran": "2026-12-22 01:19 Tehran",
+   "last_seen_ts": 1797889796.4729338,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 42 aligned",
+    "room ratio 3.39",
+    "top traders 3.26 long - fuel below",
+    "perp/spot 16.3x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "tape +26% against"
+   ],
+   "entry_distance_pct": 0.331,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 12.0,
+    "other_side_score": -9.0,
+    "funding": 0.005748,
+    "ls_top": 3.26,
+    "oi_1h": 0.593,
+    "perp_spot_ratio": 16.279,
+    "fng": null,
+    "adx": 42.16147181127713,
+    "rsi14": 39.15139272131433
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 12.25315149,
+    "notional": 706.4,
+    "leverage": 0.71,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "observed structure",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "XRPUSDT|15m|short@1797855476",
    "ref": "MO-261221-1547-XRP-15m-S",
    "key": "XRPUSDT|15m|short",
@@ -12192,7 +12355,7 @@
   "losses": 93,
   "win_rate": 32.608695652173914,
   "expectancy_r": 0.10364482215995466,
-  "open": 1,
+  "open": 3,
   "expired": 14,
   "invalidated": 2
  },
@@ -12214,7 +12377,7 @@
    "losses": 17,
    "win_rate": 22.727272727272727,
    "expectancy_r": -0.21245357970837972,
-   "open": 0,
+   "open": 1,
    "expired": 4,
    "invalidated": 0,
    "name": "SOLUSDT"
@@ -12269,7 +12432,7 @@
    "losses": 8,
    "win_rate": 33.33333333333333,
    "expectancy_r": 0.1666666631724362,
-   "open": 0,
+   "open": 1,
    "expired": 2,
    "invalidated": 0,
    "name": "HYPEUSDT"
@@ -12282,7 +12445,7 @@
    "losses": 29,
    "win_rate": 30.952380952380953,
    "expectancy_r": 0.06735351214677066,
-   "open": 0,
+   "open": 1,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -12304,7 +12467,7 @@
    "losses": 15,
    "win_rate": 37.5,
    "expectancy_r": 0.24340694733045568,
-   "open": 0,
+   "open": 1,
    "expired": 4,
    "invalidated": 0,
    "name": "1h"
@@ -12339,7 +12502,7 @@
    "losses": 49,
    "win_rate": 30.0,
    "expectancy_r": 0.028458860223795235,
-   "open": 1,
+   "open": 2,
    "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -12350,7 +12513,7 @@
    "losses": 35,
    "win_rate": 38.59649122807017,
    "expectancy_r": 0.2861555206325923,
-   "open": 0,
+   "open": 1,
    "expired": 5,
    "invalidated": 0,
    "name": "Confirmed Breakout Retest"
@@ -12367,6 +12530,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-22 01:07 Tehran",
- "updated_ts": 1797889033.592021
+ "updated_tehran": "2026-12-22 01:19 Tehran",
+ "updated_ts": 1797889796.4781535
 }
