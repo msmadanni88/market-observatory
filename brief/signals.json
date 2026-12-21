@@ -29,15 +29,15 @@
    "republished": 1,
    "activated_ts": 1797856200,
    "activated_time_tehran": "2026-12-21 16:00 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
-   "mfe_r": 0.681,
+   "resolved_ts": 1797863400,
+   "status": "win",
+   "result": "tp1",
+   "result_r": 2.5000040654262805,
+   "resolve_note": "first target touched",
+   "mfe_r": 3.31,
    "mae_r": 0.024,
    "bars_to_activate": 1,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 9,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -107,15 +107,15 @@
    "republished": 1,
    "activated_ts": 1797856200,
    "activated_time_tehran": "2026-12-21 16:00 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
-   "result_r": null,
-   "resolve_note": "",
-   "mfe_r": 0.484,
-   "mae_r": -0.011,
+   "resolved_ts": 1797884100,
+   "status": "win",
+   "result": "tp1",
+   "result_r": 2.4999999860836635,
+   "resolve_note": "first target touched",
+   "mfe_r": 3.601,
+   "mae_r": 0.156,
    "bars_to_activate": 1,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 32,
    "supports": [
     "structure bearish",
     "below cloud",
@@ -12187,12 +12187,12 @@
  ],
  "tracking_since": "2026-09-13 19:37 Tehran",
  "overall": {
-  "trades": 136,
-  "wins": 43,
+  "trades": 138,
+  "wins": 45,
   "losses": 93,
-  "win_rate": 31.61764705882353,
-  "expectancy_r": 0.06840427504826323,
-  "open": 3,
+  "win_rate": 32.608695652173914,
+  "expectancy_r": 0.10364482215995466,
+  "open": 1,
   "expired": 14,
   "invalidated": 2
  },
@@ -12209,12 +12209,12 @@
    "name": "ETHUSDT"
   },
   {
-   "trades": 21,
-   "wins": 4,
+   "trades": 22,
+   "wins": 5,
    "losses": 17,
-   "win_rate": 19.047619047619047,
-   "expectancy_r": -0.34161803522228656,
-   "open": 1,
+   "win_rate": 22.727272727272727,
+   "expectancy_r": -0.21245357970837972,
+   "open": 0,
    "expired": 4,
    "invalidated": 0,
    "name": "SOLUSDT"
@@ -12253,12 +12253,12 @@
    "name": "LINKUSDT"
   },
   {
-   "trades": 17,
-   "wins": 7,
+   "trades": 18,
+   "wins": 8,
    "losses": 10,
-   "win_rate": 41.17647058823529,
-   "expectancy_r": 0.39427455400038725,
-   "open": 2,
+   "win_rate": 44.44444444444444,
+   "expectancy_r": 0.5112595268573813,
+   "open": 1,
    "expired": 3,
    "invalidated": 0,
    "name": "XRPUSDT"
@@ -12277,12 +12277,12 @@
  ],
  "by_style": [
   {
-   "trades": 40,
-   "wins": 11,
+   "trades": 42,
+   "wins": 13,
    "losses": 29,
-   "win_rate": 27.500000000000004,
-   "expectancy_r": -0.05427891353363941,
-   "open": 2,
+   "win_rate": 30.952380952380953,
+   "expectancy_r": 0.06735351214677066,
+   "open": 0,
    "expired": 1,
    "invalidated": 2,
    "name": "15m"
@@ -12334,12 +12334,12 @@
  ],
  "by_strategy": [
   {
-   "trades": 68,
-   "wins": 19,
+   "trades": 70,
+   "wins": 21,
    "losses": 49,
-   "win_rate": 27.941176470588236,
-   "expectancy_r": -0.044233585821239374,
-   "open": 3,
+   "win_rate": 30.0,
+   "expectancy_r": 0.028458860223795235,
+   "open": 1,
    "expired": 9,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -12367,6 +12367,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-21 16:21 Tehran",
- "updated_ts": 1797857474.5331953
+ "updated_tehran": "2026-12-22 01:07 Tehran",
+ "updated_ts": 1797889033.592021
 }
