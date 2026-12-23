@@ -1,178 +1,147 @@
 {
   "digest": {
-    "generated_tehran": "2026-12-22 23:31",
-    "generated_ts": 1797969704.9557197,
-    "scanned": 42,
+    "generated_tehran": "2026-12-23 15:18",
+    "generated_ts": 1798026538.4738786,
+    "scanned": 48,
     "sectors": [
       {
-        "sector": "ai",
-        "median_7d_pct": 26.84,
-        "median_30d_pct": -0.25,
-        "leader": "WLD",
-        "leader_rsi": 51.5,
-        "laggard": "WLD",
-        "laggard_rsi": 51.5
+        "sector": "l2",
+        "median_7d_pct": 36.89,
+        "median_30d_pct": 67.82,
+        "leader": "STRK",
+        "leader_rsi": 58.9,
+        "laggard": "STRK",
+        "laggard_rsi": 58.9
       },
       {
-        "sector": "defi",
-        "median_7d_pct": 19.63,
-        "median_30d_pct": 14.28,
-        "leader": "ENA",
-        "leader_rsi": 52.7,
-        "laggard": "UNI",
-        "laggard_rsi": 47.2
+        "sector": "ai",
+        "median_7d_pct": 28.29,
+        "median_30d_pct": 2.97,
+        "leader": "WLD",
+        "leader_rsi": 54.4,
+        "laggard": "WLD",
+        "laggard_rsi": 54.4
       },
       {
         "sector": "meme",
-        "median_7d_pct": 12.98,
-        "median_30d_pct": 15.5,
-        "leader": "PEPE",
-        "leader_rsi": 55.8,
+        "median_7d_pct": 12.28,
+        "median_30d_pct": 12.97,
+        "leader": "DOGE",
+        "leader_rsi": 46.8,
         "laggard": "DOGE",
-        "laggard_rsi": 43.5
+        "laggard_rsi": 46.8
       },
       {
-        "sector": "l2",
-        "median_7d_pct": 11.28,
-        "median_30d_pct": 54.32,
-        "leader": "STRK",
-        "leader_rsi": 56.4,
-        "laggard": "STRK",
-        "laggard_rsi": 56.4
+        "sector": "oracle_rwa",
+        "median_7d_pct": 10.32,
+        "median_30d_pct": -14.79,
+        "leader": "LINK",
+        "leader_rsi": 45.3,
+        "laggard": "ONDO",
+        "laggard_rsi": 25.7
       },
       {
-        "sector": "perp_dex",
-        "median_7d_pct": 5.61,
-        "median_30d_pct": 3.93,
-        "leader": "HYPE",
-        "leader_rsi": 52.7,
-        "laggard": "HYPE",
-        "laggard_rsi": 52.7
+        "sector": "defi",
+        "median_7d_pct": 9.58,
+        "median_30d_pct": -6.48,
+        "leader": "ENA",
+        "leader_rsi": 55.5,
+        "laggard": "AAVE",
+        "laggard_rsi": 46.2
       },
       {
         "sector": "privacy",
-        "median_7d_pct": 5.01,
-        "median_30d_pct": -18.7,
+        "median_7d_pct": 9.38,
+        "median_30d_pct": -8.18,
         "leader": "ZEC",
-        "leader_rsi": 40.6,
+        "leader_rsi": 47.3,
         "laggard": "ZEC",
-        "laggard_rsi": 40.6
+        "laggard_rsi": 47.3
       },
       {
         "sector": "l1_major",
-        "median_7d_pct": 4.17,
-        "median_30d_pct": -18.08,
+        "median_7d_pct": 7.12,
+        "median_30d_pct": -16.25,
         "leader": "ETH",
-        "leader_rsi": 44.0,
+        "leader_rsi": 47.2,
         "laggard": "NEAR",
-        "laggard_rsi": 30.6
+        "laggard_rsi": 33.4
       },
       {
         "sector": "exchange",
-        "median_7d_pct": 3.29,
-        "median_30d_pct": -20.44,
+        "median_7d_pct": 4.66,
+        "median_30d_pct": -19.06,
         "leader": "BNB",
-        "leader_rsi": 36.6,
+        "leader_rsi": 40.2,
         "laggard": "BNB",
-        "laggard_rsi": 36.6
+        "laggard_rsi": 40.2
       }
     ],
     "most_extended": [
       {
         "sym": "HOME",
-        "px": 0.006876,
-        "rsi": 80.5,
-        "ema20": 72.33,
-        "d7": 124.78,
-        "d30": 68.12,
-        "atr_ptl": 59.0,
-        "vol_surge": 14.27,
+        "px": 0.007002,
+        "rsi": 76.6,
+        "ema20": 62.06,
+        "d7": 138.08,
+        "d30": 61.93,
+        "atr_ptl": 63.0,
+        "vol_surge": 1.68,
         "fund": 5e-05,
         "sector": null,
         "gap": null,
         "why": [
-          "RSI 80 extreme",
-          "72% above EMA20",
-          "63% above EMA50"
+          "RSI 77 overbought",
+          "62% above EMA20",
+          "61% above EMA50"
         ]
       },
       {
         "sym": "RIVER",
-        "px": 1.0261,
-        "rsi": 57.0,
-        "ema20": 11.36,
-        "d7": 24.03,
-        "d30": 71.5,
-        "atr_ptl": 91.0,
-        "vol_surge": 0.26,
-        "fund": 5e-05,
+        "px": 1.1635,
+        "rsi": 62.4,
+        "ema20": 22.12,
+        "d7": 31.69,
+        "d30": 88.3,
+        "atr_ptl": 88.0,
+        "vol_surge": 0.24,
+        "fund": -0.0005959148270576,
         "sector": null,
-        "gap": {
-          "tf": "1d",
-          "lo": 0.88635,
-          "hi": 0.94125,
-          "mid": 0.9138,
-          "side": "below",
-          "dist_pct": -8.22,
-          "size_pct": 4.58,
-          "age_bars": 4
-        },
+        "gap": null,
         "why": [
-          "+24% in 7d",
+          "22% above EMA20",
+          "+32% in 7d",
           "volume fading into highs"
         ]
       },
       {
-        "sym": "SNXX",
-        "px": 14.285,
-        "rsi": 58.7,
-        "ema20": 12.01,
-        "d7": 9.51,
-        "d30": 626.6,
-        "atr_ptl": 66.0,
-        "vol_surge": 0.17,
-        "fund": 0.0,
-        "sector": null,
+        "sym": "STRK",
+        "px": 0.05325,
+        "rsi": 58.9,
+        "ema20": 18.12,
+        "d7": 36.89,
+        "d30": 67.82,
+        "atr_ptl": 82.0,
+        "vol_surge": 0.32,
+        "fund": 5e-05,
+        "sector": "l2",
         "gap": null,
         "why": [
-          "48% above EMA50"
-        ]
-      },
-      {
-        "sym": "SOXL",
-        "px": 37.73,
-        "rsi": 46.7,
-        "ema20": -4.47,
-        "d7": 26.27,
-        "d30": 8.45,
-        "atr_ptl": 48.0,
-        "vol_surge": 1.02,
-        "fund": 0.0,
-        "sector": null,
-        "gap": {
-          "tf": "4h",
-          "lo": 34.4375,
-          "hi": 35.63,
-          "mid": 35.03375,
-          "side": "below",
-          "dist_pct": -5.49,
-          "size_pct": 2.8,
-          "age_bars": 32
-        },
-        "why": [
-          "+26% in 7d"
+          "18% above EMA20",
+          "+37% in 7d",
+          "volume fading into highs"
         ]
       },
       {
         "sym": "WLD",
-        "px": 0.2363,
-        "rsi": 51.5,
-        "ema20": 4.47,
-        "d7": 26.84,
-        "d30": -0.25,
-        "atr_ptl": 39.0,
-        "vol_surge": 1.88,
-        "fund": -0.0004636943499426,
+        "px": 0.2458,
+        "rsi": 54.4,
+        "ema20": 7.27,
+        "d7": 28.29,
+        "d30": 2.97,
+        "atr_ptl": 34.0,
+        "vol_surge": 0.52,
+        "fund": -0.0006132513681733,
         "sector": "ai",
         "gap": {
           "tf": "4h",
@@ -180,24 +149,66 @@
           "hi": 0.2276,
           "mid": 0.22165,
           "side": "below",
-          "dist_pct": -3.48,
+          "dist_pct": -7.55,
           "size_pct": 4.52,
-          "age_bars": 22
+          "age_bars": 26
         },
         "why": [
-          "+27% in 7d"
+          "+28% in 7d",
+          "volume fading into highs"
+        ]
+      },
+      {
+        "sym": "SNXX",
+        "px": 14.503,
+        "rsi": 59.4,
+        "ema20": 11.99,
+        "d7": -15.03,
+        "d30": 579.62,
+        "atr_ptl": 53.0,
+        "vol_surge": 0.06,
+        "fund": 0.0,
+        "sector": null,
+        "gap": null,
+        "why": [
+          "47% above EMA50"
+        ]
+      },
+      {
+        "sym": "MINIMAX",
+        "px": 31.09,
+        "rsi": 64.4,
+        "ema20": 17.49,
+        "d7": 16.75,
+        "d30": 125.62,
+        "atr_ptl": 68.0,
+        "vol_surge": 1.21,
+        "fund": 0.0,
+        "sector": null,
+        "gap": {
+          "tf": "4h",
+          "lo": 33.22,
+          "hi": 33.41,
+          "mid": 33.315,
+          "side": "above",
+          "dist_pct": 6.82,
+          "size_pct": 0.63,
+          "age_bars": 495
+        },
+        "why": [
+          "+126% 30d, RSI still 64"
         ]
       },
       {
         "sym": "ENA",
-        "px": 0.11565,
-        "rsi": 52.7,
-        "ema20": 4.55,
-        "d7": 19.63,
-        "d30": 14.28,
-        "atr_ptl": 38.0,
-        "vol_surge": 0.44,
-        "fund": 2.2666360281e-06,
+        "px": 0.12006,
+        "rsi": 55.5,
+        "ema20": 7.15,
+        "d7": 17.58,
+        "d30": 18.77,
+        "atr_ptl": 31.0,
+        "vol_surge": 0.25,
+        "fund": -0.0001167577620014,
         "sector": "defi",
         "gap": {
           "tf": "4h",
@@ -205,79 +216,42 @@
           "hi": 0.11045,
           "mid": 0.109842,
           "side": "below",
-          "dist_pct": -4.44,
+          "dist_pct": -8.2,
           "size_pct": 0.97,
-          "age_bars": 20
+          "age_bars": 24
         },
         "why": [
           "volume fading into highs"
         ]
       },
       {
-        "sym": "STRK",
-        "px": 0.04855,
-        "rsi": 56.4,
-        "ema20": 11.8,
-        "d7": 11.28,
-        "d30": 54.32,
-        "atr_ptl": 82.0,
-        "vol_surge": 0.44,
-        "fund": 3.68517401819e-05,
-        "sector": "l2",
-        "gap": {
-          "tf": "4h",
-          "lo": 0.04316,
-          "hi": 0.044045,
-          "mid": 0.043603,
-          "side": "below",
-          "dist_pct": -9.07,
-          "size_pct": 1.76,
-          "age_bars": 16
-        },
+        "sym": "SKHYNIX",
+        "px": 887.5,
+        "rsi": 46.7,
+        "ema20": -2.58,
+        "d7": -3.27,
+        "d30": -0.47,
+        "atr_ptl": 23.0,
+        "vol_surge": 0.37,
+        "fund": 0.0007507468951577,
+        "sector": null,
+        "gap": null,
         "why": [
-          "RSI 56 neutral",
-          "mid-range",
-          "above rising 200"
-        ]
-      },
-      {
-        "sym": "ETH",
-        "px": 1481.49,
-        "rsi": 44.0,
-        "ema20": -1.71,
-        "d7": 7.31,
-        "d30": -14.04,
-        "atr_ptl": 82.0,
-        "vol_surge": 0.77,
-        "fund": 3.34921285441e-05,
-        "sector": "l1_major",
-        "gap": {
-          "tf": "4h",
-          "lo": 1421.235,
-          "hi": 1438.105,
-          "mid": 1429.67,
-          "side": "below",
-          "dist_pct": -2.94,
-          "size_pct": 1.08,
-          "age_bars": 23
-        },
-        "why": [
-          "RSI 44 neutral",
-          "hugging EMA20"
+          "funding crowded long"
         ]
       }
     ],
     "most_compressed": [
       {
         "sym": "PEPE",
-        "px": 3.9138e-06,
-        "rsi": 55.8,
-        "ema20": 4.73,
-        "d7": 12.98,
-        "d30": 15.5,
-        "atr_ptl": 21.0,
-        "vol_surge": 0.47,
-        "fund": -4.71070955308e-05,
+        "px": 3.8717e-06,
+        "rsi": 53.6,
+        "ema20": 3.01,
+        "d7": 6.65,
+        "d30": 12.97,
+        "atr_ptl": 28.0,
+        "vol_surge": 0.36,
+        "fund": -0.0001813114469581,
         "sector": "meme",
         "gap": {
           "tf": "4h",
@@ -285,141 +259,105 @@
           "hi": 4e-06,
           "mid": 4e-06,
           "side": "below",
-          "dist_pct": -2.9,
+          "dist_pct": -1.96,
           "size_pct": 3.05,
-          "age_bars": 23
+          "age_bars": 27
         },
         "why": [
-          "RSI 56 neutral",
-          "volatility 21th pctile",
-          "hugging EMA20"
+          "RSI 54 neutral",
+          "hugging EMA20",
+          "mid-range"
+        ]
+      },
+      {
+        "sym": "SKHYNIX",
+        "px": 887.5,
+        "rsi": 46.7,
+        "ema20": -2.58,
+        "d7": -3.27,
+        "d30": -0.47,
+        "atr_ptl": 23.0,
+        "vol_surge": 0.37,
+        "fund": 0.0007507468951577,
+        "sector": null,
+        "gap": null,
+        "why": [
+          "funding crowded long"
         ]
       },
       {
         "sym": "INIT",
-        "px": 0.17923,
-        "rsi": 51.5,
-        "ema20": -1.83,
-        "d7": 15.36,
-        "d30": 112.56,
+        "px": 0.18258,
+        "rsi": 51.7,
+        "ema20": -0.56,
+        "d7": 1.55,
+        "d30": 126.95,
         "atr_ptl": 93.0,
-        "vol_surge": 8.29,
-        "fund": -0.0056509867533729,
+        "vol_surge": 1.38,
+        "fund": -0.00398995465922,
         "sector": null,
         "gap": null,
         "why": [
-          "RSI 51 neutral",
+          "RSI 52 neutral",
           "hugging EMA20",
           "mid-range"
         ]
       },
       {
         "sym": "CL",
-        "px": 84.46,
-        "rsi": 59.0,
-        "ema20": 4.08,
-        "d7": 11.6,
-        "d30": 1.7,
-        "atr_ptl": 1.0,
-        "vol_surge": 1.21,
+        "px": 81.82,
+        "rsi": 50.2,
+        "ema20": 0.75,
+        "d7": 4.3,
+        "d30": 1.54,
+        "atr_ptl": 3.0,
+        "vol_surge": 0.72,
         "fund": 0.0,
         "sector": null,
-        "gap": {
-          "tf": "1d",
-          "lo": 92.095,
-          "hi": 92.49,
-          "mid": 92.2925,
-          "side": "above",
-          "dist_pct": 8.99,
-          "size_pct": 0.48,
-          "age_bars": 29
-        },
-        "why": [
-          "RSI 59 neutral",
-          "volatility 1th pctile",
-          "hugging EMA20"
-        ]
-      },
-      {
-        "sym": "WLD",
-        "px": 0.2363,
-        "rsi": 51.5,
-        "ema20": 4.47,
-        "d7": 26.84,
-        "d30": -0.25,
-        "atr_ptl": 39.0,
-        "vol_surge": 1.88,
-        "fund": -0.0004636943499426,
-        "sector": "ai",
-        "gap": {
-          "tf": "4h",
-          "lo": 0.2157,
-          "hi": 0.2276,
-          "mid": 0.22165,
-          "side": "below",
-          "dist_pct": -3.48,
-          "size_pct": 4.52,
-          "age_bars": 22
-        },
-        "why": [
-          "+27% in 7d"
-        ]
-      },
-      {
-        "sym": "SPCX",
-        "px": 149.88,
-        "rsi": 57.4,
-        "ema20": 2.62,
-        "d7": 0.92,
-        "d30": 13.9,
-        "atr_ptl": 25.0,
-        "vol_surge": 1.21,
-        "fund": 0.0,
-        "sector": null,
-        "gap": {
-          "tf": "4h",
-          "lo": 135.175,
-          "hi": 136.035,
-          "mid": 135.605,
-          "side": "below",
-          "dist_pct": -9.24,
-          "size_pct": 0.6,
-          "age_bars": 66
-        },
-        "why": [
-          "RSI 57 neutral",
-          "volatility 25th pctile",
-          "hugging EMA20"
-        ]
-      },
-      {
-        "sym": "BCH",
-        "px": 177.7,
-        "rsi": 40.2,
-        "ema20": -4.25,
-        "d7": -0.79,
-        "d30": -10.88,
-        "atr_ptl": 23.0,
-        "vol_surge": 1.11,
-        "fund": -4.18878932441e-05,
-        "sector": "payments",
         "gap": null,
         "why": [
-          "RSI 40 neutral",
-          "volatility 23th pctile",
+          "RSI 50 neutral",
+          "volatility 3th pctile",
+          "hugging EMA20"
+        ]
+      },
+      {
+        "sym": "PUMP",
+        "px": 0.002596,
+        "rsi": 48.9,
+        "ema20": 0.5,
+        "d7": 7.23,
+        "d30": 2.53,
+        "atr_ptl": 4.0,
+        "vol_surge": 0.43,
+        "fund": 9.73934346745e-05,
+        "sector": null,
+        "gap": {
+          "tf": "4h",
+          "lo": 0.002421,
+          "hi": 0.002452,
+          "mid": 0.002437,
+          "side": "below",
+          "dist_pct": -5.73,
+          "size_pct": 1.18,
+          "age_bars": 30
+        },
+        "why": [
+          "RSI 49 neutral",
+          "volatility 4th pctile",
           "hugging EMA20"
         ]
       },
       {
         "sym": "UNI",
-        "px": 4.239,
-        "rsi": 47.2,
-        "ema20": 0.24,
-        "d7": 11.61,
-        "d30": -9.52,
-        "atr_ptl": 15.0,
-        "vol_surge": 0.55,
-        "fund": 2.82075835053e-05,
+        "px": 4.219,
+        "rsi": 46.7,
+        "ema20": -0.49,
+        "d7": 9.58,
+        "d30": -12.87,
+        "atr_ptl": 22.0,
+        "vol_surge": 0.3,
+        "fund": 2.66013297188e-05,
         "sector": "defi",
         "gap": {
           "tf": "4h",
@@ -427,115 +365,126 @@
           "hi": 4.1475,
           "mid": 4.135,
           "side": "below",
-          "dist_pct": -2.16,
+          "dist_pct": -1.86,
           "size_pct": 0.56,
-          "age_bars": 14
+          "age_bars": 18
         },
         "why": [
           "RSI 47 neutral",
-          "volatility 15th pctile",
+          "volatility 22th pctile",
           "hugging EMA20"
         ]
       },
       {
-        "sym": "SKHYNIX",
-        "px": 880.2,
-        "rsi": 45.9,
-        "ema20": -3.56,
-        "d7": 5.78,
-        "d30": 9.89,
-        "atr_ptl": 29.0,
-        "vol_surge": 0.65,
-        "fund": 0.0001466221201476,
-        "sector": null,
+        "sym": "ADA",
+        "px": 0.1268,
+        "rsi": 42.9,
+        "ema20": -2.64,
+        "d7": 5.23,
+        "d30": -14.56,
+        "atr_ptl": 23.0,
+        "vol_surge": 0.38,
+        "fund": 0.0001,
+        "sector": "l1_major",
         "gap": null,
         "why": [
-          "RSI 46 neutral",
-          "hugging EMA20",
-          "mid-range"
+          "RSI 43 neutral",
+          "volatility 23th pctile",
+          "hugging EMA20"
+        ]
+      },
+      {
+        "sym": "BCH",
+        "px": 181.54,
+        "rsi": 43.7,
+        "ema20": -2.3,
+        "d7": 3.38,
+        "d30": -9.43,
+        "atr_ptl": 22.0,
+        "vol_surge": 0.3,
+        "fund": -0.0001139990885369,
+        "sector": "payments",
+        "gap": null,
+        "why": [
+          "RSI 44 neutral",
+          "volatility 22th pctile",
+          "hugging EMA20"
         ]
       }
     ],
     "trending_with_room": [
       {
         "sym": "STRK",
-        "px": 0.04855,
-        "rsi": 56.4,
-        "ema20": 11.8,
-        "d7": 11.28,
-        "d30": 54.32,
+        "px": 0.05325,
+        "rsi": 58.9,
+        "ema20": 18.12,
+        "d7": 36.89,
+        "d30": 67.82,
         "atr_ptl": 82.0,
-        "vol_surge": 0.44,
-        "fund": 3.68517401819e-05,
+        "vol_surge": 0.32,
+        "fund": 5e-05,
         "sector": "l2",
-        "gap": {
-          "tf": "4h",
-          "lo": 0.04316,
-          "hi": 0.044045,
-          "mid": 0.043603,
-          "side": "below",
-          "dist_pct": -9.07,
-          "size_pct": 1.76,
-          "age_bars": 16
-        },
+        "gap": null,
         "why": [
-          "RSI 56 neutral",
-          "mid-range",
-          "above rising 200"
+          "18% above EMA20",
+          "+37% in 7d",
+          "volume fading into highs"
         ]
       },
       {
         "sym": "INIT",
-        "px": 0.17923,
-        "rsi": 51.5,
-        "ema20": -1.83,
-        "d7": 15.36,
-        "d30": 112.56,
+        "px": 0.18258,
+        "rsi": 51.7,
+        "ema20": -0.56,
+        "d7": 1.55,
+        "d30": 126.95,
         "atr_ptl": 93.0,
-        "vol_surge": 8.29,
-        "fund": -0.0056509867533729,
+        "vol_surge": 1.38,
+        "fund": -0.00398995465922,
         "sector": null,
         "gap": null,
         "why": [
-          "RSI 51 neutral",
+          "RSI 52 neutral",
           "hugging EMA20",
           "mid-range"
         ]
       },
       {
-        "sym": "BTW",
-        "px": 1.0517,
-        "rsi": 36.1,
-        "ema20": -58.63,
-        "d7": -67.39,
-        "d30": 45.75,
-        "atr_ptl": 97.0,
-        "vol_surge": 1.6,
-        "fund": -0.0055180910248867,
-        "sector": null,
+        "sym": "PEPE",
+        "px": 3.8717e-06,
+        "rsi": 53.6,
+        "ema20": 3.01,
+        "d7": 6.65,
+        "d30": 12.97,
+        "atr_ptl": 28.0,
+        "vol_surge": 0.36,
+        "fund": -0.0001813114469581,
+        "sector": "meme",
         "gap": {
           "tf": "4h",
-          "lo": 0.9135,
-          "hi": 0.9956,
-          "mid": 0.95455,
+          "lo": 4e-06,
+          "hi": 4e-06,
+          "mid": 4e-06,
           "side": "below",
-          "dist_pct": -4.73,
-          "size_pct": 5.87,
-          "age_bars": 148
+          "dist_pct": -1.96,
+          "size_pct": 3.05,
+          "age_bars": 27
         },
         "why": [
-          "+46% 30d, RSI still 36"
+          "RSI 54 neutral",
+          "hugging EMA20",
+          "mid-range"
         ]
       },
       {
         "sym": "SPCX",
-        "px": 149.88,
-        "rsi": 57.4,
-        "ema20": 2.62,
-        "d7": 0.92,
-        "d30": 13.9,
-        "atr_ptl": 25.0,
-        "vol_surge": 1.21,
+        "px": 153.05,
+        "rsi": 61.8,
+        "ema20": 4.18,
+        "d7": 3.66,
+        "d30": 14.15,
+        "atr_ptl": 19.0,
+        "vol_surge": 0.26,
         "fund": 0.0,
         "sector": null,
         "gap": {
@@ -544,101 +493,108 @@
           "hi": 136.035,
           "mid": 135.605,
           "side": "below",
-          "dist_pct": -9.24,
+          "dist_pct": -11.15,
           "size_pct": 0.6,
-          "age_bars": 66
+          "age_bars": 70
         },
         "why": [
-          "RSI 57 neutral",
-          "volatility 25th pctile",
+          "volatility 19th pctile",
           "hugging EMA20"
         ]
       },
       {
-        "sym": "PEPE",
-        "px": 3.9138e-06,
-        "rsi": 55.8,
-        "ema20": 4.73,
-        "d7": 12.98,
-        "d30": 15.5,
-        "atr_ptl": 21.0,
-        "vol_surge": 0.47,
-        "fund": -4.71070955308e-05,
-        "sector": "meme",
+        "sym": "BTW",
+        "px": 0.9201,
+        "rsi": 35.2,
+        "ema20": -61.59,
+        "d7": -72.31,
+        "d30": 28.79,
+        "atr_ptl": 97.0,
+        "vol_surge": 1.22,
+        "fund": -0.0032537796648006,
+        "sector": null,
         "gap": {
           "tf": "4h",
-          "lo": 4e-06,
-          "hi": 4e-06,
-          "mid": 4e-06,
+          "lo": 0.800525,
+          "hi": 0.8373,
+          "mid": 0.818912,
           "side": "below",
-          "dist_pct": -2.9,
-          "size_pct": 3.05,
-          "age_bars": 23
+          "dist_pct": -8.56,
+          "size_pct": 3.34,
+          "age_bars": 156
         },
         "why": [
-          "RSI 56 neutral",
-          "volatility 21th pctile",
-          "hugging EMA20"
+          "+29% 30d, RSI still 35"
+        ]
+      },
+      {
+        "sym": "RIVER",
+        "px": 1.1635,
+        "rsi": 62.4,
+        "ema20": 22.12,
+        "d7": 31.69,
+        "d30": 88.3,
+        "atr_ptl": 88.0,
+        "vol_surge": 0.24,
+        "fund": -0.0005959148270576,
+        "sector": null,
+        "gap": null,
+        "why": [
+          "22% above EMA20",
+          "+32% in 7d",
+          "volume fading into highs"
         ]
       },
       {
         "sym": "PIEVERSE",
-        "px": 3.8105,
-        "rsi": 50.6,
-        "ema20": -2.64,
-        "d7": -13.59,
-        "d30": 3.26,
-        "atr_ptl": 85.0,
-        "vol_surge": 0.55,
-        "fund": 0.0002420356661405,
+        "px": 3.9401,
+        "rsi": 52.1,
+        "ema20": 0.21,
+        "d7": -15.98,
+        "d30": 10.1,
+        "atr_ptl": 82.0,
+        "vol_surge": 0.35,
+        "fund": 5e-05,
         "sector": null,
-        "gap": null,
+        "gap": {
+          "tf": "4h",
+          "lo": 4.4005,
+          "hi": 4.45415,
+          "mid": 4.427325,
+          "side": "above",
+          "dist_pct": 11.91,
+          "size_pct": 1.46,
+          "age_bars": 25
+        },
         "why": [
-          "RSI 51 neutral",
+          "RSI 52 neutral",
           "hugging EMA20",
           "above rising 200"
         ]
       },
       {
-        "sym": "SNXX",
-        "px": 14.285,
-        "rsi": 58.7,
-        "ema20": 12.01,
-        "d7": 9.51,
-        "d30": 626.6,
-        "atr_ptl": 66.0,
-        "vol_surge": 0.17,
+        "sym": "MINIMAX",
+        "px": 31.09,
+        "rsi": 64.4,
+        "ema20": 17.49,
+        "d7": 16.75,
+        "d30": 125.62,
+        "atr_ptl": 68.0,
+        "vol_surge": 1.21,
         "fund": 0.0,
         "sector": null,
-        "gap": null,
-        "why": [
-          "48% above EMA50"
-        ]
-      },
-      {
-        "sym": "RIVER",
-        "px": 1.0261,
-        "rsi": 57.0,
-        "ema20": 11.36,
-        "d7": 24.03,
-        "d30": 71.5,
-        "atr_ptl": 91.0,
-        "vol_surge": 0.26,
-        "fund": 5e-05,
-        "sector": null,
         "gap": {
-          "tf": "1d",
-          "lo": 0.88635,
-          "hi": 0.94125,
-          "mid": 0.9138,
-          "side": "below",
-          "dist_pct": -8.22,
-          "size_pct": 4.58,
-          "age_bars": 4
+          "tf": "4h",
+          "lo": 33.22,
+          "hi": 33.41,
+          "mid": 33.315,
+          "side": "above",
+          "dist_pct": 6.82,
+          "size_pct": 0.63,
+          "age_bars": 495
         },
         "why": [
-          "+24% in 7d",
-          "volume fading into highs"
+          "+126% 30d, RSI still 64"
         ]
       }
     ],
@@ -652,144 +608,81 @@
         "tp2": 700,
         "opened": "2026-09-08",
         "note": "privacy laggard - RSI 72 while ZEC was 86",
-        "price": 371.58,
-        "pnl_pct": -26.85,
-        "rr_remaining": 2.35,
+        "price": 351.93,
+        "pnl_pct": -30.72,
+        "rr_remaining": 2.12,
         "status": "STOP HIT",
         "flags": []
       }
     ],
     "events_next_14d": [],
     "setups_considered": 35,
-    "setups_approved": 1,
-    "setups_published": 1,
+    "setups_approved": 0,
+    "setups_published": 0,
     "publication_cap": 3,
     "setups_over_cap": 0
   },
-  "signals": [
-    {
-      "symbol": "SUIUSDT",
-      "tf": "2h",
-      "side": "short",
-      "strategy": "Confirmed Breakout Retest",
-      "confidence": 72.0,
-      "market_price": 0.55315,
-      "entry": 0.55602348,
-      "entry_zone": [
-        0.55503829,
-        0.55700867
-      ],
-      "stop": 0.56833838,
-      "targets": [
-        0.5316,
-        0.52523622,
-        0.51292132
-      ],
-      "rr": 1.98,
-      "atr": 0.00820994,
-      "entry_distance_pct": 0.519,
-      "entry_distance_atr": 0.35,
-      "supports": [
-        "structure bearish",
-        "below cloud",
-        "future cloud red",
-        "ADX 34 aligned",
-        "RSI 39 overbought, selling strength",
-        "room ratio 13.90",
-        "tape -30%",
-        "top traders 2.44 long - fuel below",
-        "HTF bearish agrees"
-      ],
-      "blockers": [],
-      "warnings": [],
-      "position": {
-        "margin": 1000.0,
-        "risk_pct": 1.0,
-        "risk_usd": 10.0,
-        "qty": 812.02422369,
-        "notional": 451.5,
-        "leverage": 0.45,
-        "liquidation": null,
-        "target_kinds": [
-          "observed structure",
-          "derived 2.5R",
-          "derived 3.5R"
-        ]
-      },
-      "context": {
-        "score": 14.0,
-        "other_side_score": -13.0,
-        "funding": 0.008416,
-        "ls_top": 2.44,
-        "oi_1h": -0.114,
-        "perp_spot_ratio": 9.071,
-        "fng": null,
-        "adx": 33.713337011650665,
-        "rsi14": 38.945624021818766
-      },
-      "rejected": ""
-    }
-  ],
+  "signals": [],
   "archive_overall": {
-    "trades": 139,
+    "trades": 140,
     "wins": 46,
-    "losses": 93,
-    "win_rate": 33.093525179856115,
-    "expectancy_r": 0.11597347736553563,
-    "open": 3,
+    "losses": 94,
+    "win_rate": 32.857142857142854,
+    "expectancy_r": 0.10800223824149609,
+    "open": 1,
     "expired": 14,
-    "invalidated": 2
+    "invalidated": 3
   },
   "rejected": [
     {
       "symbol": "BTCUSDT",
       "tf": "15m",
-      "reason": "no trend, ADX 12"
+      "reason": "no trend, ADX 8"
     },
     {
       "symbol": "BTCUSDT",
       "tf": "30m",
-      "reason": "no trend, ADX 11"
+      "reason": "price inside the cloud"
     },
     {
       "symbol": "BTCUSDT",
       "tf": "1h",
-      "reason": "no trend, ADX 15"
+      "reason": "resistance under 0.6 ATR away - no room to pay"
     },
     {
       "symbol": "BTCUSDT",
       "tf": "2h",
-      "reason": "price inside the cloud"
+      "reason": "resistance under 0.6 ATR away - no room to pay"
     },
     {
       "symbol": "BTCUSDT",
       "tf": "4h",
-      "reason": "price inside the cloud"
+      "reason": "resistance under 0.6 ATR away - no room to pay"
     },
     {
       "symbol": "ETHUSDT",
       "tf": "15m",
-      "reason": "no trend, ADX 17"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "tf": "30m",
-      "reason": "price inside the cloud"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "tf": "1h",
       "reason": "no trend, ADX 19"
     },
     {
       "symbol": "ETHUSDT",
+      "tf": "30m",
+      "reason": "price inside the cloud"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "tf": "1h",
+      "reason": "resistance under 0.6 ATR away - no room to pay"
+    },
+    {
+      "symbol": "ETHUSDT",
       "tf": "2h",
       "reason": "price inside the cloud"
     },
     {
       "symbol": "ETHUSDT",
       "tf": "4h",
-      "reason": "support under 0.6 ATR away - no room to pay"
+      "reason": "resistance under 0.6 ATR away - no room to pay"
     },
     {
       "symbol": "SOLUSDT",
@@ -799,37 +692,37 @@
     {
       "symbol": "SOLUSDT",
       "tf": "30m",
+      "reason": "no trend, ADX 15"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "tf": "1h",
+      "reason": "no trend, ADX 19"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "tf": "2h",
+      "reason": "price inside the cloud"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "tf": "4h",
+      "reason": "HTF bearish disagrees and there is no reversal trigger to justify fading it"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "tf": "15m",
       "reason": "no trend, ADX 14"
     },
     {
-      "symbol": "SOLUSDT",
-      "tf": "1h",
-      "reason": "no trend, ADX 18"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "tf": "2h",
-      "reason": "price inside the cloud"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "tf": "4h",
-      "reason": "first target R:R 0.96 below floor 1.8"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "tf": "15m",
-      "reason": "price inside the cloud"
-    },
-    {
       "symbol": "LINKUSDT",
       "tf": "30m",
-      "reason": "no trend, ADX 18"
+      "reason": "no trend, ADX 11"
     },
     {
       "symbol": "LINKUSDT",
       "tf": "1h",
-      "reason": "first target R:R 0.74 below floor 1.8"
+      "reason": "price inside the cloud"
     },
     {
       "symbol": "LINKUSDT",
@@ -839,81 +732,86 @@
     {
       "symbol": "LINKUSDT",
       "tf": "4h",
-      "reason": "confidence 46.1 below floor 62.0"
+      "reason": "first target R:R 1.02 below floor 1.8"
     },
     {
       "symbol": "SUIUSDT",
       "tf": "15m",
-      "reason": "first target R:R 0.66 below floor 1.8"
+      "reason": "price inside the cloud"
     },
     {
       "symbol": "SUIUSDT",
       "tf": "30m",
-      "reason": "no trend, ADX 17"
+      "reason": "no trend, ADX 18"
     },
     {
       "symbol": "SUIUSDT",
       "tf": "1h",
-      "reason": "first target R:R 0.96 below floor 1.8"
+      "reason": "price inside the cloud"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "tf": "2h",
+      "reason": "support under 0.6 ATR away - no room to pay"
     },
     {
       "symbol": "SUIUSDT",
       "tf": "4h",
-      "reason": "confidence 52.0 below floor 62.0"
+      "reason": "price inside the cloud"
     },
     {
       "symbol": "HYPEUSDT",
       "tf": "15m",
+      "reason": "no trend, ADX 11"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "tf": "30m",
+      "reason": "no trend, ADX 12"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "tf": "1h",
+      "reason": "no trend, ADX 13"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "tf": "2h",
+      "reason": "price inside the cloud"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "tf": "4h",
       "reason": "resistance under 0.6 ATR away - no room to pay"
     },
     {
-      "symbol": "HYPEUSDT",
-      "tf": "30m",
-      "reason": "no trend, ADX 16"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "tf": "1h",
-      "reason": "no trend, ADX 13"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "tf": "2h",
-      "reason": "no trend, ADX 13"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "tf": "4h",
-      "reason": "no trend, ADX 17"
+      "symbol": "XRPUSDT",
+      "tf": "15m",
+      "reason": "no trend, ADX 19"
     },
     {
       "symbol": "XRPUSDT",
-      "tf": "15m",
+      "tf": "30m",
+      "reason": "HTF bearish disagrees and there is no reversal trigger to justify fading it"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "tf": "1h",
       "reason": "price inside the cloud"
     },
     {
       "symbol": "XRPUSDT",
-      "tf": "30m",
-      "reason": "no trend, ADX 14"
-    },
-    {
-      "symbol": "XRPUSDT",
-      "tf": "1h",
-      "reason": "first target R:R 0.64 below floor 1.8"
-    },
-    {
-      "symbol": "XRPUSDT",
       "tf": "2h",
-      "reason": "first target R:R 1.36 below floor 1.8"
+      "reason": "support under 0.6 ATR away - no room to pay"
     },
     {
       "symbol": "XRPUSDT",
       "tf": "4h",
-      "reason": "first target R:R 1.02 below floor 1.8"
+      "reason": "HTF bearish disagrees and there is no reversal trigger to justify fading it"
     }
   ],
   "narrative": null,
   "usage": null,
   "ai_error": "ANTHROPIC_API_KEY not set",
-  "no_signal_reason": null
+  "no_signal_reason": "35 combinations checked, none cleared the entry, risk and calendar gates."
 }

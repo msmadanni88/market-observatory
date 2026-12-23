@@ -1,62 +1,59 @@
-MARKET BRIEF  2026-12-22 23:31 Tehran
-scanned 42 perps
+MARKET BRIEF  2026-12-23 15:18 Tehran
+scanned 48 perps
 
 SETUPS
- SHORT SUIUSDT 2h   confidence 72.0
-   entry 0.556023  stop 0.568338  tp1 0.5316
-   R:R 1:1.98  leverage 0.45x  risk $10.0
-   entry sits 0.52% (0.35 ATR) from market
-   + structure bearish
-   + below cloud
-   + future cloud red
+ nothing cleared the gates. 35 combinations were checked.
+   12x  no trend
+   11x  price inside the cloud
+   6x  resistance under 0.6 ATR away
 
 POSITIONS
  XMRUSDT long @ 508
-   now 371.58  pnl -26.85%  status STOP HIT
-   R:R from here 1:2.35
+   now 351.93  pnl -30.72%  status STOP HIT
+   R:R from here 1:2.12
 
 SECTOR ROTATION  7d median
- ai           +26.8%  lead WLD RSI 51.5  laggard WLD RSI 51.5
- defi         +19.6%  lead ENA RSI 52.7  laggard UNI RSI 47.2
- meme         +13.0%  lead PEPE RSI 55.8  laggard DOGE RSI 43.5
- l2           +11.3%  lead STRK RSI 56.4  laggard STRK RSI 56.4
- perp_dex      +5.6%  lead HYPE RSI 52.7  laggard HYPE RSI 52.7
+ l2           +36.9%  lead STRK RSI 58.9  laggard STRK RSI 58.9
+ ai           +28.3%  lead WLD RSI 54.4  laggard WLD RSI 54.4
+ meme         +12.3%  lead DOGE RSI 46.8  laggard DOGE RSI 46.8
+ oracle_rwa   +10.3%  lead LINK RSI 45.3  laggard ONDO RSI 25.7
+ defi          +9.6%  lead ENA RSI 55.5  laggard AAVE RSI 46.2
 
 MOST EXTENDED
- HOME    RSI 80.5  EMA20  +72.3%  7d +124.8%
-   RSI 80 extreme, 72% above EMA20
- RIVER   RSI 57.0  EMA20  +11.4%  7d  +24.0%
-   +24% in 7d, volume fading into highs, 1d gap -8.2% down
- SNXX    RSI 58.7  EMA20  +12.0%  7d   +9.5%
-   48% above EMA50
- SOXL    RSI 46.7  EMA20   -4.5%  7d  +26.3%
-   +26% in 7d, 4h gap -5.5% down
- WLD     RSI 51.5  EMA20   +4.5%  7d  +26.8%
-   +27% in 7d, 4h gap -3.5% down
+ HOME    RSI 76.6  EMA20  +62.1%  7d +138.1%
+   RSI 77 overbought, 62% above EMA20
+ RIVER   RSI 62.4  EMA20  +22.1%  7d  +31.7%
+   22% above EMA20, +32% in 7d
+ STRK    RSI 58.9  EMA20  +18.1%  7d  +36.9%
+   18% above EMA20, +37% in 7d
+ WLD     RSI 54.4  EMA20   +7.3%  7d  +28.3%
+   +28% in 7d, volume fading into highs, 4h gap -7.5% down
+ SNXX    RSI 59.4  EMA20  +12.0%  7d  -15.0%
+   47% above EMA50
 
 MOST COMPRESSED
- PEPE    RSI 55.8  EMA20   +4.7%  7d  +13.0%
-   RSI 56 neutral, volatility 21th pctile, 4h gap -2.9% down
- INIT    RSI 51.5  EMA20   -1.8%  7d  +15.4%
-   RSI 51 neutral, hugging EMA20
- CL      RSI 59.0  EMA20   +4.1%  7d  +11.6%
-   RSI 59 neutral, volatility 1th pctile, 1d gap +9.0% up
- WLD     RSI 51.5  EMA20   +4.5%  7d  +26.8%
-   +27% in 7d, 4h gap -3.5% down
- SPCX    RSI 57.4  EMA20   +2.6%  7d   +0.9%
-   RSI 57 neutral, volatility 25th pctile, 4h gap -9.2% down
+ PEPE    RSI 53.6  EMA20   +3.0%  7d   +6.7%
+   RSI 54 neutral, hugging EMA20, 4h gap -2.0% down
+ SKHYNIX RSI 46.7  EMA20   -2.6%  7d   -3.3%
+   funding crowded long
+ INIT    RSI 51.7  EMA20   -0.6%  7d   +1.6%
+   RSI 52 neutral, hugging EMA20
+ CL      RSI 50.2  EMA20   +0.8%  7d   +4.3%
+   RSI 50 neutral, volatility 3th pctile
+ PUMP    RSI 48.9  EMA20   +0.5%  7d   +7.2%
+   RSI 49 neutral, volatility 4th pctile, 4h gap -5.7% down
 
 TRENDING WITH ROOM
- STRK    RSI 56.4  EMA20  +11.8%  7d  +11.3%
-   RSI 56 neutral, mid-range, 4h gap -9.1% down
- INIT    RSI 51.5  EMA20   -1.8%  7d  +15.4%
-   RSI 51 neutral, hugging EMA20
- BTW     RSI 36.1  EMA20  -58.6%  7d  -67.4%
-   +46% 30d, RSI still 36, 4h gap -4.7% down
- SPCX    RSI 57.4  EMA20   +2.6%  7d   +0.9%
-   RSI 57 neutral, volatility 25th pctile, 4h gap -9.2% down
- PEPE    RSI 55.8  EMA20   +4.7%  7d  +13.0%
-   RSI 56 neutral, volatility 21th pctile, 4h gap -2.9% down
+ STRK    RSI 58.9  EMA20  +18.1%  7d  +36.9%
+   18% above EMA20, +37% in 7d
+ INIT    RSI 51.7  EMA20   -0.6%  7d   +1.6%
+   RSI 52 neutral, hugging EMA20
+ PEPE    RSI 53.6  EMA20   +3.0%  7d   +6.7%
+   RSI 54 neutral, hugging EMA20, 4h gap -2.0% down
+ SPCX    RSI 61.8  EMA20   +4.2%  7d   +3.7%
+   volatility 19th pctile, hugging EMA20, 4h gap -11.2% down
+ BTW     RSI 35.2  EMA20  -61.6%  7d  -72.3%
+   +29% 30d, RSI still 35, 4h gap -8.6% down
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
