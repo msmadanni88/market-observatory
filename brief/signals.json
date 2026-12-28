@@ -1,6 +1,88 @@
 {
  "records": [
   {
+   "id": "SOLUSDT|1h|short@1798465173",
+   "ref": "MO-261228-1709-SOL-1h-S",
+   "key": "SOLUSDT|1h|short",
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "1h",
+   "confidence": 67.0,
+   "entry": 59.43359375,
+   "entry_zone": [
+    59.37236161,
+    59.49482589
+   ],
+   "stop": 60.19899553,
+   "targets": [
+    58.02,
+    57.5200893,
+    56.75468752
+   ],
+   "rr": 1.85,
+   "atr": 0.51026785,
+   "risk_per_unit": 0.7654017799999977,
+   "published_ts": 1798465173.1506424,
+   "published_time_tehran": "2026-12-28 17:09 Tehran",
+   "last_seen_ts": 1798465173.1506424,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 34 aligned",
+    "RSI 47 overbought, selling strength",
+    "room ratio 7.97",
+    "top traders 3.20 long - fuel below",
+    "perp/spot 20.2x - leverage driven, thin spot bid",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [
+    "tape +48% against"
+   ],
+   "entry_distance_pct": 0.301,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 13.0,
+    "other_side_score": -11.0,
+    "funding": -0.008658,
+    "ls_top": 3.2,
+    "oi_1h": -0.64,
+    "perp_spot_ratio": 20.2,
+    "fng": null,
+    "adx": 33.81864188117826,
+    "rsi14": 47.11492839161378
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 13.06503365,
+    "notional": 776.5,
+    "leverage": 0.78,
+    "liquidation": null,
+    "target_kinds": [
+     "observed structure",
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "SUIUSDT|2h|short@1797969704",
    "ref": "MO-261222-2331-SUI-2h-S",
    "key": "SUIUSDT|2h|short",
@@ -2003,15 +2085,15 @@
    "republished": 2,
    "activated_ts": 1796731200,
    "activated_time_tehran": "2026-12-08 15:30 Tehran",
-   "resolved_ts": null,
-   "status": "active",
-   "result": "open",
+   "resolved_ts": 1798459200,
+   "status": "expired",
+   "result": "unresolved after 120 bars",
    "result_r": null,
-   "resolve_note": "",
+   "resolve_note": "neither level was reached in the window",
    "mfe_r": 2.249,
    "mae_r": 0.686,
    "bars_to_activate": 5,
-   "bars_to_resolve": null,
+   "bars_to_resolve": 121,
    "supports": [
     "below cloud",
     "future cloud red",
@@ -12436,7 +12518,7 @@
   "win_rate": 32.857142857142854,
   "expectancy_r": 0.10800223824149609,
   "open": 1,
-  "expired": 14,
+  "expired": 15,
   "invalidated": 3
  },
  "by_symbol": [
@@ -12457,7 +12539,7 @@
    "losses": 18,
    "win_rate": 21.73913043478261,
    "expectancy_r": -0.24669472841671106,
-   "open": 0,
+   "open": 1,
    "expired": 4,
    "invalidated": 0,
    "name": "SOLUSDT"
@@ -12501,8 +12583,8 @@
    "losses": 10,
    "win_rate": 44.44444444444444,
    "expectancy_r": 0.5112595268573813,
-   "open": 1,
-   "expired": 3,
+   "open": 0,
+   "expired": 4,
    "invalidated": 0,
    "name": "XRPUSDT"
   },
@@ -12547,7 +12629,7 @@
    "losses": 16,
    "win_rate": 36.0,
    "expectancy_r": 0.19367066943723746,
-   "open": 0,
+   "open": 1,
    "expired": 4,
    "invalidated": 0,
    "name": "1h"
@@ -12569,8 +12651,8 @@
    "losses": 12,
    "win_rate": 42.857142857142854,
    "expectancy_r": 0.453517071439484,
-   "open": 1,
-   "expired": 2,
+   "open": 0,
+   "expired": 3,
    "invalidated": 0,
    "name": "4h"
   }
@@ -12582,8 +12664,8 @@
    "losses": 50,
    "win_rate": 29.577464788732392,
    "expectancy_r": 0.013973524164305163,
-   "open": 1,
-   "expired": 9,
+   "open": 0,
+   "expired": 10,
    "invalidated": 1,
    "name": "Trend Continuation"
   },
@@ -12593,7 +12675,7 @@
    "losses": 35,
    "win_rate": 39.6551724137931,
    "expectancy_r": 0.31255504434126674,
-   "open": 0,
+   "open": 1,
    "expired": 5,
    "invalidated": 1,
    "name": "Confirmed Breakout Retest"
@@ -12610,6 +12692,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-28 09:21 Tehran",
- "updated_ts": 1798437072.1932795
+ "updated_tehran": "2026-12-28 17:09 Tehran",
+ "updated_ts": 1798465173.1542063
 }

@@ -1,59 +1,62 @@
-MARKET BRIEF  2026-12-27 22:05 Tehran
-scanned 25 perps
+MARKET BRIEF  2026-12-28 17:09 Tehran
+scanned 41 perps
 
 SETUPS
- nothing cleared the gates. 35 combinations were checked.
-   14x  no trend
-   6x  resistance under 0.6 ATR away
-   6x  price inside the cloud
+ SHORT SOLUSDT 1h   confidence 67.0
+   entry 59.4336  stop 60.199  tp1 58.02
+   R:R 1:1.85  leverage 0.78x  risk $10.0
+   entry sits 0.30% (0.35 ATR) from market
+   + structure bearish
+   + below cloud
+   + future cloud red
 
 POSITIONS
  XMRUSDT long @ 508
-   now 399.75  pnl -21.31%  status STOP HIT
-   R:R from here 1:2.9
+   now 386.68  pnl -23.88%  status STOP HIT
+   R:R from here 1:2.6
 
 SECTOR ROTATION  7d median
- privacy      +23.8%  lead ZEC RSI 55.5  laggard ZEC RSI 55.5
- l2           +14.7%  lead STRK RSI 62.6  laggard STRK RSI 62.6
- ai            +9.9%  lead TAO RSI 62.8  laggard WLD RSI 56.4
- defi          +4.7%  lead ENA RSI 61.4  laggard UNI RSI 56.5
- l1_major      +4.3%  lead BTC RSI 50.2  laggard NEAR RSI 35.7
+ privacy      +29.1%  lead ZEC RSI 52.4  laggard ZEC RSI 52.4
+ l2           +13.3%  lead STRK RSI 55.9  laggard STRK RSI 55.9
+ ai            +5.9%  lead TAO RSI 55.0  laggard WLD RSI 50.2
+ perp_dex      +5.6%  lead HYPE RSI 56.5  laggard HYPE RSI 56.5
+ defi          +4.4%  lead UNI RSI 52.5  laggard UNI RSI 52.5
 
 MOST EXTENDED
- HOME    RSI 73.7  EMA20  +50.0%  7d +180.6%
-   RSI 74 overbought, 50% above EMA20
- RIVER   RSI 67.2  EMA20  +29.6%  7d  +18.5%
-   30% above EMA20, 46% above EMA50
- PUMP    RSI 68.7  EMA20  +23.0%  7d  +23.5%
-   23% above EMA20, +24% in 7d
- INIT    RSI 59.6  EMA20  +18.1%  7d  -22.8%
-   18% above EMA20, 46% above EMA50
- ZEC     RSI 55.5  EMA20  +10.0%  7d  +23.8%
-   +24% in 7d, volume fading into highs
+ HOME    RSI 82.4  EMA20  +88.7%  7d  +84.9%
+   RSI 82 extreme, 89% above EMA20
+ RIVER   RSI 67.9  EMA20  +28.2%  7d  +34.7%
+   28% above EMA20, 46% above EMA50
+ TRUST   RSI 66.9  EMA20  +27.2%  7d   +5.5%
+   27% above EMA20, 47% above EMA50
+ INIT    RSI 57.3  EMA20  +11.8%  7d  +28.2%
+   +28% in 7d, volume fading into highs
+ ZEC     RSI 52.4  EMA20   +4.8%  7d  +29.1%
+   +29% in 7d, volume fading into highs
 
 MOST COMPRESSED
- PEPE    RSI 52.6  EMA20   +1.4%  7d   -4.1%
-   RSI 53 neutral, hugging EMA20, 4h gap +3.4% up
- HYPE    RSI 59.3  EMA20   +5.6%  7d   +4.3%
-   RSI 59 neutral, volatility 24th pctile, 1d gap +9.1% up
- SOXL    RSI 47.4  EMA20   -2.1%  7d  -13.8%
-   RSI 47 neutral, hugging EMA20, 4h gap -7.1% down
- PIPPIN  RSI 52.2  EMA20   +6.6%  7d  +15.6%
-   RSI 52 neutral, volume 48.4x, 4h gap -9.3% down
- ZEC     RSI 55.5  EMA20  +10.0%  7d  +23.8%
-   +24% in 7d, volume fading into highs
+ PEPE    RSI 48.6  EMA20   -1.4%  7d   -4.6%
+   RSI 49 neutral, volatility 23th pctile, 4h gap -1.8% down
+ SAMSUNG RSI 41.8  EMA20   -4.1%  7d   -5.8%
+   RSI 42 neutral, volatility 22th pctile
+ MU      RSI 46.5  EMA20   -2.6%  7d   -7.5%
+   RSI 47 neutral, volatility 24th pctile
+ XAG     RSI 40.5  EMA20   -2.9%  7d   -1.4%
+   RSI 40 neutral, volatility 6th pctile, 4h gap +7.4% up
+ UNI     RSI 52.5  EMA20   +2.9%  7d   +4.4%
+   RSI 52 neutral, volatility 15th pctile, 4h gap -7.5% down
 
 TRENDING WITH ROOM
- STRK    RSI 62.6  EMA20  +21.1%  7d  +14.7%
-   21% above EMA20
- PUMP    RSI 68.7  EMA20  +23.0%  7d  +23.5%
-   23% above EMA20, +24% in 7d
- ZEC     RSI 55.5  EMA20  +10.0%  7d  +23.8%
-   +24% in 7d, volume fading into highs
- INIT    RSI 59.6  EMA20  +18.1%  7d  -22.8%
-   18% above EMA20, 46% above EMA50
- PIEVERSE RSI 60.9  EMA20  +13.4%  7d  +21.9%
-   above rising 200, 4h gap -11.4% down
+ STRK    RSI 55.9  EMA20   +8.0%  7d  +13.3%
+   RSI 56 neutral, above rising 200
+ TRUST   RSI 66.9  EMA20  +27.2%  7d   +5.5%
+   27% above EMA20, 47% above EMA50
+ MINIMAX RSI 55.1  EMA20   +2.4%  7d   -7.3%
+   RSI 55 neutral, hugging EMA20
+ HOME    RSI 82.4  EMA20  +88.7%  7d  +84.9%
+   RSI 82 extreme, 89% above EMA20
+ ANTHROPIC RSI 65.4  EMA20   +9.3%  7d   +5.6%
+   +70% 30d, RSI still 65, 4h gap +8.3% up
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
