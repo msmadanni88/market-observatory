@@ -1,6 +1,82 @@
 {
  "records": [
   {
+   "id": "LINKUSDT|30m|short@1798577915",
+   "ref": "MO-261230-0028-LINK-30m-S",
+   "key": "LINKUSDT|30m|short",
+   "symbol": "LINKUSDT",
+   "tf": "30m",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "30m",
+   "confidence": 66.0,
+   "entry": 7.39053613,
+   "entry_zone": [
+    7.38418088,
+    7.39689137
+   ],
+   "stop": 7.46997667,
+   "targets": [
+    7.19193477,
+    7.11249422
+   ],
+   "rr": 2.5,
+   "atr": 0.05296036,
+   "risk_per_unit": 0.07944054000000023,
+   "published_ts": 1798577915.2668633,
+   "published_time_tehran": "2026-12-30 00:28 Tehran",
+   "last_seen_ts": 1798577915.2668633,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 28 aligned",
+    "tape -58%",
+    "top traders 2.05 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 0.251,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -10.0,
+    "funding": 0.000746,
+    "ls_top": 2.05,
+    "oi_1h": -0.157,
+    "perp_spot_ratio": 9.672,
+    "fng": null,
+    "adx": 28.240852968702548,
+    "rsi14": 33.93308766841497
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 125.88030641,
+    "notional": 930.32,
+    "leverage": 0.93,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "XRPUSDT|1h|short@1798500713",
    "ref": "MO-261229-0301-XRP-1h-S",
    "key": "XRPUSDT|1h|short",
@@ -12674,7 +12750,7 @@
   "losses": 95,
   "win_rate": 32.62411347517731,
   "expectancy_r": 0.10014406633907413,
-  "open": 2,
+  "open": 3,
   "expired": 15,
   "invalidated": 3
  },
@@ -12729,7 +12805,7 @@
    "losses": 13,
    "win_rate": 27.77777777777778,
    "expectancy_r": -0.1069560067502023,
-   "open": 0,
+   "open": 1,
    "expired": 0,
    "invalidated": 0,
    "name": "LINKUSDT"
@@ -12797,7 +12873,7 @@
    "losses": 17,
    "win_rate": 19.047619047619047,
    "expectancy_r": -0.34489968223962897,
-   "open": 0,
+   "open": 1,
    "expired": 3,
    "invalidated": 0,
    "name": "30m"
@@ -12832,7 +12908,7 @@
    "losses": 36,
    "win_rate": 38.983050847457626,
    "expectancy_r": 0.2903083486744656,
-   "open": 0,
+   "open": 1,
    "expired": 5,
    "invalidated": 1,
    "name": "Confirmed Breakout Retest"
@@ -12849,6 +12925,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2026-12-29 19:52 Tehran",
- "updated_ts": 1798561351.0726836
+ "updated_tehran": "2026-12-30 00:28 Tehran",
+ "updated_ts": 1798577915.2711916
 }
