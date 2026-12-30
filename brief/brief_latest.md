@@ -1,62 +1,59 @@
-MARKET BRIEF  2026-12-30 00:28 Tehran
+MARKET BRIEF  2026-12-30 15:44 Tehran
 scanned 40 perps
 
 SETUPS
- SHORT LINKUSDT 30m   confidence 66.0
-   entry 7.39054  stop 7.46998  tp1 7.19193
-   R:R 1:2.5  leverage 0.93x  risk $10.0
-   entry sits 0.25% (0.35 ATR) from market
-   + structure bearish
-   + below cloud
-   + future cloud red
+ nothing cleared the gates. 35 combinations were checked.
+   13x  no trend
+   10x  resistance under 0.6 ATR away
+   3x  price inside the cloud
 
 POSITIONS
  XMRUSDT long @ 508
-   now 390.82  pnl -23.07%  status STOP HIT
-   R:R from here 1:2.68
+   now 403.21  pnl -20.63%  status STOP HIT
+   R:R from here 1:3.01
 
 SECTOR ROTATION  7d median
- privacy       +9.2%  lead ZEC RSI 57.8  laggard ZEC RSI 57.8
- exchange      +5.0%  lead OKB RSI 55.3  laggard OKB RSI 55.3
- defi          +3.0%  lead UNI RSI 52.8  laggard ENA RSI 49.5
- l2            +1.8%  lead STRK RSI 57.8  laggard STRK RSI 57.8
- l1_major      -0.8%  lead NEAR RSI 38.4  laggard SUI RSI 38.0
+ privacy      +32.8%  lead ZEC RSI 64.0  laggard ZEC RSI 64.0
+ l2           +23.2%  lead STRK RSI 64.5  laggard STRK RSI 64.5
+ defi          +7.5%  lead UNI RSI 57.5  laggard ENA RSI 56.1
+ l1_major      +3.7%  lead NEAR RSI 49.1  laggard SUI RSI 42.8
+ meme          -1.2%  lead PEPE RSI 52.4  laggard DOGE RSI 41.7
 
 MOST EXTENDED
- HOME    RSI 86.4  EMA20 +101.8%  7d +101.7%
-   RSI 86 extreme, 102% above EMA20
- RIVER   RSI 73.2  EMA20  +40.6%  7d  +44.0%
-   RSI 73 overbought, 41% above EMA20
- VVV     RSI 69.7  EMA20  +20.9%  7d  +22.9%
-   21% above EMA20, +23% in 7d, 4h gap -10.6% down
- PIEVERSE RSI 65.5  EMA20  +18.9%  7d  +24.6%
-   19% above EMA20, +25% in 7d
- PUMP    RSI 63.8  EMA20  +14.7%  7d  +27.3%
-   +27% in 7d, 4h gap -11.0% down
+ HOME    RSI 81.4  EMA20  +75.3%  7d  +74.0%
+   RSI 81 extreme, 75% above EMA20
+ RIVER   RSI 70.4  EMA20  +33.0%  7d  +30.8%
+   33% above EMA20, 56% above EMA50
+ ACU     RSI 69.8  EMA20  +33.9%  7d  +43.7%
+   34% above EMA20, +44% in 7d
+ PUMP    RSI 69.3  EMA20  +20.0%  7d  +28.2%
+   20% above EMA20, +28% in 7d
+ STRK    RSI 64.5  EMA20  +27.2%  7d  +23.2%
+   27% above EMA20, +23% in 7d
 
 MOST COMPRESSED
- PEPE    RSI 48.5  EMA20   -1.3%  7d   -7.0%
-   RSI 48 neutral, volatility 19th pctile, 4h gap -2.2% down
- UNI     RSI 52.8  EMA20   +3.0%  7d   +3.0%
-   RSI 53 neutral, volatility 24th pctile, 4h gap -8.0% down
- CL      RSI 41.3  EMA20   -2.4%  7d   -6.5%
-   RSI 41 neutral, volatility 4th pctile
- OKB     RSI 55.3  EMA20   +3.8%  7d   +5.0%
-   RSI 55 neutral, hugging EMA20, 4h gap -6.3% down
- TRUMP   RSI 44.9  EMA20   -1.3%  7d   -0.5%
-   RSI 45 neutral, hugging EMA20
+ PEPE    RSI 52.4  EMA20   +1.3%  7d   -1.2%
+   RSI 52 neutral, volatility 17th pctile, 4h gap +3.8% up
+ MU      RSI 43.5  EMA20   -4.2%  7d   -6.3%
+   RSI 44 neutral, volatility 20th pctile
+ PENGU   RSI 51.3  EMA20   +5.0%  7d   +8.9%
+   RSI 51 neutral, hugging EMA20, 4h gap -5.2% down
+ NEAR    RSI 49.1  EMA20   +3.1%  7d  +11.3%
+   RSI 49 neutral, volatility 21th pctile, 4h gap -8.7% down
+ SKHYNIX RSI 41.9  EMA20   -4.3%  7d   -5.7%
+   RSI 42 neutral, volatility 10th pctile
 
 TRENDING WITH ROOM
- STRK    RSI 57.8  EMA20  +11.8%  7d   +1.8%
-   RSI 58 neutral, above rising 200
- PUMP    RSI 63.8  EMA20  +14.7%  7d  +27.3%
-   +27% in 7d, 4h gap -11.0% down
- VVV     RSI 69.7  EMA20  +20.9%  7d  +22.9%
-   21% above EMA20, +23% in 7d, 4h gap -10.6% down
- HOME    RSI 86.4  EMA20 +101.8%  7d +101.7%
-   RSI 86 extreme, 102% above EMA20
- ZEC     RSI 57.8  EMA20  +11.7%  7d   +9.2%
-   RSI 58 neutral, mid-range
+ ACU     RSI 69.8  EMA20  +33.9%  7d  +43.7%
+   34% above EMA20, +44% in 7d
+ MINIMAX RSI 43.6  EMA20  -13.0%  7d  -24.1%
+   funding crowded long, 4h gap -5.0% down
+ HOME    RSI 81.4  EMA20  +75.3%  7d  +74.0%
+   RSI 81 extreme, 75% above EMA20
+ ZEC     RSI 64.0  EMA20  +20.9%  7d  +32.8%
+   21% above EMA20, +33% in 7d, 1d gap +8.8% up
+ ANTHROPIC RSI 61.5  EMA20   +5.9%  7d   -1.0%
+   +45% 30d, RSI still 61, 4h gap +10.5% up
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
