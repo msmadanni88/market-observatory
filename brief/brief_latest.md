@@ -1,59 +1,78 @@
-MARKET BRIEF  2026-12-30 15:44 Tehran
+MARKET BRIEF  2026-12-30 23:56 Tehran
 scanned 40 perps
 
 SETUPS
- nothing cleared the gates. 35 combinations were checked.
-   13x  no trend
-   10x  resistance under 0.6 ATR away
-   3x  price inside the cloud
+ SHORT XRPUSDT 30m   confidence 66.0
+   entry 0.745185  stop 0.751549  tp1 0.729276
+   R:R 1:2.5  leverage 1.17x  risk $10.0
+   entry sits 0.20% (0.35 ATR) from market
+   + structure bearish
+   + below cloud
+   + future cloud red
+
+ SHORT SUIUSDT 15m   confidence 65.4
+   entry 0.539123  stop 0.544363  tp1 0.526022
+   R:R 1:2.5  leverage 1.03x  risk $10.0
+   entry sits 0.23% (0.35 ATR) from market
+   + structure bearish
+   + below cloud
+   + future cloud red
+
+ SHORT SUIUSDT 30m   confidence 62.4
+   entry 0.539592  stop 0.546843  tp1 0.521465
+   R:R 1:2.5  leverage 0.74x  risk $10.0
+   entry sits 0.32% (0.35 ATR) from market
+   + structure bearish
+   + below cloud
+   + future cloud red
 
 POSITIONS
  XMRUSDT long @ 508
-   now 403.21  pnl -20.63%  status STOP HIT
-   R:R from here 1:3.01
+   now 385.09  pnl -24.19%  status STOP HIT
+   R:R from here 1:2.57
 
 SECTOR ROTATION  7d median
- privacy      +32.8%  lead ZEC RSI 64.0  laggard ZEC RSI 64.0
- l2           +23.2%  lead STRK RSI 64.5  laggard STRK RSI 64.5
- defi          +7.5%  lead UNI RSI 57.5  laggard ENA RSI 56.1
- l1_major      +3.7%  lead NEAR RSI 49.1  laggard SUI RSI 42.8
- meme          -1.2%  lead PEPE RSI 52.4  laggard DOGE RSI 41.7
+ privacy      +33.8%  lead ZEC RSI 64.4  laggard ZEC RSI 64.4
+ l2           +33.4%  lead STRK RSI 67.4  laggard STRK RSI 67.4
+ l1_major      +2.6%  lead NEAR RSI 50.5  laggard SUI RSI 36.7
+ defi          +0.1%  lead UNI RSI 59.6  laggard AAVE RSI 47.9
+ meme          -1.3%  lead PEPE RSI 52.3  laggard DOGE RSI 38.3
 
 MOST EXTENDED
- HOME    RSI 81.4  EMA20  +75.3%  7d  +74.0%
-   RSI 81 extreme, 75% above EMA20
- RIVER   RSI 70.4  EMA20  +33.0%  7d  +30.8%
-   33% above EMA20, 56% above EMA50
- ACU     RSI 69.8  EMA20  +33.9%  7d  +43.7%
-   34% above EMA20, +44% in 7d
- PUMP    RSI 69.3  EMA20  +20.0%  7d  +28.2%
-   20% above EMA20, +28% in 7d
- STRK    RSI 64.5  EMA20  +27.2%  7d  +23.2%
-   27% above EMA20, +23% in 7d
+ HOME    RSI 82.5  EMA20  +77.3%  7d  +76.3%
+   RSI 83 extreme, 77% above EMA20
+ STRK    RSI 67.4  EMA20  +36.4%  7d  +33.4%
+   36% above EMA20, 55% above EMA50
+ RIVER   RSI 70.7  EMA20  +33.7%  7d  +31.6%
+   34% above EMA20, 57% above EMA50
+ ACU     RSI 66.1  EMA20  +25.2%  7d  +33.1%
+   25% above EMA20, +33% in 7d
+ PUMP    RSI 66.5  EMA20  +15.3%  7d  +22.6%
+   +23% in 7d
 
 MOST COMPRESSED
- PEPE    RSI 52.4  EMA20   +1.3%  7d   -1.2%
-   RSI 52 neutral, volatility 17th pctile, 4h gap +3.8% up
- MU      RSI 43.5  EMA20   -4.2%  7d   -6.3%
-   RSI 44 neutral, volatility 20th pctile
- PENGU   RSI 51.3  EMA20   +5.0%  7d   +8.9%
-   RSI 51 neutral, hugging EMA20, 4h gap -5.2% down
- NEAR    RSI 49.1  EMA20   +3.1%  7d  +11.3%
-   RSI 49 neutral, volatility 21th pctile, 4h gap -8.7% down
- SKHYNIX RSI 41.9  EMA20   -4.3%  7d   -5.7%
-   RSI 42 neutral, volatility 10th pctile
+ PEPE    RSI 52.3  EMA20   +1.2%  7d   -1.3%
+   RSI 52 neutral, volatility 18th pctile, 4h gap +3.7% up
+ NEAR    RSI 50.5  EMA20   +4.4%  7d  +12.9%
+   RSI 50 neutral, volatility 22th pctile, 4h gap -8.4% down
+ ZAMA    RSI 48.4  EMA20   +4.6%  7d  +17.6%
+   RSI 48 neutral, volatility 11th pctile, 4h gap -10.4% down
+ SPCX    RSI 52.8  EMA20   -0.2%  7d   -3.4%
+   RSI 53 neutral, volatility 15th pctile, 4h gap -9.6% down
+ TRUMP   RSI 44.0  EMA20   -1.9%  7d   -2.0%
+   RSI 44 neutral, volatility 24th pctile
 
 TRENDING WITH ROOM
- ACU     RSI 69.8  EMA20  +33.9%  7d  +43.7%
-   34% above EMA20, +44% in 7d
- MINIMAX RSI 43.6  EMA20  -13.0%  7d  -24.1%
-   funding crowded long, 4h gap -5.0% down
- HOME    RSI 81.4  EMA20  +75.3%  7d  +74.0%
-   RSI 81 extreme, 75% above EMA20
- ZEC     RSI 64.0  EMA20  +20.9%  7d  +32.8%
-   21% above EMA20, +33% in 7d, 1d gap +8.8% up
- ANTHROPIC RSI 61.5  EMA20   +5.9%  7d   -1.0%
-   +45% 30d, RSI still 61, 4h gap +10.5% up
+ ZEC     RSI 64.4  EMA20  +21.7%  7d  +33.8%
+   22% above EMA20, +34% in 7d, 1d gap +7.8% up
+ STRK    RSI 67.4  EMA20  +36.4%  7d  +33.4%
+   36% above EMA20, 55% above EMA50
+ ACU     RSI 66.1  EMA20  +25.2%  7d  +33.1%
+   25% above EMA20, +33% in 7d
+ MINIMAX RSI 42.8  EMA20  -14.5%  7d  -25.6%
+   RSI 43 neutral, mid-range, 4h gap -3.3% down
+ HOME    RSI 82.5  EMA20  +77.3%  7d  +76.3%
+   RSI 83 extreme, 77% above EMA20
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
