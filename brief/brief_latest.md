@@ -1,59 +1,59 @@
-MARKET BRIEF  2027-01-01 16:39 Tehran
-scanned 35 perps
+MARKET BRIEF  2027-01-02 00:31 Tehran
+scanned 31 perps
 
 SETUPS
  nothing cleared the gates. 35 combinations were checked.
-   13x  no trend
-   8x  price inside the cloud
-   2x  best side scored 3
+   14x  no trend
+   11x  price inside the cloud
+   4x  support under 0.6 ATR away
 
 POSITIONS
  XMRUSDT long @ 508
-   now 404.04  pnl -20.46%  status STOP HIT
-   R:R from here 1:3.03
+   now 397.32  pnl -21.79%  status STOP HIT
+   R:R from here 1:2.84
 
 SECTOR ROTATION  7d median
- l2           +30.4%  lead STRK RSI 71.2  laggard STRK RSI 71.2
- privacy      +26.1%  lead ZEC RSI 68.1  laggard ZEC RSI 68.1
- defi          +9.7%  lead UNI RSI 61.1  laggard ENA RSI 56.5
- perp_dex      +3.0%  lead HYPE RSI 60.8  laggard HYPE RSI 60.8
- l1_major      -0.8%  lead NEAR RSI 57.9  laggard SUI RSI 43.1
+ l2           +26.3%  lead STRK RSI 70.1  laggard STRK RSI 70.1
+ privacy      +26.0%  lead ZEC RSI 68.1  laggard ZEC RSI 68.1
+ defi          +6.7%  lead UNI RSI 58.0  laggard ENA RSI 56.9
+ perp_dex      +3.5%  lead HYPE RSI 61.4  laggard HYPE RSI 61.4
+ l1_major      -1.6%  lead NEAR RSI 56.2  laggard ADA RSI 45.9
 
 MOST EXTENDED
- STRK    RSI 71.2  EMA20  +39.4%  7d  +30.4%
-   39% above EMA20, 64% above EMA50
- ZEC     RSI 68.1  EMA20  +23.6%  7d  +26.1%
+ STRK    RSI 70.1  EMA20  +35.5%  7d  +26.3%
+   35% above EMA20, 59% above EMA50
+ ZEC     RSI 68.1  EMA20  +23.5%  7d  +26.0%
    24% above EMA20, +26% in 7d
- BICO    RSI 68.8  EMA20  +32.1%  7d  +38.8%
-   32% above EMA20, +39% in 7d
- PUMP    RSI 72.5  EMA20  +20.7%  7d  +18.2%
-   RSI 72 overbought, 21% above EMA20, 4h gap +7.0% up
- TRIA    RSI 62.2  EMA20  +22.6%  7d  +25.9%
-   23% above EMA20, +26% in 7d
+ BICO    RSI 65.4  EMA20  +25.0%  7d  +30.4%
+   25% above EMA20, +30% in 7d
+ TURBO   RSI 68.9  EMA20  +21.9%  7d  +27.0%
+   22% above EMA20, +27% in 7d, 4h gap -7.8% down
+ VVV     RSI 68.3  EMA20  +19.9%  7d  +17.1%
+   20% above EMA20, 4h gap -5.7% down
 
 MOST COMPRESSED
- PEPE    RSI 47.4  EMA20   -2.1%  7d   -5.5%
-   RSI 47 neutral, volatility 19th pctile, 4h gap -1.6% down
- XAU     RSI 41.6  EMA20   -1.3%  7d   -1.7%
-   RSI 42 neutral, volatility 4th pctile, 1d gap -4.8% down
- TRUMP   RSI 44.3  EMA20   -2.0%  7d   -3.1%
-   RSI 44 neutral, volatility 23th pctile
- XAG     RSI 46.5  EMA20   -0.5%  7d   -0.9%
-   RSI 47 neutral, volatility 12th pctile, 4h gap +6.0% up
- SPCX    RSI 58.4  EMA20   +1.8%  7d   -0.9%
-   RSI 58 neutral, volatility 4th pctile, 4h gap -11.6% down
+ PEPE    RSI 45.4  EMA20   -3.7%  7d   -7.3%
+   RSI 45 neutral, volatility 25th pctile, 4h gap +5.7% up
+ CL      RSI 57.9  EMA20   +4.5%  7d   +4.0%
+   RSI 58 neutral, volatility 7th pctile, 4h gap -4.3% down
+ TRUMP   RSI 41.3  EMA20   -4.3%  7d   -5.6%
+   RSI 41 neutral, volatility 24th pctile
+ ADA     RSI 45.9  EMA20   -0.7%  7d   -2.9%
+   RSI 46 neutral, volatility 15th pctile
+ XAU     RSI 41.4  EMA20   -1.4%  7d   -1.7%
+   RSI 41 neutral, volatility 4th pctile, 1d gap -4.7% down
 
 TRENDING WITH ROOM
- ZEC     RSI 68.1  EMA20  +23.6%  7d  +26.1%
+ PUMP    RSI 71.7  EMA20  +19.5%  7d  +16.9%
+   19% above EMA20, 4h gap +8.3% up
+ ZEC     RSI 68.1  EMA20  +23.5%  7d  +26.0%
    24% above EMA20, +26% in 7d
- ANTHROPIC RSI 51.7  EMA20   -0.9%  7d   -9.7%
-   RSI 52 neutral, hugging EMA20, 4h gap -10.2% down
- STRK    RSI 71.2  EMA20  +39.4%  7d  +30.4%
-   39% above EMA20, 64% above EMA50
- HOME    RSI 55.9  EMA20  +10.5%  7d   +0.9%
+ STRK    RSI 70.1  EMA20  +35.5%  7d  +26.3%
+   35% above EMA20, 59% above EMA50
+ HYPE    RSI 61.4  EMA20   +7.6%  7d   +3.5%
+   volatility 12th pctile, mid-range, 4h gap -5.3% down
+ HOME    RSI 56.0  EMA20  +10.5%  7d   +1.0%
    RSI 56 neutral, mid-range
- HYPE    RSI 60.8  EMA20   +7.2%  7d   +3.0%
-   volatility 8th pctile, mid-range, 4h gap -6.1% down
 
 GAP BASE RATE
  measured 13 Sep 2026, 24 symbols, 50-bar horizon
