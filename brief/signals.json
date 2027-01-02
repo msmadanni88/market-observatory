@@ -1,6 +1,233 @@
 {
  "records": [
   {
+   "id": "XRPUSDT|1h|short@1798890304",
+   "ref": "MO-270102-1515-XRP-1h-S",
+   "key": "XRPUSDT|1h|short",
+   "symbol": "XRPUSDT",
+   "tf": "1h",
+   "side": "short",
+   "strategy": "Trend Continuation",
+   "trade_style": "1h",
+   "confidence": 67.5,
+   "entry": 0.7222115,
+   "entry_zone": [
+    0.72155613,
+    0.72286687
+   ],
+   "stop": 0.73040363,
+   "targets": [
+    0.70173118,
+    0.69353905
+   ],
+   "rr": 2.5,
+   "atr": 0.00546142,
+   "risk_per_unit": 0.008192129999999964,
+   "published_ts": 1798890304.2344632,
+   "published_time_tehran": "2027-01-02 15:15 Tehran",
+   "last_seen_ts": 1798890304.2344632,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 37 aligned",
+    "tape -65%",
+    "top traders 2.73 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 0.265,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 12.0,
+    "other_side_score": -11.0,
+    "funding": 0.005434,
+    "ls_top": 2.73,
+    "oi_1h": 0.118,
+    "perp_spot_ratio": 9.613,
+    "fng": null,
+    "adx": 37.048522803731274,
+    "rsi14": 36.14545648859468
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 1220.68398141,
+    "notional": 881.59,
+    "leverage": 0.88,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "LINKUSDT|2h|short@1798890304",
+   "ref": "MO-270102-1515-LINK-2h-S",
+   "key": "LINKUSDT|2h|short",
+   "symbol": "LINKUSDT",
+   "tf": "2h",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "2h",
+   "confidence": 66.7,
+   "entry": 7.13747087,
+   "entry_zone": [
+    7.123938,
+    7.15100374
+   ],
+   "stop": 7.30663172,
+   "targets": [
+    6.71456872,
+    6.54540786
+   ],
+   "rr": 2.5,
+   "atr": 0.11277391,
+   "risk_per_unit": 0.1691608500000008,
+   "published_ts": 1798890304.2344632,
+   "published_time_tehran": "2027-01-02 15:15 Tehran",
+   "last_seen_ts": 1798890304.2344632,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 24 aligned",
+    "top traders 2.32 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 0.556,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 10.0,
+    "other_side_score": -9.0,
+    "funding": 0.005794,
+    "ls_top": 2.32,
+    "oi_1h": 0.459,
+    "perp_spot_ratio": 7.504,
+    "fng": null,
+    "adx": 23.973314716343356,
+    "rsi14": 33.12573024451413
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 59.1153303,
+    "notional": 421.93,
+    "leverage": 0.42,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
+   "id": "XRPUSDT|2h|short@1798890304",
+   "ref": "MO-270102-1515-XRP-2h-S",
+   "key": "XRPUSDT|2h|short",
+   "symbol": "XRPUSDT",
+   "tf": "2h",
+   "side": "short",
+   "strategy": "Confirmed Breakout Retest",
+   "trade_style": "2h",
+   "confidence": 66.0,
+   "entry": 0.72324764,
+   "entry_zone": [
+    0.72223702,
+    0.72425826
+   ],
+   "stop": 0.73588039,
+   "targets": [
+    0.69166577,
+    0.67903301
+   ],
+   "rr": 2.5,
+   "atr": 0.00842183,
+   "risk_per_unit": 0.012632750000000081,
+   "published_ts": 1798890304.2344632,
+   "published_time_tehran": "2027-01-02 15:15 Tehran",
+   "last_seen_ts": 1798890304.2344632,
+   "republished": 1,
+   "activated_ts": null,
+   "activated_time_tehran": null,
+   "resolved_ts": null,
+   "status": "pending",
+   "result": "open",
+   "result_r": null,
+   "resolve_note": "",
+   "mfe_r": null,
+   "mae_r": null,
+   "bars_to_activate": null,
+   "bars_to_resolve": null,
+   "supports": [
+    "structure bearish",
+    "below cloud",
+    "future cloud red",
+    "ADX 30 aligned",
+    "tape -65%",
+    "top traders 2.73 long - fuel below",
+    "HTF bearish agrees"
+   ],
+   "warnings": [],
+   "blockers": [],
+   "entry_distance_pct": 0.409,
+   "entry_distance_atr": 0.35,
+   "context": {
+    "score": 11.0,
+    "other_side_score": -10.0,
+    "funding": 0.005434,
+    "ls_top": 2.73,
+    "oi_1h": 0.056,
+    "perp_spot_ratio": 9.611,
+    "fng": null,
+    "adx": 29.824434410318673,
+    "rsi14": 33.213891730909765
+   },
+   "position_at_publish": {
+    "margin": 1000.0,
+    "risk_pct": 1.0,
+    "risk_usd": 10.0,
+    "qty": 791.59324169,
+    "notional": 572.52,
+    "leverage": 0.57,
+    "liquidation": null,
+    "target_kinds": [
+     "derived 2.5R",
+     "derived 3.5R"
+    ]
+   }
+  },
+  {
    "id": "XRPUSDT|1h|short@1798749687",
    "ref": "MO-270101-0011-XRP-1h-S",
    "key": "XRPUSDT|1h|short",
@@ -13140,7 +13367,7 @@
   "losses": 101,
   "win_rate": 31.292517006802722,
   "expectancy_r": 0.05524022689666294,
-  "open": 0,
+  "open": 3,
   "expired": 17,
   "invalidated": 3
  },
@@ -13195,7 +13422,7 @@
    "losses": 12,
    "win_rate": 40.0,
    "expectancy_r": 0.3601335741716432,
-   "open": 0,
+   "open": 2,
    "expired": 6,
    "invalidated": 0,
    "name": "XRPUSDT"
@@ -13206,7 +13433,7 @@
    "losses": 14,
    "win_rate": 26.31578947368421,
    "expectancy_r": -0.15395832218440217,
-   "open": 0,
+   "open": 1,
    "expired": 0,
    "invalidated": 0,
    "name": "LINKUSDT"
@@ -13241,7 +13468,7 @@
    "losses": 20,
    "win_rate": 33.33333333333333,
    "expectancy_r": 0.11171353462604944,
-   "open": 0,
+   "open": 2,
    "expired": 5,
    "invalidated": 1,
    "name": "2h"
@@ -13252,7 +13479,7 @@
    "losses": 18,
    "win_rate": 33.33333333333333,
    "expectancy_r": 0.10525061984929394,
-   "open": 0,
+   "open": 1,
    "expired": 5,
    "invalidated": 0,
    "name": "1h"
@@ -13287,7 +13514,7 @@
    "losses": 51,
    "win_rate": 29.166666666666668,
    "expectancy_r": -0.0001094414490879646,
-   "open": 0,
+   "open": 1,
    "expired": 12,
    "invalidated": 1,
    "name": "Trend Continuation"
@@ -13298,7 +13525,7 @@
    "losses": 39,
    "win_rate": 37.096774193548384,
    "expectancy_r": 0.22787407373860435,
-   "open": 0,
+   "open": 2,
    "expired": 5,
    "invalidated": 1,
    "name": "Confirmed Breakout Retest"
@@ -13315,6 +13542,6 @@
    "name": "Divergence Reversal"
   }
  ],
- "updated_tehran": "2027-01-02 00:31 Tehran",
- "updated_ts": 1798837285.5450256
+ "updated_tehran": "2027-01-02 15:15 Tehran",
+ "updated_ts": 1798890304.2381544
 }
